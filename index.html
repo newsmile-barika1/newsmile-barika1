@@ -1,0 +1,2952 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-K11LsS76CkOktCKopY2dt89cvHnxo1SDyNIJ5oYpuyY=' 'sha256-LWX7vgDi66tYdQYdMYKhTcEsbZbviDx3pQkpehyeBCg=' 'sha256-drigijk0x+1Q0d/reHgTWvC9mR6W0bmWgdxD8K/2e5k=' 'sha256-hU3UeFlrxj6mDJtMlRT3MoXBsB5IhNWG3upLilwsoJ8=' https://unpkg.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com https://tile.openstreetmap.org https://unpkg.com; media-src 'self'; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>New Smile — Dr. Nouis Souhila | عيادة طب وجراحة الأسنان في بريكة</title>
+<meta name="description" content="عيادة نيو سمايل لطب وجراحة الأسنان تحت إشراف الدكتورة نويس سهيلة في بريكة (طريق بسكرة): رعاية شاملة، تقويم وتبييض الأسنان، حشوات، تجميل، وتنظيف وعناية للأطفال والبالغين. احجز بالهاتف: 0659 27 68 67 — ولأي استفسار راسلنا عبر واتساب: 0563 26 70 59." />
+<meta name="theme-color" content="#13294b" />
+<!-- Social sharing preview -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Dental clinic New Smile . Dr. Nouis Souhila — Barika" />
+<meta property="og:description" content="عيادة نيو سمايل لطب وجراحة الأسنان — الدكتورة نويس سهيلة، بريكة. رعاية شاملة: علاج، وقاية وتجميل. ابتسامتكم أولويتنا." />
+<meta property="og:image" content="images/hero-clinic.jpg" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2313294b'/%3E%3Cpath d='M12 6.6c-1-.8-1.9-1.3-3.1-1.3-1.9 0-3 1.5-2.8 3.5.1 1.4.7 2.4 1.1 3.8.4 1.4.6 3 1 4.1.2.5.6.9 1 .9.7 0 1-.6 1.2-1.4l.4-1.9c.2-.9.6-1.3 1.1-1.3s.9.4 1.1 1.3l.4 1.9c.2.8.5 1.4 1.2 1.4.5 0 .8-.4 1-.9.4-1.1.6-2.7 1-4.1.4-1.4 1-2.4 1.1-3.8.2-2-.9-3.5-2.8-3.5-1.2 0-2.1.5-3.1 1.3z' fill='none' stroke='%2333b5d4' stroke-width='1.3' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+<!-- Boot: language (Arabic default, French via ?lang=fr or the toggle) + adaptive rem before first paint -->
+<script>
+  (function () {
+    var html = document.documentElement, lang = 'ar';
+    try {
+      var q = new URLSearchParams(location.search).get('lang');
+      var s = localStorage.getItem('newsmile-lang');
+      lang = (q === 'fr' || q === 'ar') ? q : (s === 'fr' || s === 'ar') ? s : 'ar';
+    } catch (e) {}
+    html.lang = lang; html.dir = lang === 'ar' ? 'rtl' : 'ltr'; window.__LANG = lang;
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    var FONT_BASE = 16, BASE_W = 1920, COEF = 0.6666;
+    var reduction = ((BASE_W - innerWidth) / BASE_W) * 100 * COEF;
+    var size = FONT_BASE - (FONT_BASE * reduction) / 100;
+    if (size > FONT_BASE) html.style.fontSize = size + 'px';
+  })();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Onest:wght@400;500;600&display=swap" />
+<!-- HERO IMAGE (keep in sync with the main hero tile) -->
+<link rel="preconnect" href="https://images.unsplash.com" />
+<link rel="preload" as="image" href="images/hero-clinic.jpg" fetchpriority="high" />
+
+<script type="importmap">
+{ "imports": { "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.1.18/+esm" } }
+</script>
+
+<style>
+/* =========================================================
+   TOKENS
+   ========================================================= */
+:root {
+  --background:#ffffff; --foreground:#0a0a0a;
+  /* palette kept identical to the base template */
+  --brand:#0f7a99;       /* primary teal (AA on white) */
+  --brand-deep:#13294b;  /* deep navy — hero / stats / footer */
+  --brand-light:#33b5d4; /* light teal accent / focus ring */
+  --accent-teal:#0f7a99; /* caption tint */
+  --surface:#f4f6f8; --surface-card:#ffffff;
+  --ink:#0a0a0a; --ink-soft:#66707f; --ghost:#d7dae1; --hairline:#e6e8ec; --on-brand:#ffffff;
+  --radius-card:1.5rem; --radius-card-lg:2rem; --radius-pill:62.5rem;
+  --ease-expo:cubic-bezier(.16,1,.3,1);
+  --ease-quart:cubic-bezier(.25,1,.5,1);
+  --ease-io-cubic:cubic-bezier(.65,0,.35,1);
+  --wa:#25d366; --wa-deep:#1da851;
+  --star:#f5a623;
+}
+
+/* =========================================================
+   ADAPTIVE REM GRID (design width 1920)
+   ========================================================= */
+html { font-size:16px; -webkit-text-size-adjust:100%; }
+@media (max-width:1920px) { html { font-size:0.833333vw; } }
+@media (max-width:1440px) { html { font-size:1.111111vw; } }
+@media (max-width:1024px) { html { font-size:1.5625vw; } }
+@media (max-width:640px)  { html { font-size:4.444444vw; } }
+
+/* =========================================================
+   RESET
+   ========================================================= */
+*, *::before, *::after { box-sizing:border-box; }
+* { margin:0; }
+img, svg { display:block; max-width:100%; }
+svg { flex-shrink:0; }
+body {
+  min-height:100vh; background:var(--background); color:var(--foreground);
+  font-family:"Onest", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  line-height:1.5; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+}
+html[dir="rtl"] body { font-family:"IBM Plex Sans Arabic", "Onest", system-ui, sans-serif; }
+/* Arabic is a connected script: never letter-space it */
+html[dir="rtl"] body * { letter-spacing:0 !important; }
+button { cursor:pointer; font:inherit; color:inherit; background:none; border:0; padding:0; }
+a { color:inherit; text-decoration:none; }
+ul, ol { list-style:none; padding:0; }
+address { font-style:normal; }
+:focus-visible { outline:2px solid var(--brand-light); outline-offset:2px; }
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+svg.i { width:1em; height:1em; flex:none; }
+
+/* Lenis */
+html.lenis, html.lenis body { height:auto; }
+.lenis.lenis-smooth { scroll-behavior:auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior:contain; }
+.lenis.lenis-stopped { overflow:hidden; }
+
+/* Direction-aware icons */
+html[dir="rtl"] .dir-flip { transform:scaleX(-1); }
+.flip-prev { transform:scaleX(-1); }
+html[dir="rtl"] .flip-prev { transform:none; }
+
+/* Language swap fade */
+main, .menu-inner { transition:opacity .2s ease; }
+body.lang-swap main, body.lang-swap .menu-inner { opacity:0; }
+
+/* =========================================================
+   PAGE FRAME
+   ========================================================= */
+main { width:100%; overflow-x:clip; padding:.5rem; }
+@media (min-width:640px) { main { padding:.75rem; } }
+.px { padding-left:1.5rem; padding-right:1.5rem; }
+@media (min-width:640px) { .px { padding-left:2.5rem; padding-right:2.5rem; } }
+
+/* =========================================================
+   REVEAL PRIMITIVES
+   ========================================================= */
+.sp-clip { display:inline-block; overflow:hidden; vertical-align:top; padding-bottom:.06em; }
+.sp-line { display:block; overflow:hidden; padding-bottom:.14em; }
+.sp-in { display:inline-block; transform:translate3d(0,115%,0); opacity:0; will-change:transform; }
+.sp-line > .sp-in { display:block; }
+.sp-fade { display:inline-block; transform:translate3d(0,18px,0); opacity:0; }
+.is-in .sp-in, .is-in .sp-fade { transform:none; opacity:1; }
+.no-trans, .no-trans * { transition:none !important; }
+html[dir="rtl"] .sp-clip, html[dir="rtl"] .sp-line { padding-top:.05em; }
+
+/* =========================================================
+   SHARED UI
+   ========================================================= */
+.eyebrow {
+  display:inline-flex; align-items:center; gap:.5rem;
+  font-size:.75rem; line-height:1rem; font-weight:500; text-transform:uppercase; letter-spacing:.22em;
+  color:var(--ink-soft);
+}
+.eyebrow::before { content:""; width:.375rem; height:.375rem; border-radius:var(--radius-pill); background:var(--brand); flex:none; }
+html[dir="rtl"] .eyebrow { font-size:.85rem; }
+.eyebrow--light { color:rgba(255,255,255,.7); }
+.eyebrow--light::before { background:var(--brand-light); }
+
+.h-stack { font-size:3rem; line-height:.95; font-weight:500; letter-spacing:-.025em; margin-top:1rem; }
+html[dir="rtl"] .h-stack { line-height:1.2; }
+
+.pill {
+  display:inline-flex; align-items:center; gap:.5rem; border-radius:var(--radius-pill);
+  padding:.875rem 1.75rem; font-size:.875rem; line-height:1.25rem; font-weight:500;
+  text-transform:uppercase; letter-spacing:.025em; white-space:nowrap;
+  transition:background-color .3s, color .3s, border-color .3s;
+}
+.pill:focus-visible { outline:2px solid var(--brand-light); outline-offset:3px; }
+.pill .pill-arrow { display:inline-block; }
+.pill .pill-arrow svg { width:1rem; height:1rem; }
+.pill .pill-wa { width:1.05rem; height:1.05rem; }
+.pill--light { background:#fff; color:var(--brand-deep); }
+.pill--light:hover { background:var(--brand-light); color:#fff; }
+.pill--solid { background:var(--ink); color:#fff; }
+.pill--solid:hover { background:var(--brand-deep); }
+.pill--outline { border:1px solid currentColor; color:var(--ink); }
+.pill--outline:hover { background:var(--ink); color:#fff; }
+
+.arrow-btn {
+  width:3rem; height:3rem; display:grid; place-items:center; border-radius:var(--radius-pill);
+  border:1px solid var(--hairline); color:var(--ink); background:transparent;
+  transition:border-color .3s, background-color .3s, color .3s;
+}
+@media (min-width:640px) { .arrow-btn { width:3.5rem; height:3.5rem; } }
+.arrow-btn:hover { border-color:var(--ink); }
+.arrow-btn--solid { background:var(--ink); border-color:var(--ink); color:#fff; }
+.arrow-btn--solid:hover { background:var(--brand-deep); border-color:var(--brand-deep); }
+.arrow-btn .ab-in { display:block; }
+.arrow-btn svg { width:1.25rem; height:1.25rem; }
+
+.dots { display:flex; align-items:center; gap:.5rem; }
+.dot { padding:.375rem; display:block; }
+.dot i { display:block; height:.375rem; width:.375rem; border-radius:var(--radius-pill); background:var(--ghost); transition:width .45s var(--ease-expo), background-color .3s; }
+.dot[aria-current="true"] i { width:1.25rem; background:var(--ink); }
+.dots--light .dot i { background:rgba(255,255,255,.4); }
+.dots--light .dot[aria-current="true"] i { background:#fff; }
+
+.glass {
+  border:1px solid rgba(255,255,255,.15); background:rgba(255,255,255,.1);
+  border-radius:var(--radius-card); padding:.75rem;
+  box-shadow:0 10px 15px -3px rgba(19,41,75,.2), 0 4px 6px -4px rgba(19,41,75,.2);
+  -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
+}
+
+.mark { width:1.25rem; height:1.25rem; }
+
+/* =========================================================
+   LOADER
+   ========================================================= */
+.loader {
+  position:fixed; inset:0; z-index:200; background:var(--brand-deep); color:#fff;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2rem;
+  will-change:transform;
+}
+.loader-mark { display:flex; align-items:center; gap:.75rem; font-size:1.5rem; line-height:2rem; font-weight:500; text-transform:uppercase; letter-spacing:.2em; opacity:0; }
+.loader-mark svg { width:1.75rem; height:1.75rem; }
+.loader-track { width:10rem; height:1px; border-radius:var(--radius-pill); background:rgba(255,255,255,.2); overflow:hidden; }
+.loader-fill { height:100%; width:100%; background:#fff; transform:scaleX(0); transform-origin:left; }
+html[dir="rtl"] .loader-fill { transform-origin:right; }
+.loader.is-filling .loader-fill { transform:scaleX(1); transition:transform 1280ms var(--ease-io-cubic) 120ms; }
+.loader.is-exit { transform:translateY(-105%); transition:transform 850ms var(--ease-io-cubic); }
+
+/* =========================================================
+   HERO
+   ========================================================= */
+.hero {
+  position:relative; isolation:isolate; overflow:hidden;
+  background:var(--brand-deep); color:#fff; border-radius:var(--radius-card-lg);
+  height:calc(100svh - 1rem); min-height:36rem; display:flex; flex-direction:column;
+}
+@media (min-width:640px) { .hero { height:calc(100svh - 1.5rem); } }
+.hero-plate { position:absolute; inset:0; z-index:-10; }
+.hero-plate-inner { position:absolute; left:0; right:0; top:-16%; height:132%; width:100%; will-change:transform; }
+.hero-plate-inner img { width:100%; height:100%; object-fit:cover; }
+/* blurred clinic facade as the backdrop behind the photo collage */
+.hero-plate-inner .hero-bg { filter:blur(28px) saturate(1.1); transform:scale(1.15); }
+.hero-overlay { position:absolute; inset:0; background:linear-gradient(to bottom, rgba(19,41,75,.9), rgba(19,41,75,.74), rgba(19,41,75,.92)); }
+
+/* Header */
+.site-header { position:relative; z-index:5; display:flex; align-items:center; padding:1.5rem 1.5rem 0; font-size:.75rem; line-height:1rem; color:#fff; }
+@media (min-width:640px) { .site-header { padding:2rem 2.5rem 0; } }
+.hdr-nav { display:none; flex:1; gap:2rem; }
+@media (min-width:1024px) { .hdr-nav { display:flex; } }
+.hdr-nav a { color:rgba(255,255,255,.9); transition:color .25s; }
+.hdr-nav a:hover { color:#fff; }
+.brand { flex:1; display:flex; align-items:center; gap:.5rem; font-size:1rem; line-height:1.5rem; font-weight:500; text-transform:uppercase; letter-spacing:.2em; }
+@media (min-width:1024px) { .brand { justify-content:center; } }
+html[dir="rtl"] .brand { font-size:1.125rem; }
+@media (max-width:639px) { html[dir] .brand { font-size:.7rem; letter-spacing:.02em; white-space:nowrap; min-width:0; gap:.3rem; } html[dir] .site-header { padding-left:.9rem; padding-right:.9rem; } .hdr-right { flex:none; gap:.35rem; } .lang-btn { padding:0 .55rem; } }
+.hdr-right { flex:1; display:flex; justify-content:flex-end; align-items:center; gap:.5rem; }
+@media (min-width:640px) { .hdr-right { gap:.75rem; } }
+.glass-btn {
+  height:2.5rem; min-width:2.5rem; display:inline-flex; align-items:center; justify-content:center; gap:.4rem;
+  border-radius:var(--radius-pill); background:rgba(255,255,255,.15);
+  -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); transition:background-color .25s;
+}
+.glass-btn:hover { background:rgba(255,255,255,.25); }
+.lang-btn { padding:0 .8rem; font-weight:500; letter-spacing:.06em; }
+.lang-btn svg { width:.95rem; height:.95rem; }
+.hdr-book {
+  height:2.5rem; width:2.5rem; display:inline-flex; align-items:center; justify-content:center; gap:.5rem;
+  border-radius:var(--radius-pill); background:#fff; color:var(--brand-deep);
+  font-weight:500; text-transform:uppercase; letter-spacing:.025em; white-space:nowrap;
+  transition:background-color .3s, color .3s;
+}
+.hdr-book:hover { background:var(--brand-light); color:#fff; }
+.hdr-book svg { width:1.05rem; height:1.05rem; }
+.hdr-book span { display:none; }
+@media (min-width:640px) { .hdr-book { width:auto; padding:0 1.1rem; } .hdr-book span { display:inline; } }
+.burger { width:2.5rem; flex-direction:column; gap:5px; }
+.burger i { display:block; width:1rem; height:1px; background:#fff; }
+
+/* Title */
+.hero-title-wrap { padding:1rem 1.5rem 0; }
+@media (min-width:640px) { .hero-title-wrap { padding-left:2.5rem; padding-right:2.5rem; } }
+.hero-title { font-size:12.5vw; font-weight:500; text-transform:uppercase; line-height:.85; letter-spacing:-.02em; white-space:nowrap; }
+html[dir="rtl"] .hero-title { line-height:1.18; }
+.hero-title { font-size:6.4vw; } /* fits the full clinic name on one line */
+html[dir="rtl"] .hero-title { text-align:right; } /* Latin name keeps LTR word order, stays right-aligned */
+.hero-lead { max-width:34rem; margin-top:1rem; font-size:1.05rem; line-height:1.7; color:rgba(255,255,255,.95); text-shadow:0 2px 14px rgba(19,41,75,.55); }
+html[dir="rtl"] .hero-lead { font-size:1.15rem; line-height:1.85; }
+@media (max-width:639px) { .hero-lead { font-size:.95rem; } }
+
+/* Intro text + clinic photo collage (bento) */
+.hero { height:auto; }
+@media (min-width:640px) { .hero { height:auto; min-height:calc(100svh - 1.5rem); } }
+.hero-intro { display:grid; gap:1.25rem; align-items:start; }
+@media (min-width:900px) { .hero-intro { grid-template-columns:minmax(0,1fr) 54%; gap:2rem; } }
+.hero-bento { display:grid; grid-template-columns:1fr 1fr; grid-template-rows:17rem 8rem; gap:.625rem; margin-top:.25rem; }
+@media (min-width:900px) {
+  .hero-bento { grid-template-columns:1.15fr 1fr; grid-template-rows:repeat(2, minmax(0,1fr)); margin-top:1rem;
+    height:max(30rem, calc(100svh - 7.6vw - 9.5rem)); }
+}
+.hero-tile { position:relative; overflow:hidden; border-radius:1.1rem; border:1px solid rgba(255,255,255,.22); box-shadow:0 18px 40px -18px rgba(5,18,45,.7); }
+.hero-tile img { width:100%; height:100%; object-fit:cover; }
+/* the two small interior shots look flat next to the entrance: gentle lift, no heavy processing */
+.hero-tile:not(.hero-tile--main) img { filter:contrast(1.08) saturate(1.12) brightness(1.02); image-rendering:auto; }
+.hero-tile::after { content:""; position:absolute; inset:0; background:linear-gradient(to bottom, rgba(19,41,75,0) 55%, rgba(19,41,75,.45)); }
+.hero-tile--main { grid-column:1 / -1; }
+.hero-tile--main img { object-position:center 25%; }
+@media (min-width:900px) { .hero-tile--main { grid-column:auto; grid-row:1 / 3; } }
+.hero-bottom { padding-top:1.5rem; }
+/* desktop: the collage takes the full height under the title; tagline and cards sit under the intro text */
+@media (min-width:900px) {
+  .hero { min-height:max(46rem, calc(100svh - 1.5rem)); }
+  .hero-intro { padding-bottom:2rem; }
+  .hero .hero-bottom { position:absolute; bottom:0; inset-inline-start:0; width:45%; padding-top:0;
+    flex-direction:column; align-items:flex-start; justify-content:flex-end; }
+  .hero-cluster .member { width:16rem; }
+}
+@media (min-width:900px) and (max-width:1149px) {
+  .hero-cluster .collection { display:none; }
+}
+
+/* Bottom row */
+.hero-bottom { margin-top:auto; padding:0 1.5rem 2rem; display:flex; flex-direction:column; gap:1.5rem; }
+@media (min-width:640px) { .hero-bottom { flex-direction:row; justify-content:space-between; align-items:flex-end; padding:0 2.5rem 2.5rem; } }
+.hero-tagline { font-size:2.4rem; font-weight:500; text-transform:uppercase; line-height:.95; letter-spacing:-.025em; color:rgba(255,255,255,.85); }
+html[dir="rtl"] .hero-tagline { line-height:1.25; }
+.hero-cluster { display:flex; align-items:flex-end; gap:1rem; }
+
+/* Treatment highlight slider */
+.collection { display:none; width:16rem; flex-direction:column; gap:.75rem; }
+@media (min-width:768px) { .collection { display:flex; } }
+.cs-stage { display:grid; }
+.cs-card { grid-area:1 / 1; display:flex; align-items:center; gap:.75rem; color:#fff; }
+.cs-card img { width:3.5rem; height:3.5rem; border-radius:.75rem; object-fit:cover; flex:none; background:rgba(255,255,255,.1); }
+.cs-brand { font-size:.7rem; line-height:1.2; font-weight:500; text-transform:uppercase; letter-spacing:.025em; }
+.cs-title { font-size:.7rem; line-height:1.3; text-transform:uppercase; opacity:.8; margin-top:.15rem; }
+.cs-cta { display:inline-block; margin-top:.35rem; font-size:.65rem; line-height:1; text-decoration:underline; text-underline-offset:2px; }
+.collection .dots { margin-inline-start:-.375rem; }
+html[dir="rtl"] .cs-brand, html[dir="rtl"] .cs-title { font-size:.78rem; }
+html[dir="rtl"] .cs-cta { font-size:.72rem; }
+
+/* Patients card */
+.member { width:100%; max-width:20rem; display:flex; align-items:center; gap:.75rem; color:#fff; cursor:pointer; transition:background-color .25s, border-color .25s; }
+@media (min-width:640px) { .member { max-width:16rem; } }
+.member:hover, .member:focus-visible { background:rgba(255,255,255,.2); border-color:rgba(255,255,255,.4); }
+.member:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+.member-ico { flex:none; width:3rem; height:3rem; display:grid; place-items:center; border-radius:var(--radius-pill); background:#25d366; color:#fff; }
+.member-ico svg { width:1.5rem; height:1.5rem; }
+.member-l { flex:1; display:flex; flex-direction:column; gap:.3rem; }
+.member-v { font-size:1rem; font-weight:600; line-height:1.35; }
+.member-c { font-size:.72rem; line-height:1.45; opacity:.85; }
+html[dir="rtl"] .member-c { font-size:.8rem; }
+
+/* =========================================================
+   HERO — doctor identity chip + contact line
+   ========================================================= */
+.hero-copy { display:flex; flex-direction:column; align-items:flex-start; gap:1.1rem; }
+.hero-doc { display:inline-flex; align-items:center; gap:.75rem; padding:.6rem 1.2rem; color:#fff; border-radius:var(--radius-pill); transition:background-color .25s, border-color .25s; }
+.hero-doc:hover { background:rgba(255,255,255,.2); }
+.hero-doc strong { display:block; font-size:1rem; font-weight:600; line-height:1.3; }
+.hero-doc small { display:block; font-size:.78rem; line-height:1.4; opacity:.85; }
+.hero-meta { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem 1.1rem; font-size:.85rem; color:rgba(255,255,255,.9); }
+.hero-meta a { display:inline-flex; align-items:center; gap:.4rem; transition:color .25s; }
+.hero-meta a:hover { color:var(--brand-light); }
+.hero-meta svg { width:1rem; height:1rem; }
+.hero-rate b { color:var(--star); font-weight:600; }
+@media (max-width:899.98px) { .hero-copy { gap:.9rem; } }
+
+/* =========================================================
+   ABOUT THE DOCTOR (profile card + bio)
+   ========================================================= */
+.about { position:relative; background:#f3f8fb; border-radius:var(--radius-card-lg); margin-top:.75rem; padding:4rem 1.5rem; }
+@media (min-width:640px) { .about { padding:5.5rem 2.5rem; } }
+.ab-grid { max-width:84rem; margin:0 auto; display:grid; grid-template-columns:minmax(0, 1fr); gap:2.5rem; align-items:start; }
+.ab-grid > *, .sg-grid > *, .vd-grid > * { min-width:0; }
+@media (min-width:1024px) { .ab-grid { grid-template-columns:minmax(0, 25rem) minmax(0, 1fr); gap:4.5rem; } }
+
+/* profile card — echoes the doctor's social profile */
+.ab-card { background:var(--surface-card); border-radius:var(--radius-card-lg); overflow:hidden; border:1px solid var(--hairline); box-shadow:0 24px 50px -32px rgba(19,41,75,.45); text-align:center; }
+.ab-cover { position:relative; height:9.5rem; overflow:hidden; background:var(--brand-deep); }
+.ab-cover img { width:100%; height:100%; object-fit:cover; opacity:.9; }
+.ab-cover::after { content:""; position:absolute; inset:0; background:linear-gradient(to bottom, rgba(19,41,75,.05), rgba(19,41,75,.55)); }
+.ab-cover figcaption { position:absolute; z-index:1; bottom:.6rem; inset-inline-start:.85rem; font-size:.72rem; color:rgba(255,255,255,.92); display:inline-flex; align-items:center; gap:.3rem; }
+.ab-cover figcaption svg { width:.85rem; height:.85rem; }
+.ab-card-body { padding:1.4rem 1.5rem 1.75rem; display:flex; flex-direction:column; align-items:center; }
+.ab-name { font-size:1.45rem; line-height:1.35; font-weight:600; letter-spacing:-.01em; }
+.ab-role { margin-top:.2rem; font-size:.9rem; line-height:1.55; color:var(--brand); font-weight:500; }
+.ab-place { margin-top:.35rem; display:inline-flex; align-items:center; gap:.35rem; font-size:.85rem; color:var(--ink-soft); }
+.ab-place svg { width:1rem; height:1rem; color:var(--brand); }
+.ab-rating { margin-top:1rem; display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:.35rem .5rem; padding:.55rem .95rem; border-radius:var(--radius-pill); background:var(--surface); font-size:.85rem; }
+.ab-rating .stars { color:var(--star); letter-spacing:.06em; }
+.ab-rating b { font-weight:600; }
+.ab-rating small { color:var(--ink-soft); font-size:.8rem; }
+.ab-actions { margin-top:1.25rem; width:100%; display:grid; grid-template-columns:1fr 1fr; gap:.6rem; }
+.ab-btn { display:inline-flex; align-items:center; justify-content:center; gap:.45rem; min-height:2.9rem; padding:.6rem .9rem; border-radius:var(--radius-pill); font-size:.88rem; font-weight:500; transition:background-color .25s, color .25s, border-color .25s; }
+.ab-btn svg { width:1.05rem; height:1.05rem; flex:none; }
+.ab-btn--call { border:1px solid var(--hairline); color:var(--brand-deep); }
+.ab-btn--call:hover { border-color:var(--brand); color:var(--brand); }
+.ab-btn--wa { background:var(--wa); color:#fff; }
+.ab-btn--wa:hover { background:var(--wa-deep); }
+
+/* bio column */
+.ab-main { display:flex; flex-direction:column; align-items:flex-start; }
+.ab-bio { margin-top:1.25rem; max-width:44rem; font-size:1.02rem; line-height:1.85; color:#2b3340; }
+html[dir="rtl"] .ab-bio { font-size:1.08rem; line-height:1.95; }
+.ab-bio + .ab-bio { margin-top:.75rem; color:var(--ink-soft); }
+.ab-points { margin-top:1.75rem; display:grid; gap:.65rem; width:100%; max-width:44rem; }
+@media (min-width:640px) { .ab-points { grid-template-columns:1fr 1fr; } }
+.ab-points li { display:flex; align-items:flex-start; gap:.65rem; padding:.85rem 1rem; border-radius:1rem; background:var(--surface-card); border:1px solid var(--hairline); font-size:.92rem; line-height:1.55; }
+.ab-points li svg { width:1.15rem; height:1.15rem; margin-top:.15rem; color:var(--brand); flex:none; }
+.ab-social { margin-top:2rem; width:100%; max-width:44rem; }
+.ab-social h3 { font-size:.8rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-soft); }
+html[dir="rtl"] .ab-social h3 { font-size:.9rem; letter-spacing:0; }
+.ab-ig-row { margin-top:.85rem; display:grid; grid-template-columns:minmax(0, 1fr); gap:.65rem; }
+.ab-ig { min-width:0; }
+@media (min-width:640px) { .ab-ig-row { grid-template-columns:1fr 1fr; } }
+.ab-ig { display:flex; align-items:center; gap:.75rem; padding:.75rem .9rem; border-radius:1.1rem; background:var(--surface-card); border:1px solid var(--hairline); transition:border-color .25s, box-shadow .25s, transform .25s var(--ease-expo); }
+.ab-ig:hover { border-color:#dd2a7b55; box-shadow:0 14px 30px -20px rgba(221,42,123,.45); transform:translateY(-2px); }
+.ab-ig-ico { width:2.6rem; height:2.6rem; flex:none; border-radius:.8rem; display:grid; place-items:center; color:#fff; background:linear-gradient(45deg, #f58529, #dd2a7b 50%, #8134af); }
+.ab-ig-ico svg { width:1.35rem; height:1.35rem; }
+.ab-ig-txt { flex:1; min-width:0; display:flex; flex-direction:column; }
+.ab-ig-txt strong { font-size:.92rem; font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.ab-ig-txt small { font-size:.78rem; color:var(--ink-soft); }
+.ab-ig-follow { flex:none; padding:.4rem .85rem; border-radius:var(--radius-pill); background:var(--brand-deep); color:#fff; font-size:.78rem; font-weight:500; }
+
+/* =========================================================
+   SERVICES
+   ========================================================= */
+.services { background:var(--surface); border-radius:var(--radius-card-lg) var(--radius-card-lg) 0 0; padding-top:6rem; padding-bottom:7rem; }
+.svc-grid { margin-top:3.5rem; display:grid; grid-template-columns:1fr; gap:1.25rem; }
+@media (min-width:768px) { .svc-grid { grid-template-columns:repeat(2, 1fr); } }
+@media (min-width:1024px) { .svc-grid { grid-template-columns:repeat(3, 1fr); } }
+.svc-grid > li { display:flex; }
+.svc-card { width:100%; display:flex; flex-direction:column; border-radius:var(--radius-card); background:var(--background); padding:.75rem; outline-offset:3px; }
+.svc-card:focus-visible { outline:2px solid var(--brand-light); }
+.svc-media { position:relative; aspect-ratio:16 / 10; border-radius:1rem; overflow:hidden; background:var(--hairline); }
+.svc-media img { width:100%; height:100%; object-fit:cover; }
+.svc-icon { position:absolute; top:.75rem; inset-inline-start:.75rem; width:2.75rem; height:2.75rem; border-radius:var(--radius-pill); background:rgba(255,255,255,.88); color:var(--brand); display:grid; place-items:center; -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); }
+.svc-icon svg { width:1.35rem; height:1.35rem; }
+.svc-num { position:absolute; top:.75rem; inset-inline-end:.75rem; border-radius:var(--radius-pill); background:rgba(19,41,75,.45); color:#fff; font-size:.75rem; line-height:1rem; font-weight:500; padding:.35rem .7rem; -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); }
+.svc-body { flex:1; display:flex; flex-direction:column; padding:1.5rem .75rem .5rem; }
+.svc-body h3 { font-size:1.5rem; line-height:2rem; font-weight:500; letter-spacing:-.025em; }
+@media (min-width:640px) { .svc-body h3 { font-size:1.875rem; line-height:2.25rem; } }
+.svc-body p { font-size:.875rem; line-height:1.25rem; color:var(--ink-soft); margin-top:.6rem; margin-bottom:1.75rem; }
+html[dir="rtl"] .svc-body p { line-height:1.6; }
+.svc-foot { margin-top:auto; padding-top:1.25rem; border-top:1px solid var(--hairline); display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+.svc-cta { display:inline-flex; align-items:center; gap:.5rem; font-size:.75rem; line-height:1rem; font-weight:500; text-transform:uppercase; letter-spacing:.06em; }
+.svc-cta svg { width:1rem; height:1rem; color:var(--wa-deep); }
+.arrow-circle { width:2.75rem; height:2.75rem; flex:none; border-radius:var(--radius-pill); border:1px solid var(--hairline); display:grid; place-items:center; transition:border-color .3s; }
+.svc-card:hover .arrow-circle { border-color:var(--ink); }
+.ac-in { display:block; opacity:.55; }
+.ac-in svg { width:1.15rem; height:1.15rem; }
+
+/* =========================================================
+   FAQ (accordion)
+   ========================================================= */
+.faq { position:relative; z-index:1; background:var(--background); border-radius:var(--radius-card-lg); margin-top:-2.5rem; padding-top:5rem; padding-bottom:5rem; }
+@media (min-width:640px) { .faq { padding-top:6rem; padding-bottom:6rem; } }
+.faq-head { text-align:center; display:flex; flex-direction:column; align-items:center; }
+.faq-sub { max-width:36rem; margin-top:1rem; font-size:.95rem; line-height:1.7; color:var(--ink-soft); }
+.faq-list { max-width:52rem; margin:3rem auto 0; display:flex; flex-direction:column; gap:.75rem; }
+.faq-item {
+  background:var(--surface); border:1px solid transparent; border-radius:var(--radius-card);
+  transition:background-color .35s, border-color .35s, box-shadow .35s;
+}
+.faq-item.is-open { background:var(--surface-card, #fff); border-color:var(--hairline); box-shadow:0 18px 40px -28px rgba(19,41,75,.35); }
+.faq-q {
+  width:100%; display:flex; align-items:center; gap:1rem; padding:1.15rem 1.25rem; text-align:start;
+  font:inherit; font-size:1rem; line-height:1.6; font-weight:500; color:var(--ink); background:none; border:0; cursor:pointer;
+  border-radius:var(--radius-card); -webkit-tap-highlight-color:transparent;
+}
+@media (min-width:640px) { .faq-q { padding:1.35rem 1.75rem; font-size:1.05rem; } }
+.faq-q:focus-visible { outline:2px solid var(--brand); outline-offset:2px; }
+.faq-q span { flex:1; }
+.faq-ico {
+  position:relative; width:2.25rem; height:2.25rem; flex:none; border-radius:var(--radius-pill); display:grid; place-items:center;
+  background:var(--background); color:var(--brand); border:1px solid var(--hairline); transition:background-color .35s, color .35s, border-color .35s;
+}
+.faq-ico::before, .faq-ico::after {
+  content:""; position:absolute; width:.8rem; height:1.6px; border-radius:2px; background:currentColor;
+  transition:transform .45s var(--ease-expo), opacity .3s;
+}
+.faq-ico::after { transform:rotate(90deg); }
+.faq-item.is-open .faq-ico { background:var(--brand); border-color:var(--brand); color:#fff; }
+.faq-item.is-open .faq-ico::after { transform:rotate(0deg); opacity:0; }
+@media (hover:hover) { .faq-q:hover .faq-ico { border-color:var(--brand); } }
+/* height animates via grid rows 0fr → 1fr (no JS measuring) */
+.faq-a { display:grid; grid-template-rows:0fr; transition:grid-template-rows .5s var(--ease-expo); }
+.faq-item.is-open .faq-a { grid-template-rows:1fr; }
+.faq-a-in { overflow:hidden; min-height:0; }
+.faq-a-in > div { padding:0 1.25rem 1.35rem; opacity:0; transform:translateY(-4px); transition:opacity .35s, transform .45s var(--ease-expo); }
+@media (min-width:640px) { .faq-a-in > div { padding:0 1.75rem 1.6rem; padding-inline-end:5rem; } }
+.faq-item.is-open .faq-a-in > div { opacity:1; transform:none; transition-delay:.08s; }
+.faq-a p { font-size:.95rem; line-height:1.85; color:var(--ink-soft); }
+.faq-link { display:inline-flex; align-items:center; gap:.4rem; margin-top:.75rem; font-size:.9rem; font-weight:500; color:var(--brand); }
+.faq-link:hover { text-decoration:underline; text-underline-offset:3px; }
+.faq-link svg { width:1rem; height:1rem; }
+.faq-cta {
+  max-width:52rem; margin:2rem auto 0; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.75rem 1rem;
+  text-align:center; font-size:.95rem; color:var(--ink-soft);
+}
+.faq-cta-btn {
+  display:inline-flex; align-items:center; gap:.45rem; padding:.6rem 1.1rem; border-radius:var(--radius-pill);
+  border:1px solid var(--hairline); font-weight:500; font-size:.9rem; color:var(--brand-deep); transition:border-color .25s, background-color .25s;
+}
+.faq-cta-btn:hover { border-color:var(--wa-deep); background:rgba(37,211,102,.08); }
+.faq-cta-btn svg { width:1.05rem; height:1.05rem; color:var(--wa-deep); }
+@media (prefers-reduced-motion:reduce) {
+  .faq-a, .faq-a-in > div, .faq-ico::before, .faq-ico::after { transition:none; }
+}
+
+/* =========================================================
+   BEFORE / AFTER
+   ========================================================= */
+.results { background:var(--surface); border-radius:var(--radius-card-lg); margin-top:.75rem; padding-top:5rem; padding-bottom:5rem; }
+@media (min-width:640px) { .results { padding-top:6rem; padding-bottom:6rem; } }
+.res-head { display:flex; flex-direction:column; align-items:center; text-align:center; }
+.res-sub { max-width:36rem; margin-top:1rem; font-size:.95rem; line-height:1.7; color:var(--ink-soft); }
+.res-demo {
+  margin-top:1rem; display:inline-flex; align-items:center; gap:.4rem; padding:.35rem .8rem;
+  border:1px solid var(--hairline); border-radius:999px; background:var(--surface-card, #fff);
+  font-size:.75rem; line-height:1.2; color:var(--ink-soft);
+}
+.res-demo svg { width:.9rem; height:.9rem; color:var(--brand); flex:none; }
+.ba-grid { margin:3rem auto 0; max-width:84rem; display:grid; grid-template-columns:1fr; gap:1.25rem; }
+@media (min-width:768px) { .ba-grid { grid-template-columns:repeat(3, 1fr); gap:1rem; } }
+@media (min-width:1024px) { .ba-grid { gap:1.5rem; } }
+.ba-card { background:var(--background); border-radius:var(--radius-card); overflow:hidden; box-shadow:0 18px 40px -26px rgba(19,41,75,.35); }
+.ba-frame {
+  position:relative; aspect-ratio:1 / 1; overflow:hidden; background:var(--hairline);
+  cursor:ew-resize; touch-action:pan-y; user-select:none; -webkit-user-select:none; -webkit-tap-highlight-color:transparent;
+}
+.ba-frame:focus-visible { outline:3px solid var(--brand-light); outline-offset:-3px; }
+.ba-frame img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; pointer-events:none; -webkit-user-drag:none; }
+.ba-before { will-change:clip-path; }
+.ba-line { position:absolute; top:0; bottom:0; left:50%; width:2px; margin-left:-1px; background:#fff; box-shadow:0 0 14px rgba(19,41,75,.35); pointer-events:none; }
+.ba-handle {
+  position:absolute; top:50%; left:50%; width:3rem; height:3rem; margin:-1.5rem 0 0 -1.5rem;
+  border-radius:var(--radius-pill); background:#fff; color:var(--brand); display:grid; place-items:center;
+  box-shadow:0 8px 24px -6px rgba(19,41,75,.5); pointer-events:none; transition:transform .3s var(--ease-expo), box-shadow .3s;
+}
+.ba-handle svg { width:1.25rem; height:1.25rem; }
+.ba-frame.is-drag .ba-handle, .ba-frame:hover .ba-handle { transform:scale(1.08); box-shadow:0 0 0 3px var(--brand-light), 0 8px 24px -6px rgba(19,41,75,.5); }
+.ba-label {
+  position:absolute; top:.75rem; border-radius:var(--radius-pill); font-size:.65rem; line-height:1; font-weight:600;
+  letter-spacing:.14em; text-transform:uppercase; padding:.45rem .8rem; pointer-events:none;
+  box-shadow:0 4px 12px -4px rgba(19,41,75,.35); transition:opacity .2s;
+}
+html[dir="rtl"] .ba-label { font-size:.78rem; letter-spacing:0; padding:.4rem .85rem; }
+.ba-label--before { inset-inline-start:.75rem; background:#fff; color:var(--ink); }
+.ba-label--after { inset-inline-end:.75rem; background:var(--brand); color:#fff; }
+.ba-meta { display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1rem 1.25rem; }
+.ba-meta h3 { font-size:1.05rem; line-height:1.5rem; font-weight:600; letter-spacing:-.01em; }
+.ba-meta p { font-size:.8rem; line-height:1.25rem; color:var(--ink-soft); margin-top:.1rem; }
+.ba-hint { display:inline-flex; align-items:center; gap:.35rem; flex:none; font-size:.8rem; color:var(--ink-soft); }
+.ba-hint svg { width:1rem; height:1rem; color:var(--brand); }
+.ba-foot { margin-top:2.5rem; display:flex; flex-direction:column; align-items:center; gap:1rem; text-align:center; }
+.ba-note { font-size:.78rem; color:var(--ink-soft); opacity:.9; }
+
+/* 4 cases, landscape frames (the clinic's photos are wide) */
+.ba-frame { aspect-ratio:4 / 3; }
+@media (min-width:768px) { .ba-grid { grid-template-columns:repeat(2, 1fr); } }
+@media (min-width:1200px) { .ba-grid { grid-template-columns:repeat(3, 1fr); } }
+.ba-meta { flex-wrap:wrap; }
+
+/* lightbox */
+.lb { position:fixed; inset:0; z-index:120; display:flex; align-items:center; justify-content:center; padding:4.5rem 1rem 1.5rem; opacity:0; transition:opacity .3s; }
+.lb[hidden] { display:none; }
+.lb.is-open { opacity:1; }
+.lb-bd { position:absolute; inset:0; background:rgba(8,18,36,.92); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+.lb-fig { position:relative; z-index:1; display:flex; flex-direction:column; align-items:center; gap:.9rem; max-width:min(56rem, 100%); max-height:100%; touch-action:pan-y; }
+.lb-fig img { max-width:100%; max-height:calc(100svh - 11rem); width:auto; height:auto; border-radius:1rem; box-shadow:0 30px 70px -30px rgba(0,0,0,.8); transform:scale(.97); transition:transform .45s var(--ease-expo); user-select:none; -webkit-user-drag:none; }
+.lb.is-open .lb-fig img { transform:none; }
+.lb-fig figcaption { color:#fff; text-align:center; display:flex; flex-direction:column; gap:.15rem; padding:0 3rem; }
+.lb-fig figcaption strong { font-size:1.05rem; font-weight:600; }
+.lb-fig figcaption span { font-size:.85rem; color:rgba(255,255,255,.72); }
+.lb-count { font-size:.75rem !important; color:rgba(255,255,255,.55) !important; }
+.lb-btn { position:absolute; z-index:2; width:3rem; height:3rem; border-radius:50%; display:grid; place-items:center; color:#fff; background:rgba(255,255,255,.12); transition:background-color .25s; }
+.lb-btn:hover { background:rgba(255,255,255,.24); }
+.lb-btn:focus-visible { outline:2px solid var(--brand-light); outline-offset:2px; }
+.lb-btn svg { width:1.25rem; height:1.25rem; }
+.lb-close { top:1rem; inset-inline-end:1rem; }
+.lb-prev, .lb-next { top:50%; translate:0 -50%; }
+.lb-prev { inset-inline-start:1rem; } .lb-next { inset-inline-end:1rem; }
+.lb-prev[hidden], .lb-next[hidden] { display:none; }
+@media (max-width:639.98px) { .lb-prev, .lb-next { top:auto; bottom:1rem; translate:none; } .lb { padding-bottom:5rem; } }
+
+/* =========================================================
+   SURGERY CASE — impacted wisdom tooth
+   ========================================================= */
+.surgery { background:var(--background); border-radius:var(--radius-card-lg); margin-top:.75rem; padding-top:5rem; padding-bottom:5rem; }
+@media (min-width:640px) { .surgery { padding-top:6rem; padding-bottom:6rem; } }
+.sg-grid { max-width:84rem; margin:0 auto; display:grid; gap:2.5rem; align-items:start; }
+@media (min-width:1024px) { .sg-grid { grid-template-columns:minmax(0, 1fr) minmax(0, 1.05fr); gap:4rem; } }
+.sg-media { display:grid; grid-template-columns:1fr 1fr; gap:.75rem; }
+@media (min-width:1024px) { .sg-media { position:sticky; top:1.5rem; } }
+.sg-shot { position:relative; display:block; width:100%; overflow:hidden; border-radius:1.25rem; background:#0c1424; text-align:start; -webkit-tap-highlight-color:transparent; }
+.sg-shot--main { grid-column:1 / -1; aspect-ratio:1 / 1; }
+.sg-shot:not(.sg-shot--main) { aspect-ratio:1 / 1; }
+.sg-shot img { width:100%; height:100%; object-fit:cover; transition:transform .7s var(--ease-expo); }
+@media (hover:hover) { .sg-shot:hover img { transform:scale(1.04); } }
+.sg-shot:focus-visible { outline:3px solid var(--brand-light); outline-offset:3px; }
+.sg-shot::after { content:""; position:absolute; inset:0; background:linear-gradient(to bottom, rgba(12,20,36,0) 55%, rgba(12,20,36,.78)); pointer-events:none; }
+.sg-cap { position:absolute; z-index:1; bottom:.85rem; inset-inline:.95rem; color:#fff; font-size:.85rem; line-height:1.45; font-weight:500; }
+/* main X-ray already carries a caption at the bottom: ours goes on top */
+.sg-shot--main::after { background:linear-gradient(to top, rgba(12,20,36,0) 62%, rgba(12,20,36,.72)); }
+.sg-shot--main .sg-cap { top:.95rem; bottom:auto; inset-inline-end:3.6rem; }
+.sg-zoom { position:absolute; z-index:1; top:.7rem; inset-inline-end:.7rem; width:2.4rem; height:2.4rem; border-radius:50%; display:grid; place-items:center; background:rgba(255,255,255,.9); color:var(--brand-deep); }
+.sg-zoom svg { width:1.05rem; height:1.05rem; }
+.sg-tile { grid-column:2; aspect-ratio:1 / 1; border-radius:1.25rem; padding:1.25rem; background:var(--brand-deep); color:#fff; display:flex; flex-direction:column; justify-content:space-between; }
+.sg-tile svg { width:1.75rem; height:1.75rem; color:var(--brand-light); }
+.sg-tile p { font-size:.92rem; line-height:1.6; }
+.sg-body { display:flex; flex-direction:column; align-items:flex-start; }
+.sg-sub { margin-top:1.25rem; max-width:42rem; font-size:1rem; line-height:1.85; color:#2b3340; }
+html[dir="rtl"] .sg-sub { font-size:1.05rem; line-height:1.95; }
+.sg-h3 { margin-top:2rem; font-size:1.2rem; font-weight:600; }
+.sg-steps { margin-top:1rem; display:flex; flex-direction:column; gap:.75rem; width:100%; max-width:42rem; counter-reset:sg; }
+.sg-steps li { position:relative; display:flex; gap:1rem; padding:1rem 1.1rem; border-radius:1.1rem; background:var(--surface); }
+.sg-steps li::before { counter-increment:sg; content:counter(sg); flex:none; width:2.1rem; height:2.1rem; border-radius:50%; display:grid; place-items:center; background:var(--brand); color:#fff; font-size:.9rem; font-weight:600; }
+.sg-steps strong { display:block; font-size:.98rem; font-weight:600; }
+.sg-steps p { margin-top:.2rem; font-size:.88rem; line-height:1.65; color:var(--ink-soft); }
+.sg-care { margin-top:1.25rem; width:100%; max-width:42rem; padding:1.15rem 1.25rem; border-radius:1.1rem; border:1px solid #cfe7ef; background:#f1f9fc; }
+.sg-care h4 { display:flex; align-items:center; gap:.45rem; font-size:.95rem; font-weight:600; color:var(--brand-deep); }
+.sg-care h4 svg { width:1.1rem; height:1.1rem; color:var(--brand); }
+.sg-care ul { margin-top:.6rem; display:grid; gap:.35rem; }
+@media (min-width:640px) { .sg-care ul { grid-template-columns:1fr 1fr; gap:.4rem 1.25rem; } }
+.sg-care li { display:flex; gap:.45rem; font-size:.86rem; line-height:1.6; color:#2b3340; }
+.sg-care li svg { width:1rem; height:1rem; margin-top:.2rem; color:var(--wa-deep); flex:none; }
+.sg-care p { margin-top:.75rem; font-size:.86rem; line-height:1.65; color:var(--ink-soft); }
+.sg-actions { margin-top:1.75rem; display:flex; flex-wrap:wrap; gap:.75rem; }
+.sg-note { margin-top:1rem; font-size:.78rem; color:var(--ink-soft); }
+
+/* =========================================================
+   VIDEO TESTIMONIAL
+   ========================================================= */
+.vd-grid { margin-top:3rem; display:grid; gap:1.5rem; align-items:center; max-width:84rem; }
+@media (min-width:900px) { .vd-grid { grid-template-columns:minmax(0, 23rem) minmax(0, 1fr); gap:3.5rem; } }
+.vd-player { position:relative; width:100%; max-width:23rem; margin-inline:auto; border-radius:1.6rem; overflow:hidden; background:#0c1424; box-shadow:0 30px 60px -30px rgba(19,41,75,.6); isolation:isolate; }
+/* Frame crops the Instagram story bars (top 80px / bottom 101px of the 682×1246 recording).
+   For a clean video without bars, set data-crop="none" on .vd-frame and adjust --vd-ratio to your video. */
+.vd-frame { --vd-ratio:682 / 1065; position:relative; aspect-ratio:var(--vd-ratio); overflow:hidden; }
+.vd-frame video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; background:#0c1424; }
+.vd-frame[data-crop="story"] video { inset:auto; left:0; top:-7.512%; height:116.995%; }
+.vd-poster { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1; transition:opacity .35s; pointer-events:none; }
+.vd-player.is-started .vd-poster { opacity:0; }
+.vd-play {
+  position:absolute; z-index:3; inset:0; display:grid; place-items:center; background:linear-gradient(to bottom, rgba(12,20,36,.05), rgba(12,20,36,.35));
+  transition:opacity .3s, visibility .3s;
+}
+.vd-play span { width:4.75rem; height:4.75rem; border-radius:50%; display:grid; place-items:center; background:rgba(255,255,255,.95); color:var(--brand-deep); box-shadow:0 16px 36px -12px rgba(0,0,0,.55); transition:transform .4s var(--ease-expo); }
+.vd-play span svg { width:1.9rem; height:1.9rem; margin-inline-start:.2rem; }
+html[dir="rtl"] .vd-play span svg { margin-inline-start:0; margin-inline-end:.2rem; }
+.vd-play:hover span { transform:scale(1.08); }
+.vd-play:focus-visible span { outline:3px solid var(--brand-light); outline-offset:3px; }
+.vd-player.is-playing .vd-play { opacity:0; visibility:hidden; }
+.vd-badge { position:absolute; z-index:4; top:.85rem; inset-inline-start:.85rem; display:inline-flex; align-items:center; gap:.35rem; padding:.35rem .7rem; border-radius:var(--radius-pill); background:rgba(12,20,36,.6); color:#fff; font-size:.72rem; font-weight:500; -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); pointer-events:none; }
+.vd-badge svg { width:.9rem; height:.9rem; }
+.vd-bar { position:absolute; z-index:4; left:0; right:0; bottom:0; display:flex; align-items:center; gap:.6rem; padding:1.6rem .85rem .75rem; color:#fff; background:linear-gradient(to top, rgba(12,20,36,.8), rgba(12,20,36,0)); opacity:0; transition:opacity .3s; }
+.vd-player.is-started .vd-bar { opacity:1; }
+.vd-ctl { width:2.25rem; height:2.25rem; flex:none; border-radius:50%; display:grid; place-items:center; background:rgba(255,255,255,.16); transition:background-color .25s; }
+.vd-ctl:hover { background:rgba(255,255,255,.3); }
+.vd-ctl svg { width:1rem; height:1rem; }
+.vd-range { flex:1; min-width:0; height:1.5rem; -webkit-appearance:none; appearance:none; background:transparent; cursor:pointer; --v:0%; }
+.vd-range::-webkit-slider-runnable-track { height:4px; border-radius:4px; background:linear-gradient(to right, #fff var(--v), rgba(255,255,255,.3) var(--v)); }
+.vd-range::-moz-range-track { height:4px; border-radius:4px; background:linear-gradient(to right, #fff var(--v), rgba(255,255,255,.3) var(--v)); }
+.vd-range::-webkit-slider-thumb { -webkit-appearance:none; width:12px; height:12px; margin-top:-4px; border-radius:50%; background:#fff; border:0; }
+.vd-range::-moz-range-thumb { width:12px; height:12px; border-radius:50%; background:#fff; border:0; }
+.vd-time { flex:none; font-size:.72rem; font-variant-numeric:tabular-nums; opacity:.9; }
+.vd-info { display:flex; flex-direction:column; align-items:flex-start; }
+.vd-info h3 { margin-top:.85rem; font-size:2rem; line-height:1.2; font-weight:500; letter-spacing:-.02em; }
+@media (min-width:640px) { .vd-info h3 { font-size:2.4rem; } }
+.vd-info > p { margin-top:1rem; max-width:34rem; font-size:1rem; line-height:1.8; color:var(--ink-soft); }
+.vd-score { margin-top:1.75rem; display:flex; align-items:center; gap:1rem; padding:1rem 1.25rem; border-radius:1.25rem; background:var(--surface); }
+.vd-score-n { font-size:2.6rem; line-height:1; font-weight:600; color:var(--brand-deep); }
+.vd-score .stars { display:block; color:var(--star); letter-spacing:.1em; font-size:1.05rem; }
+.vd-score small { display:block; margin-top:.15rem; font-size:.82rem; color:var(--ink-soft); }
+.vd-links { margin-top:1.5rem; display:flex; flex-wrap:wrap; gap:.65rem; }
+.testi-note { margin-top:1.25rem; text-align:center; font-size:.78rem; color:var(--ink-soft); }
+.testi-note a { color:var(--brand); text-decoration:underline; text-underline-offset:3px; }
+.t-stars { color:var(--star); letter-spacing:.08em; font-size:.95rem; }
+
+/* =========================================================
+   LOCATION / MAP
+   ========================================================= */
+.location { padding-top:5rem; padding-bottom:5rem; }
+@media (min-width:640px) { .location { padding-top:6rem; padding-bottom:6rem; } }
+.loc-grid { display:grid; grid-template-columns:1fr; gap:1.25rem; max-width:84rem; margin:0 auto; }
+@media (min-width:1024px) { .loc-grid { grid-template-columns:minmax(0, 1fr) minmax(0, 1.6fr); gap:1.5rem; align-items:stretch; } }
+.loc-info { background:var(--surface); border-radius:var(--radius-card-lg); padding:2rem 1.5rem; display:flex; flex-direction:column; align-items:flex-start; }
+@media (min-width:640px) { .loc-info { padding:2.5rem; } }
+.loc-list { margin:2rem 0; display:flex; flex-direction:column; gap:1.25rem; width:100%; }
+.loc-list > div { border-top:1px solid var(--hairline); padding-top:1rem; }
+.loc-list dt { font-size:.75rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--brand); }
+html[dir="rtl"] .loc-list dt { font-size:.85rem; letter-spacing:0; }
+.loc-list dd { margin-top:.4rem; font-size:1rem; line-height:1.7; }
+.loc-sub { margin-top:1rem; font-size:.95rem; line-height:1.7; color:var(--ink-soft); max-width:28rem; }
+.loc-list dt { display:flex; align-items:center; gap:.4rem; }
+.loc-list dt svg { width:1rem; height:1rem; flex:none; }
+.loc-actions { margin-top:auto; width:100%; display:flex; flex-direction:column; gap:.75rem; }
+.loc-wa { align-self:flex-start; }
+.loc-row { display:flex; flex-wrap:wrap; gap:.6rem; }
+.loc-ghost {
+  display:inline-flex; align-items:center; justify-content:center; gap:.45rem; padding:.65rem 1.1rem; min-height:2.75rem;
+  border-radius:var(--radius-pill); border:1px solid var(--hairline); background:var(--background); color:var(--brand-deep);
+  font:inherit; font-size:.9rem; font-weight:500; cursor:pointer; transition:border-color .25s, color .25s, background-color .25s;
+  -webkit-tap-highlight-color:transparent;
+}
+.loc-ghost:hover { border-color:var(--brand); color:var(--brand); }
+.loc-ghost:active { transform:scale(.97); }
+.loc-ghost:focus-visible { outline:2px solid var(--brand); outline-offset:2px; }
+.loc-ghost svg { width:1.05rem; height:1.05rem; color:var(--brand); flex:none; }
+.loc-ghost.is-done { border-color:var(--wa-deep); color:var(--wa-deep); }
+.loc-ghost.is-done svg { color:var(--wa-deep); }
+@media (max-width:479.98px) { .loc-row .loc-ghost { flex:1 1 100%; } .loc-wa { align-self:stretch; justify-content:center; } }
+/* opening hours: badge + weekly list */
+.loc-open {
+  margin-inline-start:auto; display:inline-flex; align-items:center; gap:.35rem; padding:.25rem .65rem; border-radius:var(--radius-pill);
+  background:var(--hairline); color:var(--ink-soft); font-size:.72rem; font-weight:600; letter-spacing:0; text-transform:none;
+}
+.loc-open::before { content:""; width:.45rem; height:.45rem; border-radius:50%; background:currentColor; }
+.loc-open.is-open { background:#e4f7ec; color:var(--wa-deep); }
+.loc-days { display:flex; flex-direction:column; gap:.1rem; }
+.loc-days li { display:flex; justify-content:space-between; gap:1rem; padding:.3rem .6rem; margin-inline:-.6rem; border-radius:.6rem; font-size:.92rem; line-height:1.5; }
+.loc-days li.is-off span:last-child { color:var(--ink-soft); }
+.loc-days li.is-today { background:var(--background); font-weight:600; color:var(--brand-deep); }
+.loc-days small { font-size:.7rem; font-weight:600; color:var(--brand); margin-inline-start:.3rem; }
+
+/* map card: map stage + attached address bar */
+.loc-link { color:var(--brand-deep); font-weight:600; }
+.loc-stars { color:#f5a623; letter-spacing:.08em; }
+a.loc-ghost { text-decoration:none; }
+.loc-map.is-active { border-color:var(--brand-light); }
+.loc-map {
+  position:relative; isolation:isolate; z-index:0; width:100%; min-width:0; display:flex; flex-direction:column; border-radius:var(--radius-card-lg); overflow:hidden;
+  background:var(--background); border:1px solid var(--hairline); box-shadow:0 18px 40px -26px rgba(19,41,75,.35);
+}
+.loc-map-stage { position:relative; height:clamp(19rem, 72vw, 24rem); background:linear-gradient(180deg, #eaf1fb, #dbe7f7); }
+@media (min-width:1024px) { .loc-map-stage { flex:1; height:auto; min-height:26rem; } }
+.loc-map-canvas { position:absolute; inset:0; font:inherit; background:#f2f4f7; }
+/* crisp cartography: OSM tiles shown unfiltered (full-contrast street names, districts & landmarks) */
+.loc-map-canvas .leaflet-control-attribution { font-size:.62rem; background:rgba(255,255,255,.85); border-radius:.4rem 0 0 0; }
+.loc-map-canvas .leaflet-top.leaflet-right { margin:.25rem; }
+.loc-map-canvas .leaflet-bar a { width:2.4rem; height:2.4rem; line-height:2.4rem; font-size:1.25rem; color:var(--brand-deep); }
+.loc-map-canvas .leaflet-bar a:hover { color:var(--brand); background:#f5f8fd; }
+.loc-map-canvas .leaflet-bar { border:0; box-shadow:0 8px 24px -10px rgba(19,41,75,.45); border-radius:.75rem; overflow:hidden; }
+/* transient interaction hint */
+.loc-hint {
+  position:absolute; z-index:600; left:50%; bottom:1.75rem; translate:-50% .5rem; max-width:calc(100% - 2rem); width:max-content;
+  padding:.5rem .9rem; border-radius:var(--radius-pill); background:rgba(19,41,75,.86); color:#fff; font-size:.8rem; line-height:1.4; text-align:center;
+  opacity:0; pointer-events:none; transition:opacity .25s, translate .35s var(--ease-expo);
+}
+.loc-hint.is-on { opacity:1; translate:-50% 0; }
+.loc-map-card { position:absolute; z-index:500; bottom:1.5rem; left:.75rem; max-width:calc(100% - 4.75rem); display:flex; flex-direction:column; align-items:flex-start; gap:.2rem; padding:.7rem .9rem; border-radius:.75rem; background:#fff; color:var(--ink); font-size:.8rem; line-height:1.45; box-shadow:0 8px 24px -10px rgba(19,41,75,.45); }
+.loc-map-card:focus-visible { outline:2px solid var(--brand); outline-offset:2px; }
+.loc-recenter { display:grid; place-items:center; cursor:pointer; background:#fff; border:0; width:2.4rem; height:2.4rem; padding:0; color:var(--brand-deep); }
+.loc-recenter svg { width:1.15rem; height:1.15rem; }
+.loc-map-card strong { display:inline-flex; align-items:center; gap:.4rem; color:var(--brand); font-size:.9rem; }
+.loc-map-card svg { width:.95rem; height:.95rem; flex:none; }
+.loc-map-fallback { position:absolute; inset:0; display:grid; place-items:center; padding:1.5rem; text-align:center; color:var(--brand-deep); font-size:.95rem; line-height:1.7; }
+.loc-pin { filter:drop-shadow(0 6px 10px rgba(19,41,75,.35)); }
+.loc-pin svg { width:100%; height:100%; display:block; }
+.loc-map-canvas .leaflet-popup-content-wrapper { border-radius:.9rem; box-shadow:0 18px 40px -18px rgba(19,41,75,.45); }
+.loc-map-canvas .leaflet-popup-content { margin:.8rem 1rem; font-family:inherit; font-size:.85rem; line-height:1.6; color:var(--ink); text-align:center; }
+.loc-pop strong { display:block; color:var(--brand-deep); font-size:.95rem; margin-bottom:.15rem; }
+.loc-map-fallback { position:absolute; inset:0; display:grid; place-items:center; padding:1.5rem; text-align:center; color:var(--brand-deep); font-size:.95rem; line-height:1.7; }
+/* attached bottom bar: address (reading-start side) + directions (opposite side) */
+.loc-bar { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.85rem 1.1rem; border-top:1px solid var(--hairline); background:var(--background); }
+.loc-bar-addr { display:flex; align-items:flex-start; gap:.5rem; min-width:0; font-size:.88rem; line-height:1.55; color:var(--ink); }
+.loc-bar-addr svg { width:1.1rem; height:1.1rem; flex:none; margin-top:.15rem; color:var(--brand); }
+/* directions: clean blue text link (as on an embedded Google map), with a comfortable tap target */
+.loc-dir {
+  flex:none; display:inline-flex; align-items:center; gap:.35rem; padding:.5rem .7rem; margin-inline-end:-.7rem; min-height:2.75rem; border-radius:.6rem;
+  color:var(--brand); font-size:.92rem; font-weight:700; transition:background-color .25s, color .25s;
+}
+.loc-dir:hover { background:#eef3fc; color:var(--brand-deep); }
+.loc-dir:focus-visible { outline:2px solid var(--brand-light); outline-offset:2px; }
+.loc-dir svg { width:1.1rem; height:1.1rem; }
+
+/* =========================================================
+   STATS
+   ========================================================= */
+.stats { background:var(--brand-deep); color:#fff; border-radius:var(--radius-card-lg); margin-top:.75rem; padding-top:5rem; padding-bottom:5rem; }
+.stats dl { display:grid; grid-template-columns:1fr; gap:1rem; margin-top:3rem; }
+@media (min-width:640px) { .stats dl { grid-template-columns:repeat(2, 1fr); } }
+@media (min-width:1024px) { .stats dl { grid-template-columns:repeat(4, 1fr); } }
+.stat { border:1px solid rgba(255,255,255,.15); background:rgba(255,255,255,.07); border-radius:var(--radius-card); padding:1.5rem; }
+.stat-ico { width:2.75rem; height:2.75rem; display:grid; place-items:center; border-radius:var(--radius-pill); background:rgba(255,255,255,.12); margin-bottom:1.25rem; }
+.stat-ico svg { width:1.35rem; height:1.35rem; }
+.stat-v { display:block; font-size:1.35rem; line-height:1.35; font-weight:600; }
+.stat-l { font-size:.95rem; line-height:1.7; color:rgba(255,255,255,.75); margin-top:.6rem; }
+
+/* =========================================================
+   TESTIMONIALS MARQUEE
+   ========================================================= */
+.testi { background:var(--background); padding:5rem 0; }
+@media (min-width:640px) { .testi { padding:6rem 0; } }
+.marquee {
+  margin-top:3.5rem; overflow:hidden; position:relative;
+  -webkit-mask-image:linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+  mask-image:linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+}
+.mq-track { display:flex; width:max-content; animation:mq-ltr 55s linear infinite; padding:.75rem 0; }
+.mq-group { display:flex; align-items:stretch; gap:1.25rem; padding-right:1.25rem; }
+.mq-item { display:flex; width:18rem; flex:none; }
+@media (min-width:640px) { .mq-item { width:24rem; } }
+@media (min-width:1024px) { .mq-item { width:26rem; } }
+@keyframes mq-ltr { from { transform:translate3d(-50%,0,0); } to { transform:translate3d(0,0,0); } }
+@media (hover:hover) and (min-width:769px) { .marquee:hover .mq-track { animation-play-state:paused; } }
+.marquee.is-static { -webkit-mask-image:none; mask-image:none; }
+.marquee.is-static .mq-track { animation:none; margin-inline:auto; }
+.marquee.is-static .mq-group { padding-right:0; }
+.t-card { width:100%; display:flex; flex-direction:column; justify-content:space-between; border-radius:var(--radius-card); background:var(--surface); padding:1.75rem; }
+html[dir="rtl"] .t-card { direction:rtl; text-align:right; }
+.q-glyph { display:block; width:2.25rem; height:2.25rem; color:var(--brand); }
+html[dir="rtl"] .q-glyph { transform:scaleX(-1); }
+.t-card blockquote { font-size:1.125rem; line-height:1.625; color:var(--ink); margin-top:1rem; }
+html[dir="rtl"] .t-card blockquote { line-height:1.8; }
+.t-card figcaption { margin-top:1.5rem; padding-top:1rem; border-top:1px solid var(--hairline); display:flex; flex-direction:column; }
+.t-name { font-weight:500; }
+.t-role { font-size:.875rem; line-height:1.25rem; color:var(--ink-soft); }
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+.footer { background:var(--brand-deep); color:#fff; border-radius:var(--radius-card-lg); margin-top:.75rem; padding-top:3.5rem; padding-bottom:3.5rem; }
+@media (min-width:640px) { .footer { padding-top:4rem; padding-bottom:4rem; } }
+.f-cta { border-bottom:1px solid rgba(255,255,255,.15); padding-bottom:3.5rem; display:flex; flex-direction:column; gap:2rem; }
+@media (min-width:640px) { .f-cta { flex-direction:row; justify-content:space-between; align-items:flex-end; } }
+.f-cta-title { font-size:3.75rem; line-height:.92; font-weight:500; letter-spacing:-.025em; margin-top:1rem; }
+html[dir="rtl"] .f-cta-title { line-height:1.2; }
+@media (max-width:639px) { html[dir="rtl"] .f-cta-title { font-size:3rem; } }
+.f-cols { padding:3.5rem 0; display:grid; grid-template-columns:repeat(2, 1fr); gap:2.5rem; }
+.f-brand-col { grid-column:1 / -1; max-width:20rem; }
+@media (min-width:768px) { .f-cols { grid-template-columns:1.4fr 1fr 1fr 1fr; } .f-brand-col { grid-column:auto; } }
+.f-brand { display:flex; align-items:center; gap:.5rem; font-size:1.125rem; line-height:1.75rem; font-weight:500; text-transform:uppercase; letter-spacing:.2em; }
+.f-blurb { font-size:.875rem; line-height:1.25rem; color:rgba(255,255,255,.65); margin-top:1rem; }
+html[dir="rtl"] .f-blurb { line-height:1.7; }
+.f-addr { margin-top:1.5rem; display:flex; flex-direction:column; align-items:flex-start; gap:.35rem; font-size:.875rem; line-height:1.25rem; color:rgba(255,255,255,.8); }
+.f-addr a:hover { color:#fff; text-decoration:underline; text-underline-offset:3px; }
+.f-addr .muted { color:rgba(255,255,255,.55); }
+.f-col h3 { font-size:.75rem; line-height:1rem; font-weight:500; text-transform:uppercase; letter-spacing:.2em; color:rgba(255,255,255,.5); }
+.f-col ul { margin-top:1rem; display:flex; flex-direction:column; gap:.75rem; font-size:.875rem; line-height:1.25rem; color:rgba(255,255,255,.8); }
+.f-col a:hover { color:#fff; }
+.f-bottom { border-top:1px solid rgba(255,255,255,.15); padding-top:2rem; display:flex; flex-direction:column; gap:1.25rem; font-size:.875rem; line-height:1.25rem; color:rgba(255,255,255,.6); }
+@media (min-width:640px) { .f-bottom { flex-direction:row; justify-content:space-between; align-items:center; } }
+.f-bottom nav ul { display:flex; flex-wrap:wrap; gap:1.25rem; }
+.f-bottom a:hover { color:#fff; }
+
+/* =========================================================
+   MENU OVERLAY
+   ========================================================= */
+.menu { position:fixed; inset:0; z-index:70; display:flex; flex-direction:column; pointer-events:none; visibility:hidden; }
+.menu.is-open { pointer-events:auto; visibility:visible; }
+.menu.is-closing { visibility:visible; }
+.menu-bd { position:absolute; inset:0; background:var(--brand-deep); opacity:0; }
+.menu-panel { position:relative; height:100%; padding:.5rem; color:#fff; display:flex; flex-direction:column; opacity:0; }
+@media (min-width:640px) { .menu-panel { padding:.75rem; } }
+.menu-inner { flex:1; display:flex; flex-direction:column; padding:1.5rem 1.5rem; overflow-y:auto; }
+@media (min-width:640px) { .menu-inner { padding:2rem 2.5rem; } }
+.menu-top { display:flex; align-items:center; justify-content:space-between; font-size:.75rem; }
+.menu-brand { display:flex; align-items:center; gap:.5rem; font-size:1rem; line-height:1.5rem; font-weight:500; text-transform:uppercase; letter-spacing:.2em; }
+.close-btn { width:2.5rem; height:2.5rem; display:grid; place-items:center; border-radius:var(--radius-pill); background:rgba(255,255,255,.15); transition:background-color .25s; }
+.close-btn:hover { background:rgba(255,255,255,.25); }
+.close-btn .x-rot { display:block; }
+.close-btn svg { width:1.1rem; height:1.1rem; }
+.menu-nav { flex:1; display:flex; flex-direction:column; justify-content:center; gap:.5rem; padding:2rem 0; }
+.menu-link { display:block; width:max-content; max-width:100%; font-size:3rem; line-height:1.05; font-weight:500; letter-spacing:-.025em; transition:color .25s; }
+@media (min-width:640px) { .menu-link { font-size:4.5rem; } }
+html[dir="rtl"] .menu-link { line-height:1.35; }
+.menu-link:hover { color:var(--brand-light); }
+.menu-bottom { border-top:1px solid rgba(255,255,255,.15); padding-top:2rem; display:flex; flex-direction:column; gap:1.5rem; }
+@media (min-width:640px) { .menu-bottom { flex-direction:row; justify-content:space-between; align-items:center; } }
+.menu-bottom-r { display:flex; flex-wrap:wrap; align-items:center; gap:1.5rem; }
+.menu-social ul { display:flex; flex-wrap:wrap; gap:1.25rem; font-size:.875rem; color:rgba(255,255,255,.7); }
+.menu-social a:hover { color:#fff; }
+
+/* =========================================================
+   FLOATING WHATSAPP
+   ========================================================= */
+.wa-float {
+  position:fixed; z-index:60; bottom:1rem; inset-inline-end:1rem;
+  width:3.5rem; height:3.5rem; border-radius:var(--radius-pill); background:var(--wa); color:#fff;
+  display:grid; place-items:center; box-shadow:0 14px 30px -10px rgba(18,140,126,.65), 0 4px 10px -4px rgba(19,41,75,.3);
+  opacity:0; transition:background-color .3s;
+}
+@media (min-width:640px) { .wa-float { bottom:1.5rem; inset-inline-end:1.5rem; width:4rem; height:4rem; } }
+.wa-float:hover { background:var(--wa-deep); }
+.wa-float .wa-ico { width:1.75rem; height:1.75rem; position:relative; z-index:1; }
+@media (min-width:640px) { .wa-float .wa-ico { width:2rem; height:2rem; } }
+.wa-ring { position:absolute; inset:0; border-radius:inherit; background:var(--wa); animation:wa-pulse 2.6s var(--ease-quart) infinite; }
+@keyframes wa-pulse { 0% { transform:scale(1); opacity:.55; } 70%, 100% { transform:scale(1.55); opacity:0; } }
+.wa-tip {
+  position:absolute; inset-inline-end:calc(100% + .75rem); top:50%; translate:0 -50%;
+  background:var(--ink); color:#fff; font-size:.75rem; line-height:1rem; font-weight:500; text-transform:uppercase; letter-spacing:.06em;
+  padding:.55rem .9rem; border-radius:var(--radius-pill); white-space:nowrap; pointer-events:none;
+  opacity:0; transform:translateX(8px); transition:opacity .3s, transform .4s var(--ease-expo);
+}
+html[dir="rtl"] .wa-tip { transform:translateX(-8px); font-size:.82rem; }
+@media (hover:hover) and (min-width:769px) { .wa-float:hover .wa-tip, .wa-float:focus-visible .wa-tip { opacity:1; transform:none; } }
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+@media (prefers-reduced-motion: reduce) {
+  .loader.is-exit { transition:none; }
+  .mq-track { animation:none; }
+  .marquee { overflow-x:auto; }
+  .wa-ring { animation:none; opacity:0; }
+  .sp-in, .sp-fade { transition-duration:1ms !important; }
+}
+
+/* =========================================================
+   Layout adjustments to the base template
+   ========================================================= */
+.services { border-radius:var(--radius-card-lg); margin-top:.75rem; padding-bottom:6rem; }
+.faq { margin-top:.75rem; background:var(--surface); }
+.faq-item { background:var(--background); }
+.testi { border-radius:var(--radius-card-lg); margin-top:.75rem; }
+.location { background:var(--background); }
+.pill--ig { background:linear-gradient(45deg, #f58529, #dd2a7b 50%, #8134af); color:#fff; }
+.pill--ig:hover { filter:brightness(1.08); }
+.pill--wa { background:var(--wa); color:#fff; }
+.pill--wa:hover { background:var(--wa-deep); }
+.pill svg.pill-ico { width:1.05rem; height:1.05rem; }
+
+/* location: two phone numbers, each with call + WhatsApp */
+.loc-phones { display:flex; flex-direction:column; gap:.6rem; }
+.loc-phone { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.5rem 1rem; }
+.loc-phone .loc-link { font-size:1.1rem; letter-spacing:.02em; }
+.loc-phone-act { display:flex; gap:.4rem; }
+.loc-mini { display:inline-flex; align-items:center; gap:.35rem; min-height:2.4rem; padding:.4rem .8rem; border-radius:var(--radius-pill); border:1px solid var(--hairline); background:var(--background); color:var(--brand-deep); font-size:.82rem; font-weight:500; transition:border-color .25s, color .25s, background-color .25s; }
+.loc-mini:hover { border-color:var(--brand); color:var(--brand); }
+.loc-mini svg { width:.95rem; height:.95rem; flex:none; }
+.loc-mini--wa { background:var(--wa); border-color:var(--wa); color:#fff; }
+.loc-mini--wa:hover { background:var(--wa-deep); border-color:var(--wa-deep); color:#fff; }
+.loc-social { display:flex; flex-wrap:wrap; gap:.4rem .9rem; }
+.loc-social a { display:inline-flex; align-items:center; gap:.35rem; color:var(--brand-deep); font-weight:500; }
+.loc-social a:hover { color:var(--brand); text-decoration:underline; text-underline-offset:3px; }
+.loc-social svg { width:1rem; height:1rem; color:#dd2a7b; }
+.loc-small { display:block; margin-top:.25rem; font-size:.8rem; color:var(--ink-soft); }
+.f-addr a { unicode-bidi:isolate; }
+
+/* wisdom-tooth case slider (scroll-snap: native swipe on touch, drag with the mouse) */
+.sg-slider { position:relative; min-width:0; }
+@media (min-width:1024px) { .sg-slider { position:sticky; top:1.5rem; } }
+.sg-track { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; border-radius:1.4rem; overscroll-behavior-x:contain; -webkit-overflow-scrolling:touch; touch-action:pan-x pan-y; background:#0c1424; box-shadow:0 26px 50px -30px rgba(19,41,75,.6); }
+.sg-track::-webkit-scrollbar { display:none; }
+.sg-track:focus-visible { outline:3px solid var(--brand-light); outline-offset:3px; }
+.sg-track.is-dragging { scroll-snap-type:none; scroll-behavior:auto; cursor:grabbing; user-select:none; }
+@media (hover:hover) and (pointer:fine) { .sg-track { cursor:grab; } }
+.sg-slide { flex:0 0 100%; scroll-snap-align:start; }
+.sg-slide .sg-shot { aspect-ratio:4 / 3; border-radius:0; }
+.sg-slide .sg-shot img { -webkit-user-drag:none; pointer-events:none; }
+.sg-slide .sg-cap { display:flex; align-items:center; gap:.55rem; inset-inline-end:4rem; }
+.sg-slide .sg-zoom { top:auto; bottom:.75rem; }
+.sg-tag { flex:none; padding:.3rem .75rem; border-radius:var(--radius-pill); background:#fff; color:var(--ink); font-size:.75rem; font-weight:600; }
+.sg-tag--after { background:var(--brand); color:#fff; }
+.sg-ctrl { margin-top:1rem; display:flex; align-items:center; justify-content:center; gap:1rem; }
+.sg-count { font-size:.8rem; color:var(--ink-soft); min-width:3.5rem; text-align:center; }
+/* New Smile hero: clinic photo as a clear full background, no collage tiles beside the text */
+.hero-plate-inner .hero-bg { filter:none; transform:none; object-position:center 38%; }
+/* neutral, light shading behind the text only — no colour tint on the photo */
+.hero-overlay { background:
+  linear-gradient(to bottom, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 62%, rgba(0,0,0,.45) 100%),
+  linear-gradient(to left, rgba(0,0,0,.62) 0%, rgba(0,0,0,.34) 40%, rgba(0,0,0,0) 64%); }
+html[dir="ltr"] .hero-overlay { background:
+  linear-gradient(to bottom, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 62%, rgba(0,0,0,.45) 100%),
+  linear-gradient(to right, rgba(0,0,0,.62) 0%, rgba(0,0,0,.34) 40%, rgba(0,0,0,0) 64%); }
+@media (max-width:899px) { .hero-overlay, html[dir="ltr"] .hero-overlay { background:linear-gradient(to bottom, rgba(0,0,0,.45), rgba(0,0,0,.2) 45%, rgba(0,0,0,.5)); } }
+.hero-lead, .hero-title, .hero-tagline, .hero-meta { text-shadow:0 1px 3px rgba(0,0,0,.55), 0 2px 14px rgba(0,0,0,.5); }
+.hero-intro { grid-template-columns:minmax(0, 40rem) !important; }
+@media (max-width:899px) { .hero { min-height:calc(100svh - 1rem); } }
+/* a photo that is not in images/ yet: its whole frame is removed (no empty boxes) */
+.is-missing { display:none !important; }
+/* ---------- Patient video block (assets/videos/clinic-review.mp4) ---------- */
+.pv { background:var(--background); border-radius:var(--radius-card-lg); margin-top:.75rem; padding-top:5rem; padding-bottom:5rem; }
+@media (min-width:640px) { .pv { padding-top:6rem; padding-bottom:6rem; } }
+.pv .vd-grid { margin:0 auto; }
+.pv-title { margin-top:.85rem; font-size:2.4rem; line-height:1.2; font-weight:500; letter-spacing:-.02em; }
+@media (min-width:640px) { .pv-title { font-size:3rem; } }
+.pv-cta { margin-top:1.75rem; }
+/* Facebook reel recording: hide the app bars (top 5% / bottom 15% of the 704×1190 frame) */
+.vd-frame[data-crop="fb"] { --vd-ratio:704 / 952; }
+.vd-frame[data-crop="fb"] video { inset:auto; left:0; top:-6.25%; height:125%; }
+.vd-frame[data-crop="none"] { --vd-ratio:704 / 1190; }
+/* ---------- Facebook follow card (under the doctor's bio) ---------- */
+.ab-fbcard { margin-top:1.25rem; width:100%; max-width:44rem; }
+.ab-fbcard[hidden] { display:none !important; }
+.ab-fbcard .ab-ig-ico { background:#1877f2; }
+.ab-fbcard:hover { border-color:#1877f255; box-shadow:0 14px 30px -20px rgba(24,119,242,.45); }
+/* ---------- Patient reviews strip (assets/images/reviews/) ---------- */
+.rvs { background:var(--background); border-radius:var(--radius-card-lg); margin-top:.75rem; padding-top:5rem; padding-bottom:4.5rem; overflow:hidden; }
+@media (min-width:640px) { .rvs { padding-top:6rem; padding-bottom:5.5rem; } }
+.rvs-head { text-align:center; display:flex; flex-direction:column; align-items:center; }
+.rvs-title { margin-top:.85rem; font-size:2.4rem; line-height:1.2; font-weight:500; letter-spacing:-.02em; }
+@media (min-width:640px) { .rvs-title { font-size:3rem; } }
+.rvs-sub { max-width:36rem; margin-top:1rem; font-size:.95rem; line-height:1.7; color:var(--ink-soft); }
+.rvs-viewport { direction:ltr; margin-top:2.75rem; overflow:hidden; -webkit-mask-image:linear-gradient(to right, transparent, #000 7%, #000 93%, transparent); mask-image:linear-gradient(to right, transparent, #000 7%, #000 93%, transparent); }
+.rvs-track { display:flex; align-items:center; width:max-content; padding:1rem 0 2rem; animation:rvs-loop var(--rvs-dur, 36s) linear infinite; }
+@media (hover:hover) and (pointer:fine) { .rvs-viewport:hover .rvs-track { animation-play-state:paused; } }
+@keyframes rvs-loop { to { transform:translateX(-50%); } }
+.rvs-card { flex:none; width:20rem; height:12.5rem; margin-right:1.25rem; padding:1.2rem 1.3rem; display:flex; flex-direction:column; gap:.85rem; text-align:start; border-radius:1.25rem; background:#fff; border:1px solid var(--hairline); box-shadow:0 18px 40px -28px rgba(19,41,75,.45); font-family:"IBM Plex Sans Arabic", "Onest", system-ui, sans-serif; transition:transform .35s var(--ease-expo), box-shadow .35s var(--ease-expo); }
+@media (hover:hover) and (pointer:fine) { .rvs-card:hover { transform:translateY(-4px); box-shadow:0 26px 50px -28px rgba(19,41,75,.55); } }
+.rvs-top { display:flex; align-items:center; gap:.75rem; width:100%; }
+.rvs-av { width:2.75rem; height:2.75rem; flex:none; border-radius:50%; overflow:hidden; display:grid; place-items:center; background:var(--brand); color:#fff; font-weight:600; font-size:1.1rem; }
+.rvs-av img { width:100%; height:100%; object-fit:cover; }
+.rvs-who { flex:1; min-width:0; display:flex; flex-direction:column; align-items:flex-start; }
+.rvs-who strong { max-width:100%; font-size:.95rem; line-height:1.35; font-weight:600; color:var(--ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.rvs-src { display:inline-flex; align-items:center; gap:.3rem; margin-top:.1rem; font-size:.75rem; color:var(--ink-soft); }
+.rvs-src svg { width:.8rem; height:.8rem; color:#1877f2; }
+.rvs-fb { width:1.4rem; height:1.4rem; flex:none; color:#1877f2; align-self:flex-start; }
+.rvs-text { font-size:.95rem; line-height:1.75; color:#2b3340; display:-webkit-box; -webkit-line-clamp:4; line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
+@media (max-width:639px) { .rvs-card { width:16rem; height:12rem; margin-right:1rem; padding:1rem 1.1rem; } .rvs-text { font-size:.9rem; } }
+@media (prefers-reduced-motion:reduce) { .rvs-track { animation:none; } .rvs-viewport { overflow-x:auto; } }
+</style>
+<noscript><style>.loader{display:none}</style></noscript>
+<!-- Leaflet (interactive OpenStreetMap map in the location section) -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+</head>
+<body>
+
+<!-- ================= ICON SPRITE ================= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-tooth" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.6C10.7 4.5 9.4 3.8 7.8 3.8 5.1 3.8 3.5 5.9 3.8 8.7c.2 2 1 3.4 1.6 5.4.6 1.9.8 4.2 1.4 5.8.3.8.8 1.4 1.5 1.4 1 0 1.4-.9 1.7-2l.6-2.7c.3-1.3.8-1.9 1.4-1.9s1.1.6 1.4 1.9l.6 2.7c.3 1.1.7 2 1.7 2 .7 0 1.2-.6 1.5-1.4.6-1.6.8-3.9 1.4-5.8.6-2 1.4-3.4 1.6-5.4.3-2.8-1.3-4.9-4-4.9-1.6 0-2.9.7-4.2 1.8z"/><path d="M8.6 6.7c1.2.7 2.3 1 3.4 1"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3c-2.5 2.6-3.8 5.6-3.8 9s1.3 6.4 3.8 9"/></g></symbol>
+    <symbol id="i-drag" viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path fill="currentColor" d="M9.6 5C6 6.4 3.5 9.5 3.5 13.6V19h6.2v-6.2H6.6c0-2.6 1.4-4.6 4-5.7L9.6 5zm10 0C16 6.4 13.5 9.5 13.5 13.6V19h6.2v-6.2h-3.1c0-2.6 1.4-4.6 4-5.7L19.6 5z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-implant" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3.5h9a2.5 2.5 0 0 1 0 5h-9a2.5 2.5 0 0 1 0-5z"/><path d="M8.8 11.5h6.4M9.4 14.5h5.2M10 17.5h4M12 8.5v12"/></g></symbol>
+    <symbol id="i-braces" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12h19"/><rect x="4.2" y="8.8" width="4" height="6.4" rx="1.2"/><rect x="10" y="8.8" width="4" height="6.4" rx="1.2"/><rect x="15.8" y="8.8" width="4" height="6.4" rx="1.2"/></g></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9z"/><path d="M18.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></g></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M7.8 13.5c1 1.8 2.5 2.7 4.2 2.7s3.2-.9 4.2-2.7"/><path d="M9 9.5h.01M15 9.5h.01"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></g></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="8.5" width="11" height="11" rx="2.2"/><path d="M15.5 8.5V6.7a2.2 2.2 0 0 0-2.2-2.2H6.7a2.2 2.2 0 0 0-2.2 2.2v6.6a2.2 2.2 0 0 0 2.2 2.2h1.8"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><path d="M12 2.8l9.2 9.2-9.2 9.2L2.8 12zM9 14v-2.5a1.5 1.5 0 0 1 1.5-1.5H15M13 8l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.3-7 10-4-1.7-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/></g></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21.5v-8h2.7l.4-3.2h-3.1V8.3c0-.9.3-1.6 1.6-1.6h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.3H7.4v3.2h2.8v8z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+    <symbol id="i-surgery" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 3.5c-3 0-7.4 3.6-10.8 7.9l2.9 2.9c4.3-3.4 7.9-7.8 7.9-10.8z"/><path d="M9.7 11.4L3.5 20.5l9.1-6.2"/></g></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.4 6.6h.01"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21 16.4v2.7a1.8 1.8 0 0 1-2 1.8 17.8 17.8 0 0 1-7.8-2.8 17.5 17.5 0 0 1-5.4-5.4A17.8 17.8 0 0 1 3 4.9a1.8 1.8 0 0 1 1.8-2h2.7a1.8 1.8 0 0 1 1.8 1.6c.1.9.3 1.7.6 2.5a1.8 1.8 0 0 1-.4 1.9L8.3 10a14.4 14.4 0 0 0 5.4 5.4l1.2-1.2a1.8 1.8 0 0 1 1.9-.4c.8.3 1.6.5 2.5.6a1.8 1.8 0 0 1 1.7 2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7.5 4.8v14.4c0 .8.9 1.3 1.6.9l11.2-7.2c.6-.4.6-1.4 0-1.8L9.1 3.9c-.7-.4-1.6.1-1.6.9z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><g fill="currentColor"><rect x="6" y="4.5" width="4" height="15" rx="1.2"/><rect x="14" y="4.5" width="4" height="15" rx="1.2"/></g></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.5a8 8 0 0 1 0 11"/></g></symbol>
+    <symbol id="i-muted" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></g></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20M10.5 8v5M8 10.5h5"/></g></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 5.5l6.5 6.5L9 18.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.4-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.6 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ================= LOADER ================= -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-mark" id="loaderMark">
+    <svg><use href="#i-tooth"/></svg>
+    <span data-i18n="brand.name"></span>
+  </div>
+  <div class="loader-track"><div class="loader-fill"></div></div>
+</div>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-plate" aria-hidden="true">
+      <div class="hero-plate-inner" id="heroPlate">
+        <!-- HERO BACKGROUND — images/hero-clinic.jpg (clear clinic photo behind the hero text) -->
+        <img class="hero-bg" src="images/hero-clinic.jpg" alt="" decoding="async" />
+        <div class="hero-overlay"></div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <nav class="hdr-nav" data-i18n-attr="aria-label:nav.primary">
+        <a href="#about" data-i18n="nav.about"></a>
+        <a href="#results" data-i18n="nav.results"></a>
+        <a href="#location" data-i18n="nav.contact"></a>
+      </nav>
+      <a class="brand" href="#top" data-i18n-attr="aria-label:brand.home">
+        <svg class="mark" aria-hidden="true"><use href="#i-tooth"/></svg>
+        <span data-i18n="brand.name"></span>
+      </a>
+      <div class="hdr-right">
+        <button class="glass-btn lang-btn" type="button" data-lang-toggle data-i18n-attr="aria-label:lang.label">
+          <svg aria-hidden="true"><use href="#i-globe"/></svg><span data-i18n="lang.short"></span>
+        </button>
+        <a class="hdr-book" data-wa="" target="_blank" rel="noopener noreferrer" data-i18n-attr="aria-label:nav.bookAria">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="nav.book"></span>
+        </a>
+        <button class="glass-btn burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:nav.open">
+          <i></i><i></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="hero-title-wrap">
+      <h1 id="hero-title" class="hero-title" dir="ltr" data-split="words" data-stagger="140" data-duration="1100" data-trigger="ready" data-i18n="hero.title"></h1>
+      <div class="hero-intro">
+        <div class="hero-copy">
+          <p class="hero-lead" data-split="fade" data-stagger="18" data-delay="500" data-duration="800" data-trigger="ready" data-i18n="hero.lead"></p>
+          <!-- Doctor identity chip (text only) -->
+          <a class="hero-doc glass" href="#about" data-iv="y:20" data-iv-delay="700" data-iv-cfg="200,26" data-iv-gate>
+            <span><strong data-i18n="about.name"></strong><small data-i18n="about.role"></small></span>
+          </a>
+          <div class="hero-meta" data-iv="y:16" data-iv-delay="820" data-iv-cfg="200,26" data-iv-gate>
+            <a href="tel:+213659276867" dir="ltr"><svg aria-hidden="true"><use href="#i-phone"/></svg>0659 27 68 67</a>
+            <a href="#location"><svg aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="hero.place"></span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-bottom">
+      <p class="hero-tagline" data-split="lines" data-delay="350" data-stagger="110" data-duration="900" data-trigger="ready" data-i18n="hero.tagline"></p>
+      <div class="hero-cluster">
+        <a class="member glass" id="heroWa" data-wa="" target="_blank" rel="noopener noreferrer" data-iv="y:28" data-iv-delay="780" data-iv-cfg="200,26" data-iv-gate>
+          <span class="member-ico" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>
+          <span class="member-l">
+            <span class="member-v" data-i18n="hero.waTitle"></span>
+            <span class="member-c" data-i18n="hero.waDesc"></span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT THE DOCTOR ================= -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="ab-grid">
+      <aside class="ab-card" data-iv="y:36" data-iv-cfg="190,26">
+        <figure class="ab-cover">
+          <img src="images/hero-clinic.jpg" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:about.roomAlt" />
+          <figcaption><svg aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="about.roomCap"></span></figcaption>
+        </figure>
+        <div class="ab-card-body">
+          <h3 class="ab-name" data-i18n="about.name"></h3>
+          <p class="ab-role" data-i18n="about.role"></p>
+          <p class="ab-place"><svg aria-hidden="true"><use href="#i-pin"/></svg><span dir="ltr">Barika, Algeria</span></p>
+          <div class="ab-actions">
+            <a class="ab-btn ab-btn--call" href="tel:+213659276867"><svg aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="about.call"></span></a>
+            <a class="ab-btn ab-btn--wa" data-wa="" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="about.whatsapp"></span></a>
+          </div>
+        </div>
+      </aside>
+
+      <div class="ab-main">
+        <span class="eyebrow" data-i18n="about.eyebrow"></span>
+        <h2 class="h-stack" id="about-title" data-split="lines" data-i18n="about.title"></h2>
+        <p class="ab-bio" data-iv="y:20" data-iv-cfg="190,26" data-i18n="about.bio"></p>
+        <p class="ab-bio" data-iv="y:20" data-iv-delay="80" data-iv-cfg="190,26" data-i18n="about.bio2"></p>
+        <ul class="ab-points" id="abPoints"></ul>
+        <!-- Facebook follow card — link set in CLINIC.facebook ('' hides it) -->
+        <a class="ab-ig ab-fbcard" id="abFb" target="_blank" rel="noopener noreferrer" hidden>
+          <span class="ab-ig-ico"><svg aria-hidden="true"><use href="#i-facebook"/></svg></span>
+          <span class="ab-ig-txt"><strong data-i18n="about.fbTitle"></strong><small data-i18n="about.fbSub"></small></span>
+          <span class="ab-ig-follow" data-i18n="about.fbFollow"></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="services px" id="services" aria-labelledby="services-title">
+    <span class="eyebrow" data-i18n="services.eyebrow"></span>
+    <h2 class="h-stack" id="services-title" data-split="lines" data-i18n="services.title"></h2>
+    <ul class="svc-grid" id="svcGrid"></ul>
+  </section>
+
+  <!-- ================= BEFORE / AFTER (drag to compare) =================
+       Add a case: put a before + after image of the SAME size/framing in images/ (case-N-before.jpg / case-N-after.jpg),
+       add them to MEDIA.cases and a { title, meta } entry to results.cases in BOTH languages (same order). -->
+  <section class="results px" id="results" aria-labelledby="results-title">
+    <div class="res-head">
+      <span class="eyebrow" data-i18n="results.eyebrow"></span>
+      <h2 class="h-stack" id="results-title" data-split="lines" data-i18n="results.title"></h2>
+      <p class="res-sub" data-i18n="results.sub"></p>
+      <span class="res-demo"><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="results.demo"></span></span>
+    </div>
+    <div class="ba-grid" id="baGrid"></div>
+    <div class="ba-foot" data-iv="y:20" data-iv-cfg="200,24">
+      <a class="pill pill--solid" data-wa="" target="_blank" rel="noopener noreferrer">
+        <svg class="pill-wa" aria-hidden="true"><use href="#i-wa"/></svg>
+        <span data-i18n="results.cta"></span>
+        <span class="pill-arrow"><svg class="dir-flip" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      <p class="ba-note" data-i18n="results.note"></p>
+    </div>
+  </section>
+
+  <!-- ================= PATIENT VIDEO =================
+       FILE: assets/videos/clinic-review.mp4  (MP4 / H.264, portrait)
+       The current file is a Facebook reel recording: data-crop="fb" hides the app bars.
+       For a clean video use data-crop="none" on .vd-frame. -->
+  <section class="pv px" id="video" aria-labelledby="video-title">
+    <div class="vd-grid">
+      <div class="vd-player" id="vdPlayer">
+        <div class="vd-frame" data-crop="fb">
+          <!-- Loaded on demand: no video bytes are downloaded until the visitor presses play.
+               poster = still of the 0.5 s frame (assets/videos/clinic-review-poster.jpg, 716 × 1216). -->
+          <video id="vdVideo" playsinline preload="none" disablepictureinpicture
+                 poster="assets/videos/clinic-review-poster.jpg" data-src="assets/videos/clinic-review.mp4#t=0.5"></video>
+        </div>
+        <button class="vd-play" id="vdPlay" type="button" data-i18n-attr="aria-label:testimonials.play">
+          <span><svg aria-hidden="true"><use href="#i-play"/></svg></span>
+        </button>
+        <div class="vd-bar" dir="ltr">
+          <button class="vd-ctl" id="vdToggle" type="button"><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+          <input class="vd-range" id="vdProgress" type="range" min="0" max="1000" step="1" value="0" data-i18n-attr="aria-label:testimonials.seek" />
+          <span class="vd-time" id="vdTime">0:00</span>
+          <button class="vd-ctl" id="vdMute" type="button"><svg aria-hidden="true"><use href="#i-volume"/></svg></button>
+        </div>
+      </div>
+      <div class="vd-info">
+        <span class="eyebrow" data-i18n="testimonials.eyebrow"></span>
+        <h2 class="pv-title" id="video-title" data-i18n="testimonials.title"></h2>
+        <p data-i18n="testimonials.desc"></p>
+        <a class="pill pill--solid pv-cta" data-wa="" target="_blank" rel="noopener noreferrer">
+          <svg class="pill-wa" aria-hidden="true"><use href="#i-wa"/></svg>
+          <span data-i18n="testimonials.cta"></span>
+          <span class="pill-arrow"><svg class="dir-flip" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PATIENT REVIEWS STRIP =================
+       FILES: assets/images/reviews/review-1.jpg, review-2.jpg … (listed in MEDIA.reviews) -->
+  <section class="rvs" id="reviews" aria-labelledby="reviews-title">
+    <div class="rvs-head px">
+      <span class="eyebrow" data-i18n="reviews.eyebrow"></span>
+      <h2 class="rvs-title" id="reviews-title" data-i18n="reviews.title"></h2>
+      <p class="rvs-sub" data-i18n="reviews.sub"></p>
+    </div>
+    <div class="rvs-viewport">
+      <div class="rvs-track" id="rvsTrack" dir="ltr"></div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="faq px" id="faq" aria-labelledby="faq-title">
+    <div class="faq-head">
+      <span class="eyebrow" data-i18n="faq.eyebrow"></span>
+      <h2 class="h-stack" id="faq-title" data-split="lines" data-i18n="faq.title"></h2>
+      <p class="faq-sub" data-i18n="faq.sub"></p>
+    </div>
+    <div class="faq-list" id="faqList"></div>
+    <div class="faq-cta" data-iv="y:20" data-iv-cfg="200,24">
+      <p data-i18n="faq.ctaText"></p>
+      <a class="faq-cta-btn" data-wa="inquiry" target="_blank" rel="noopener noreferrer">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="faq.ctaBtn"></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ================= BOOKING / LOCATION / CONTACT ================= -->
+  <section class="location px" id="location" aria-labelledby="location-title">
+    <div class="loc-grid">
+      <div class="loc-info" data-iv="y:30" data-iv-cfg="190,26">
+        <span class="eyebrow" data-i18n="location.eyebrow"></span>
+        <h2 class="h-stack" id="location-title" data-split="lines" data-i18n="location.title"></h2>
+        <p class="loc-sub" data-i18n="location.sub"></p>
+        <dl class="loc-list">
+          <div>
+            <dt><svg aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="location.phoneLabel"></span></dt>
+            <dd class="loc-phones" id="locPhones"></dd>
+          </div>
+          <div>
+            <dt><svg aria-hidden="true"><use href="#i-calendar"/></svg><span data-i18n="location.bookingLabel"></span></dt>
+            <dd data-i18n="location.booking"></dd>
+          </div>
+          <div>
+            <dt><svg aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="location.addressLabel"></span></dt>
+            <dd id="locAddress" data-i18n="location.address"></dd>
+          </div>
+          <div>
+            <dt>
+              <svg aria-hidden="true"><use href="#i-clock"/></svg><span data-i18n="location.hoursLabel"></span>
+              <span class="loc-open" id="locOpen" hidden></span>
+            </dt>
+            <dd><ul class="loc-days" id="locDays"></ul><small class="loc-small" data-i18n="location.hoursNote"></small></dd>
+          </div>
+        </dl>
+        <div class="loc-actions">
+          <a class="pill pill--solid loc-wa" id="locWa" data-wa="" target="_blank" rel="noopener noreferrer">
+            <svg class="pill-wa" aria-hidden="true"><use href="#i-wa"/></svg>
+            <span data-i18n="location.book"></span>
+          </a>
+          <div class="loc-row">
+            <a class="loc-ghost" id="locMapsBtn" href="https://maps.app.goo.gl/MAopP4hkFwEmjCQX8" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true"><use href="#i-external"/></svg><span data-i18n="location.btn"></span>
+            </a>
+            <button class="loc-ghost" id="locCopy" type="button">
+              <svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="location.copy"></span>
+            </button>
+          </div>
+          <p class="sr-only" id="locCopyStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="loc-map" data-iv="y:40" data-iv-delay="120" data-iv-cfg="180,26">
+        <div class="loc-map-stage">
+          <!-- Scroll-safe map: the wheel and one-finger swipes scroll the PAGE; zoom with +/-, Ctrl + wheel,
+               double-click or two-finger pinch. On touch screens, tap the map once to pan it.
+               Coordinates: 35.3764129, 5.3689294 — Dental clinic New Smile . Dr. Nouis Souhila, Barika (see CLINIC.maps). -->
+          <div class="loc-map-canvas" id="locMap" dir="ltr" role="region" data-i18n-attr="aria-label:location.mapTitle"></div>
+          <a class="loc-map-card" id="locMapCard" href="https://maps.app.goo.gl/MAopP4hkFwEmjCQX8" target="_blank" rel="noopener noreferrer">
+            <strong><span data-i18n="location.btn"></span><svg aria-hidden="true"><use href="#i-external"/></svg></strong>
+            <bdi dir="ltr">Dental clinic New Smile . Dr. Nouis Souhila · 99G9+HH, Barika</bdi>
+            <bdi dir="ltr">0659 27 68 67</bdi>
+          </a>
+          <p class="loc-hint" id="locHint" aria-hidden="true"></p>
+        </div>
+        <div class="loc-bar">
+          <p class="loc-bar-addr">
+            <svg aria-hidden="true"><use href="#i-pin"/></svg>
+            <span data-i18n="location.address"></span>
+          </p>
+          <a class="loc-dir" id="locDirBtn" href="https://www.google.com/maps/dir/?api=1&amp;destination=35.3764129,5.3689294" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true"><use href="#i-route"/></svg><span data-i18n="location.directions"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer px" id="contact">
+    <div class="f-cta">
+      <div>
+        <span class="eyebrow eyebrow--light" data-i18n="footer.eyebrow"></span>
+        <p class="f-cta-title" data-split="lines" data-i18n="footer.cta"></p>
+      </div>
+      <div data-iv="y:20" data-iv-delay="150" data-iv-cfg="200,24">
+        <a class="pill pill--light" data-wa="" target="_blank" rel="noopener noreferrer">
+          <svg class="pill-wa" aria-hidden="true"><use href="#i-wa"/></svg>
+          <span data-i18n="footer.btn"></span>
+          <span class="pill-arrow"><svg class="dir-flip" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="f-cols">
+      <div class="f-brand-col">
+        <p class="f-brand"><svg class="mark" aria-hidden="true"><use href="#i-tooth"/></svg><span data-i18n="brand.name"></span></p>
+        <p class="f-blurb" data-i18n="footer.blurb"></p>
+        <address class="f-addr" id="fAddr">
+          <span class="muted" data-i18n="footer.address"></span>
+        </address>
+      </div>
+      <nav class="f-col" aria-labelledby="f-services-h">
+        <h3 id="f-services-h" data-i18n="footer.servicesTitle"></h3>
+        <ul id="fServices"></ul>
+      </nav>
+      <nav class="f-col" aria-labelledby="f-clinic-h">
+        <h3 id="f-clinic-h" data-i18n="footer.clinicTitle"></h3>
+        <ul id="fClinic"></ul>
+      </nav>
+      <div class="f-col">
+        <h3 data-i18n="footer.hoursTitle"></h3>
+        <ul id="fHours"></ul>
+      </div>
+    </div>
+
+    <div class="f-bottom">
+      <p data-i18n="footer.copyright"></p>
+      <nav data-i18n-attr="aria-label:footer.socialLabel"><ul id="fSocial"></ul></nav>
+    </div>
+  </footer>
+</main>
+
+<!-- ================= FULLSCREEN MENU ================= -->
+<div class="menu" id="menu" inert aria-hidden="true">
+  <div class="menu-bd" id="menuBd"></div>
+  <div class="menu-panel" id="menuPanel" role="dialog" aria-modal="true" data-i18n-attr="aria-label:menu.label">
+    <div class="menu-inner">
+      <div class="menu-top">
+        <a class="menu-brand" href="#top"><svg class="mark" aria-hidden="true"><use href="#i-tooth"/></svg><span data-i18n="brand.name"></span></a>
+        <button class="close-btn" id="menuClose" type="button" data-i18n-attr="aria-label:nav.close">
+          <span class="x-rot"><svg aria-hidden="true"><use href="#i-x"/></svg></span>
+        </button>
+      </div>
+      <nav class="menu-nav" id="menuNav" data-i18n-attr="aria-label:nav.primary"></nav>
+      <div class="menu-bottom">
+        <a class="pill pill--light" data-wa="" target="_blank" rel="noopener noreferrer">
+          <svg class="pill-wa" aria-hidden="true"><use href="#i-wa"/></svg>
+          <span data-i18n="menu.book"></span>
+          <span class="pill-arrow"><svg class="dir-flip" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <div class="menu-bottom-r">
+          <button class="glass-btn lang-btn" type="button" data-lang-toggle data-i18n-attr="aria-label:lang.label">
+            <svg aria-hidden="true"><use href="#i-globe"/></svg><span data-i18n="lang.short"></span>
+          </button>
+          <nav class="menu-social" data-i18n-attr="aria-label:footer.socialLabel"><ul id="menuSocial"></ul></nav>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= LIGHTBOX (case gallery + X-rays) ================= -->
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <div class="lb-bd" data-lb-close></div>
+  <figure class="lb-fig" id="lbFig">
+    <img id="lbImg" alt="" decoding="async" draggable="false" />
+    <figcaption><strong id="lbTitle"></strong><span id="lbMeta"></span><span class="lb-count" id="lbCount"></span></figcaption>
+  </figure>
+  <button class="lb-btn lb-close" id="lbClose" type="button" data-lb-close data-i18n-attr="aria-label:results.close"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" data-i18n-attr="aria-label:results.prev"><svg class="flip-prev" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+  <button class="lb-btn lb-next" id="lbNext" type="button" data-i18n-attr="aria-label:results.next"><svg class="dir-flip" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+</div>
+
+<!-- ================= FLOATING WHATSAPP ================= -->
+<a class="wa-float" id="waFloat" data-wa="" target="_blank" rel="noopener noreferrer" data-i18n-attr="aria-label:wa.float">
+  <span class="wa-ring" aria-hidden="true"></span>
+  <svg class="wa-ico" aria-hidden="true"><use href="#i-wa"/></svg>
+  <span class="wa-tip" aria-hidden="true" data-i18n="wa.floatLabel"></span>
+</a>
+
+<!-- Safety net: never leave the loader up if the app script fails -->
+<script>
+  setTimeout(function () {
+    if (!window.__booted) { var l = document.getElementById('loader'); if (l) l.remove(); }
+  }, 9000);
+</script>
+
+<script type="module">
+/* =====================================================================
+   CLINIC CONFIG — Dental clinic New Smile . Dr. Nouis Souhila (edit values here)
+   ===================================================================== */
+const CLINIC = {
+  /* ▶ PHONE / WHATSAPP — index 0 is the main booking number.
+       wa = international format, digits only (213 = Algeria, without the leading 0). */
+  phones: [
+    { display: '0659 27 68 67', tel: '+213659276867' },
+  ],
+  /* ▶ WHATSAPP — inquiries only (not bookings). Every WhatsApp button opens this chat with this message. */
+  whatsapp: { number: '213563267059', display: '0563 26 70 59', text: 'سلام عليكم لدي استفسار' },
+  /* ▶ SOCIAL MEDIA — add the clinic's links here later, e.g.
+       { key: 0, href: 'https://www.facebook.com/...' }  (label = footer.social[0])
+       { key: 1, href: 'https://www.instagram.com/...' } (label = footer.social[1])
+       { key: 2, href: 'https://www.tiktok.com/@...' }   (label = footer.social[2])
+       An empty list shows no social links. */
+  social: [],
+  /* ▶ FACEBOOK — paste the clinic page URL here; shown as the follow card under the doctor's bio ('' hides it) */
+  facebook: 'https://www.facebook.com/share/1HxSjvq8mk/',
+  /* ▶ MAP — interactive Leaflet + OpenStreetMap map centred on the clinic; the buttons open Google Maps.
+       Dental clinic New Smile . Dr. Nouis Souhila — شارع الأمراء، 23 طريق بسكرة، بريكة 58055 (99G9+HH Barika).
+       directions: Google Maps routes from the visitor's current location to the clinic. */
+  maps: {
+    lat: 35.3764129,
+    lng: 5.3689294,
+    zoom: 17,
+    link: 'https://maps.app.goo.gl/MAopP4hkFwEmjCQX8', /* clinic's Google Maps share link: opens its full place card (Dental clinic New Smile . Dr. Nouis Souhila) */
+    directions: 'https://www.google.com/maps/dir/?api=1&destination=35.3764129,5.3689294',
+  },
+  /* ▶ OPENING HOURS — Saturday → Thursday 08:00 – 16:00, Friday closed.
+       Drives the "Open now" badge and the weekly list. days: 0 = Sunday … 6 = Saturday. */
+  hours: {
+    tz: 'Africa/Algiers',
+    open: '08:00', close: '16:00',
+    days: [6, 0, 1, 2, 3, 4],
+  },
+};
+
+/* Images: local path (contains "/" or ".") is used as-is; anything else is treated as an Unsplash photo ID. */
+const IMG = (id, w, h) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}${h ? `&h=${h}` : ''}&q=80`;
+const SRC = (v, w, h) => (/[/.]/.test(v) ? v : IMG(v, w, h));
+
+/* ▶ PHOTOS — put the clinic's photos at these paths (see images/README.md). Before / after: images/case-N-before.jpg + images/case-N-after.jpg.
+     A missing photo leaves a clean empty frame until the file is added. */
+const MEDIA = {
+  /* Hero mini-slider (bottom of the hero). Order matches hero.slides. */
+  slides: [
+    { src: 'images/case-3-after.jpg', href: '#results' },
+    { src: 'images/case-1-after.jpg', href: '#results' },
+    { src: 'images/case-2-after.jpg', href: '#results' },
+  ],
+  /* Services — order matches services.items. */
+  services: [
+    { id: '1606811971618-4486d14f3f99', icon: 'shield' },
+    { id: 'images/service-orthodontics.jpg', icon: 'braces' },
+    { id: 'images/service-whitening.jpg', icon: 'sparkle' }, /* ▶ تبييض الأسنان — replace images/service-whitening.jpg (16:10) */
+    { id: 'images/case-2-after.jpg', icon: 'tooth' },
+    { id: '1593022356769-11f762e25ed9', icon: 'smile' },
+    { id: '1777445826358-f95518f49b44', icon: 'heart' },
+  ],
+  /* BEFORE / AFTER — same size / framing for each pair. Order matches results.cases. */
+  cases: [
+    { before: 'images/case-1-before.jpg', after: 'images/case-1-after.jpg' },
+    { before: 'images/case-2-before.jpg', after: 'images/case-2-after.jpg' },
+    { before: 'images/case-3-before.jpg', after: 'images/case-3-after.jpg' },
+    { before: 'images/case-4-before.jpg', after: 'images/case-4-after.jpg' },
+    { before: 'images/case-5-before.jpg', after: 'images/case-5-after.jpg' },
+    { before: 'images/case-6-before.jpg', after: 'images/case-6-after.jpg' },
+  ],
+  wisdom: [],
+  /* ▶ PATIENT REVIEWS strip (under the video) — real comments from the clinic's Facebook page.
+       name   : as written on Facebook
+       avatar : assets/images/reviews/avatars/<name>.jpg (square; a missing file shows the first letter)
+       text   : the comment, copied as written
+       shot   : the original screenshot in assets/images/reviews/ (opens when the card is clicked) */
+  reviews: [
+    { name: 'Lùx Xà', avatar: 'assets/images/reviews/avatars/lux-xa.jpg', shot: 'assets/images/reviews/review-1.jpg',
+      text: 'ماشاء الله دكتورة نويس سهيلة في بريكة، خدمت عندها التقويم، خدمة نظيفة و متقونة و سومة مساعدة، و معاملتها تهبل، ننصح بيها أي وحدة حابة تدير تقويم 🦷❤️' },
+    { name: 'Marwa Sweet', avatar: 'assets/images/reviews/avatars/marwa-sweet.jpg', shot: 'assets/images/reviews/review-2.jpg',
+      text: 'افضل دكتورة في بريكة ما شاء الله' },
+    { name: 'Kouki Kouki', avatar: 'assets/images/reviews/avatars/kouki-kouki.jpg', shot: 'assets/images/reviews/review-4.jpg',
+      text: 'طبيبتي المفضلة ربي يوفقك إن شاء الله' },
+    { name: 'جنة الرحمان', avatar: 'assets/images/reviews/avatars/janna-errahmane.jpg', shot: 'assets/images/reviews/review-3.jpg',
+      text: 'خدمة مشاء الله دكتورة' },
+    { name: 'Ãmĩr Ãmĩr', avatar: 'assets/images/reviews/avatars/amir.jpg', shot: 'assets/images/reviews/review-3.jpg',
+      text: 'مشاء الله ربي يوفقك طبيبة 😘😘' },
+    { name: 'Ritall Pransas', avatar: 'assets/images/reviews/avatars/ritall-pransas.jpg', shot: 'assets/images/reviews/review-2.jpg',
+      text: 'مشاء الله يعطيك الصحة' },
+  ],
+};
+
+/* =====================================================================
+   CONTENT — Arabic (primary) & French
+   ===================================================================== */
+const I18N = {
+  ar: {
+    meta: {
+      title: 'New Smile — Dr. Nouis Souhila | عيادة طب وجراحة الأسنان في بريكة',
+      description: 'عيادة نيو سمايل لطب وجراحة الأسنان تحت إشراف الدكتورة نويس سهيلة في بريكة (طريق بسكرة): رعاية شاملة، تقويم وتبييض الأسنان، حشوات، تجميل، وتنظيف وعناية للأطفال والبالغين. احجز بالهاتف: ⁦0659 27 68 67⁩ — ولأي استفسار راسلنا عبر واتساب: ⁦0563 26 70 59⁩.',
+    },
+    brand: { name: 'New Smile', home: 'New Smile — الصفحة الرئيسية' },
+    lang: { short: 'FR', label: 'Passer au français' },
+    nav: {
+      primary: 'التنقل الرئيسي', about: 'الطبيبة', results: 'الحالات', contact: 'الموقع',
+      book: 'تواصل عبر واتساب', bookAria: 'راسلنا عبر واتساب لأي استفسار', open: 'فتح القائمة', close: 'إغلاق القائمة',
+    },
+    /* ▶ WHATSAPP PRE-FILLED MESSAGES */
+    wa: {
+      general: 'السلام عليكم دكتورة نويس سهيلة، لدي استفسار حول عيادة New Smile.',
+      service: 'السلام عليكم دكتورة نويس سهيلة، لدي استفسار بخصوص: {s}.',
+      inquiry: 'السلام عليكم دكتورة نويس سهيلة، لدي استفسار بخصوص علاج الأسنان.',
+      float: 'راسلنا عبر واتساب لأي استفسار',
+      floatLabel: 'تواصل عبر واتساب',
+    },
+    hero: {
+      title: 'New Smile',
+      tagline: ['طب وجراحة الأسنان', 'د. نويس سهيلة — بريكة'],
+      lead: 'عيادة نيو سمايل لطب وجراحة الأسنان بأحدث التقنيات، تحت إشراف الدكتورة نويس سهيلة. رعاية شاملة تجمع العلاج والوقاية والتجميل — من التقويم والتبييض والحشوات إلى التنظيف والعناية الخاصة بالأطفال والبالغين. ابتسامتكم أولويتنا.',
+      imgAlt: 'مكتب الاستقبال في عيادة نيو سمايل لطب الأسنان في بريكة',
+      xrayAlt: 'ابتسامة بعد تعويض الأسنان المفقودة في عيادة نيو سمايل',
+      smileAlt: 'ابتسامة بعد العلاج في عيادة نيو سمايل',
+      place: 'بريكة — طريق بسكرة',
+      slideGoto: 'عرض الشريحة',
+      slides: [
+        { brand: 'التجميل', title: 'ابتسامة جديدة', cta: 'شاهد الحالة', alt: 'حالة تجميل الابتسامة' },
+        { brand: 'التعويضات', title: 'تعويض الأسنان المفقودة', cta: 'شاهد الحالة', alt: 'حالة تعويض أسنان مفقودة' },
+        { brand: 'الحشوات', title: 'ترميم الأسنان المكسورة', cta: 'شاهد الحالة', alt: 'حالة ترميم أسنان أمامية بالحشوات' },
+      ],
+      waTitle: 'تواصل عبر واتساب',
+      waDesc: '⁦0563 26 70 59⁩ — راسلنا لأي استفسار',
+    },
+    about: {
+      eyebrow: 'تعرّف على الطبيبة',
+      title: ['د. نويس سهيلة', 'طبيبة وجرّاحة أسنان في بريكة'],
+      name: 'د. نويس سهيلة',
+      fbTitle: 'New Smile · صفحة العيادة', fbSub: 'تابعوا الحالات والنتائج على فيسبوك', fbFollow: 'تابعنا',
+      role: 'طبيبة وجرّاحة أسنان · Chirurgien-dentiste',
+      roomAlt: 'داخل عيادة نيو سمايل لطب الأسنان في بريكة',
+      roomCap: 'داخل العيادة — بريكة',
+      call: 'اتصال',
+      whatsapp: 'واتساب',
+      bio: 'تشرف الدكتورة نويس سهيلة شخصياً على العلاج في عيادة نيو سمايل لطب وجراحة الأسنان، وتحرص على أن يفهم كل مريض حالته قبل البدء: فحص دقيق، وخطة علاج واضحة تُشرح خطوة بخطوة.',
+      bio2: 'وفي عيادة حديثة مجهّزة بأحدث التقنيات، تقدّم الطبيبة رعاية شاملة تجمع العلاج والوقاية والتجميل، مع عناية خاصة بالأطفال والبالغين.',
+      points: [
+        'رعاية شاملة: علاج، وقاية وتجميل',
+        'تقويم الأسنان وتبييضها',
+        'الحشوات وترميم الأسنان',
+        'تنظيف وعناية خاصة للأطفال والبالغين',
+      ],
+    },
+    services: {
+      eyebrow: 'الخدمات',
+      title: ['رعاية شاملة', 'لابتسامتك'],
+      book: 'استفسر عبر واتساب',
+      items: [
+        { title: 'رعاية شاملة', desc: 'علاج، وقاية وتجميل — فحص دقيق وتشخيص واضح وخطة علاج تُشرح لك قبل البدء.', alt: 'فحص الأسنان بالمرآة والأدوات' },
+        { title: 'تقويم الأسنان', desc: 'تصحيح ازدحام الأسنان وبروزها وتحسين تناسق الابتسامة مع متابعة منتظمة.', alt: 'تقويم الأسنان' },
+        { title: 'تبييض الأسنان', desc: 'تفتيح لون الأسنان لابتسامة أكثر إشراقاً، بخطة تناسب حالتك.', alt: 'لقطة قريبة لابتسامة ناصعة' },
+        { title: 'الحشوات', desc: 'علاج التسوس وترميم الأسنان المكسورة بحشوات تحافظ على السن الطبيعي.', alt: 'حشوات وترميم الأسنان' },
+        { title: 'تجميل الأسنان', desc: 'تحسين مظهر الابتسامة وتعويض الأسنان المفقودة والمتضررة لاستعادة الشكل والوظيفة.', alt: 'نموذج فك وأسنان لتوضيح التجميل والتعويضات' },
+        { title: 'تنظيف وعناية للأطفال والبالغين', desc: 'تنظيف الأسنان وعناية خاصة ومتابعة وقائية لكل أفراد العائلة، صغاراً وكباراً.', alt: 'شرح العناية بالأسنان على نموذج' },
+      ],
+    },
+    results: {
+      eyebrow: 'نتائج العلاج',
+      title: ['قبل وبعد'],
+      sub: 'حالات من العيادة. اسحب الفاصل يميناً ويساراً للمقارنة.',
+      demo: 'صور من العيادة',
+      before: 'قبل', after: 'بعد',
+      sliderLabel: 'مقارنة قبل وبعد: {s}',
+      beforeAlt: 'قبل العلاج — {s}',
+      afterAlt: 'بعد العلاج — {s}',
+      howTitle: 'اسحب للمقارنة',
+      cases: [
+        { title: 'تعويض الأسنان المفقودة', meta: 'تركيبة تعيد مظهر الابتسامة والمضغ' },
+        { title: 'ترميم الأسنان بالحشوات', meta: 'استرجاع الابتسامة بعد سقوط وتكسّر الأسنان' },
+        { title: 'تجميل الابتسامة', meta: 'ابتسامة جديدة بعد علاج الأسنان المتضررة' },
+        { title: 'علاج الأسنان المتضررة', meta: 'استعادة مظهر الابتسامة ووظيفتها' },
+        { title: 'تعويض أسنان الفك العلوي', meta: 'تركيبة ثابتة تعيد الأسنان المفقودة' },
+        { title: 'تحوّل حقيقي', meta: 'يبدأ من الخبرة وينتهي بابتسامة تستحقها' },
+      ],
+      cta: 'تواصل لأي استفسار',
+      note: 'الصور منشورة من طرف العيادة، والنتائج تختلف من مريض لآخر حسب الحالة.',
+      close: 'إغلاق', prev: 'الصورة السابقة', next: 'الصورة التالية',
+      counter: '{i} من {n}',
+    },
+    testimonials: {
+      eyebrow: 'فيديو من العيادة',
+      title: 'ابتسامة جديدة من عيادتنا',
+      desc: 'حالة حقيقية من عيادة New Smile كما نُشرت على صفحتنا — رعاية دقيقة من الفحص الأول إلى ابتسامة جديدة، بإشراف الدكتورة نويس سهيلة.',
+      cta: 'تواصل لأي استفسار',
+      play: 'تشغيل الفيديو', pause: 'إيقاف مؤقت', mute: 'كتم الصوت', unmute: 'تشغيل الصوت', seek: 'التقدّم في الفيديو',
+    },
+    reviews: {
+      eyebrow: 'آراء المرضى',
+      title: 'ماذا يقول مرضانا',
+      sub: 'تعليقات حقيقية من صفحة العيادة على فيسبوك.',
+      source: 'فيسبوك',
+    },
+    faq: {
+      eyebrow: 'لديك استفسار؟',
+      title: ['الأسئلة الشائعة'],
+      sub: 'إجابات واضحة عن أكثر ما يسأل عنه المرضى قبل زيارتهم الأولى.',
+      items: [
+        { q: 'كيف أتواصل معكم؟',
+          a: 'اتصل بنا على ⁦0659 27 68 67⁩، ولأي استفسار يمكنك مراسلتنا عبر واتساب.',
+          link: 'راسلنا عبر واتساب لأي استفسار', href: 'wa' },
+        { q: 'هل تستقبل العيادة الأطفال؟',
+          a: 'نعم، تقدّم العيادة تنظيفاً وعناية خاصة للأطفال والبالغين، مع تعامل لطيف ومطمئن مع الصغار.' },
+        { q: 'هل يناسبني تقويم الأسنان أو التبييض؟',
+          a: 'يحدّد ذلك الفحص السريري. تواصل مع العيادة لتشرح لك الدكتورة الخيارات المناسبة لحالتك.',
+          link: 'اطّلع على الخدمات', href: '#services' },
+        { q: 'هل يمكن ترميم الأسنان المكسورة أو تعويض المفقودة؟',
+          a: 'نعم. حسب حالتك قد يكون الحل حشوات تجميلية أو تعويضاً للأسنان المفقودة، وتشرح لك الطبيبة الخيارات بعد الفحص.',
+          link: 'شاهد الحالات', href: '#results' },
+        { q: 'أين تقع العيادة وما هي أوقات العمل؟',
+          a: 'شارع الأمراء، 23 طريق بسكرة، بريكة 58055 — بجانب مسجد البشير الإبراهيمي. نستقبلكم من السبت إلى الخميس من 08:00 صباحاً إلى 04:00 مساءً، والجمعة مغلق.',
+          link: 'عرض الموقع على الخريطة', href: '#location' },
+      ],
+      ctaText: 'لديك سؤال آخر؟',
+      ctaBtn: 'تواصل لأي استفسار',
+    },
+    location: {
+      eyebrow: 'الموقع',
+      title: ['زورونا في بريكة'],
+      sub: 'الاتصال على ⁦0659 27 68 67⁩، ولأي استفسار راسلنا عبر واتساب. افتح موقع العيادة في خرائط Google للحصول على الاتجاهات مباشرة.',
+      phoneLabel: 'الهاتف والواتساب',
+      call: 'اتصال', whatsapp: 'واتساب',
+      callAria: 'اتصال بالرقم {s}', waAria: 'مراسلة الرقم {s} عبر واتساب',
+      bookingLabel: 'كيفية ترتيب الموعد',
+      booking: 'اتصل بنا وسنقترح عليك أقرب موعد متاح ونؤكده لك، ولأي استفسار راسلنا عبر واتساب. يُرجى الحضور قبل الموعد ببضع دقائق.',
+      addressLabel: 'العنوان',
+      address: 'شارع الأمراء، 23 طريق بسكرة، بريكة 58055 — بجانب مسجد البشير الإبراهيمي',
+      hoursLabel: 'ساعات العمل',
+      hoursNote: 'من السبت إلى الخميس، الجمعة مغلق — يُفضَّل الاتصال لتأكيد الموعد.',
+      book: 'تواصل عبر واتساب',
+      btn: 'فتح في خرائط Google',
+      directions: 'الاتجاهات',
+      openNow: 'مفتوح الآن', closedNow: 'مغلق الآن',
+      closed: 'مغلق', today: 'اليوم',
+      days: ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'],
+      am: 'ص', pm: 'م',
+      hintWheel: 'استخدم أزرار + / − أو Ctrl + التمرير للتكبير',
+      hintTouch: 'اضغط على الخريطة لتحريكها، أو استخدم إصبعين للتكبير',
+      hintActive: 'الخريطة نشطة — اضغط خارجها للعودة إلى التمرير',
+      copy: 'نسخ العنوان',
+      copied: 'تم النسخ',
+      copyFail: 'تعذّر النسخ',
+      mapTitle: 'خريطة موقع عيادة New Smile في بريكة',
+      recenter: 'العودة إلى موقع العيادة',
+      popupTitle: 'Dental clinic New Smile . Dr. Nouis Souhila',
+      popup: 'د. نويس سهيلة — شارع الأمراء، 23 طريق بسكرة، بريكة',
+      fallback: 'شارع الأمراء، 23 طريق بسكرة، بريكة — إن لم تظهر الخريطة استخدم زر «فتح في خرائط Google».',
+    },
+    footer: {
+      eyebrow: 'ابدأ الآن',
+      cta: ['ابتسامتكم', 'أولويتنا'],
+      btn: 'تواصل عبر واتساب',
+      blurb: 'عيادة نيو سمايل لطب وجراحة الأسنان تحت إشراف الدكتورة نويس سهيلة — رعاية شاملة: علاج، وقاية وتجميل.',
+      address: 'شارع الأمراء، 23 طريق بسكرة، بريكة 58055 — بجانب مسجد البشير الإبراهيمي',
+      servicesTitle: 'الخدمات',
+      services: ['تقويم الأسنان', 'تبييض الأسنان', 'الحشوات', 'تنظيف وعناية للأطفال والبالغين'],
+      clinicTitle: 'العيادة',
+      clinic: ['الطبيبة', 'معرض الحالات', 'الأسئلة الشائعة', 'الموقع'],
+      hoursTitle: 'ساعات العمل',
+      hours: ['من السبت إلى الخميس', '08:00 صباحاً – 04:00 مساءً', 'الجمعة: مغلق'],
+      copyright: '© 2026 New Smile — د. نويس سهيلة، طب وجراحة الأسنان، بريكة. جميع الحقوق محفوظة.',
+      social: ['فيسبوك', 'إنستغرام', 'تيك توك'],
+      socialLabel: 'حسابات التواصل الاجتماعي',
+    },
+    menu: {
+      label: 'القائمة',
+      links: ['الطبيبة', 'الخدمات', 'الحالات', 'الأسئلة', 'الموقع'],
+      book: 'تواصل عبر واتساب',
+    },
+  },
+  fr: {
+    meta: {
+      title: 'New Smile — Dr. Nouis Souhila | Cabinet dentaire à Barika',
+      description: 'Cabinet dentaire New Smile, sous la direction du Dr Nouis Souhila à Barika (route de Biskra) : soins complets, orthodontie, blanchiment, obturations, esthétique, détartrage et soins pour enfants et adultes. Rendez-vous par téléphone : 0659 27 68 67 — questions sur WhatsApp : 0563 26 70 59.',
+    },
+    brand: { name: 'New Smile', home: 'New Smile — accueil' },
+    lang: { short: 'ع', label: 'التبديل إلى العربية' },
+    nav: {
+      primary: 'Navigation principale', about: 'La dentiste', results: 'Cas', contact: 'Accès',
+      book: 'Contact WhatsApp', bookAria: 'Écrivez-nous sur WhatsApp pour toute question', open: 'Ouvrir le menu', close: 'Fermer le menu',
+    },
+    wa: {
+      general: 'Bonjour Docteur Nouis Souhila, j’ai une question concernant le cabinet New Smile.',
+      service: 'Bonjour Docteur Nouis Souhila, j’ai une question concernant : {s}.',
+      inquiry: 'Bonjour Docteur Nouis Souhila, j’ai une question concernant un soin dentaire.',
+      float: 'Écrivez-nous sur WhatsApp pour toute question',
+      floatLabel: 'Contact WhatsApp',
+    },
+    hero: {
+      title: 'New Smile',
+      tagline: ['Chirurgie dentaire', 'Dr Nouis Souhila — Barika'],
+      lead: 'Cabinet dentaire New Smile, équipé des dernières technologies, sous la direction du Dr Nouis Souhila. Des soins complets — traitement, prévention et esthétique : orthodontie, blanchiment, obturations, détartrage et soins dédiés aux enfants comme aux adultes. Votre sourire, notre priorité.',
+      imgAlt: 'Accueil du cabinet dentaire New Smile à Barika',
+      xrayAlt: 'Sourire après remplacement de dents manquantes au cabinet New Smile',
+      smileAlt: 'Sourire après traitement au cabinet New Smile',
+      place: 'Barika — route de Biskra',
+      slideGoto: 'Afficher la diapositive',
+      slides: [
+        { brand: 'Esthétique', title: 'Un nouveau sourire', cta: 'Voir le cas', alt: 'Cas d’esthétique du sourire' },
+        { brand: 'Prothèses', title: 'Remplacer les dents manquantes', cta: 'Voir le cas', alt: 'Cas de remplacement de dents manquantes' },
+        { brand: 'Obturations', title: 'Restaurer les dents cassées', cta: 'Voir le cas', alt: 'Cas de restauration de dents antérieures' },
+      ],
+      waTitle: 'Contact WhatsApp',
+      waDesc: '0563 26 70 59 — écrivez-nous pour toute question',
+    },
+    about: {
+      eyebrow: 'Votre dentiste',
+      title: ['Dr Nouis Souhila', 'chirurgien-dentiste à Barika'],
+      name: 'Dr Nouis Souhila',
+      fbTitle: 'New Smile · page du cabinet', fbSub: 'Suivez nos cas et résultats sur Facebook', fbFollow: 'Suivre',
+      role: 'Chirurgien-dentiste',
+      roomAlt: 'Intérieur du cabinet dentaire New Smile à Barika',
+      roomCap: 'Le cabinet — Barika',
+      call: 'Appeler',
+      whatsapp: 'WhatsApp',
+      bio: 'Le Dr Nouis Souhila suit personnellement chaque traitement au cabinet New Smile et veille à ce que chaque patient comprenne sa situation avant de commencer : examen précis et plan de traitement expliqué étape par étape.',
+      bio2: 'Dans un cabinet moderne équipé des dernières technologies, elle propose des soins complets — traitement, prévention et esthétique — avec une attention particulière pour les enfants et les adultes.',
+      points: [
+        'Soins complets : traitement, prévention et esthétique',
+        'Orthodontie et blanchiment',
+        'Obturations et restauration des dents',
+        'Détartrage et soins pour enfants et adultes',
+      ],
+    },
+    services: {
+      eyebrow: 'Soins',
+      title: ['Des soins complets', 'pour votre sourire'],
+      book: 'Question WhatsApp',
+      items: [
+        { title: 'Soins complets', desc: 'Traitement, prévention et esthétique — examen précis, diagnostic clair et plan de traitement expliqué.', alt: 'Examen dentaire au miroir' },
+        { title: 'Orthodontie', desc: 'Corriger l’encombrement et l’avancée des dents pour un sourire plus harmonieux, avec un suivi régulier.', alt: 'Orthodontie' },
+        { title: 'Blanchiment', desc: 'Éclaircir la teinte des dents pour un sourire plus lumineux, selon votre cas.', alt: 'Gros plan d’un sourire éclatant' },
+        { title: 'Obturations', desc: 'Traiter les caries et restaurer les dents cassées en préservant la dent naturelle.', alt: 'Obturations et restauration' },
+        { title: 'Esthétique dentaire', desc: 'Améliorer l’apparence du sourire et remplacer les dents manquantes ou abîmées.', alt: 'Modèle de mâchoire pour l’esthétique et les prothèses' },
+        { title: 'Détartrage — enfants et adultes', desc: 'Nettoyage, soins dédiés et suivi préventif pour toute la famille.', alt: 'Explication des soins sur un modèle dentaire' },
+      ],
+    },
+    results: {
+      eyebrow: 'Résultats',
+      title: ['Avant et après'],
+      sub: 'Des cas du cabinet. Faites glisser le curseur pour comparer.',
+      demo: 'Photos du cabinet',
+      before: 'Avant', after: 'Après',
+      sliderLabel: 'Comparaison avant / après : {s}',
+      beforeAlt: 'Avant le traitement — {s}',
+      afterAlt: 'Après le traitement — {s}',
+      howTitle: 'Glissez pour comparer',
+      cases: [
+        { title: 'Remplacement de dents manquantes', meta: 'Une prothèse qui rend l’esthétique et la mastication' },
+        { title: 'Restauration par obturations', meta: 'Retrouver le sourire après une chute et des dents cassées' },
+        { title: 'Esthétique du sourire', meta: 'Un nouveau sourire après traitement des dents abîmées' },
+        { title: 'Soin des dents abîmées', meta: 'Retrouver l’apparence et la fonction du sourire' },
+        { title: 'Remplacement au maxillaire', meta: 'Une prothèse fixe qui remplace les dents manquantes' },
+        { title: 'Une vraie transformation', meta: 'Elle commence par l’expérience et finit par le sourire que vous méritez' },
+      ],
+      cta: 'Nous contacter',
+      note: 'Photos publiées par le cabinet ; les résultats varient d’un patient à l’autre.',
+      close: 'Fermer', prev: 'Image précédente', next: 'Image suivante',
+      counter: '{i} sur {n}',
+    },
+    testimonials: {
+      eyebrow: 'Vidéo du cabinet',
+      title: 'Un nouveau sourire au cabinet',
+      desc: 'Un cas réel du cabinet New Smile, tel que publié sur notre page — des soins attentifs, du premier examen au nouveau sourire, sous la direction du Dr Nouis Souhila.',
+      cta: 'Nous contacter',
+      play: 'Lire la vidéo', pause: 'Pause', mute: 'Couper le son', unmute: 'Activer le son', seek: 'Progression de la vidéo',
+    },
+    reviews: {
+      eyebrow: 'Avis des patients',
+      title: 'Ce que disent nos patients',
+      sub: 'De vrais commentaires laissés sur la page Facebook du cabinet.',
+      source: 'Facebook',
+    },
+    faq: {
+      eyebrow: 'Une question ?',
+      title: ['Questions fréquentes'],
+      sub: 'Des réponses claires aux questions les plus posées avant une première visite.',
+      items: [
+        { q: 'Comment vous contacter ?',
+          a: 'Appelez-nous au 0659 27 68 67 ; pour toute question, écrivez-nous sur WhatsApp.',
+          link: 'Écrivez-nous sur WhatsApp pour toute question', href: 'wa' },
+        { q: 'Le cabinet reçoit-il les enfants ?',
+          a: 'Oui, le cabinet propose un détartrage et des soins dédiés aux enfants comme aux adultes, dans un cadre rassurant.' },
+        { q: 'L’orthodontie ou le blanchiment me conviennent-ils ?',
+          a: 'C’est l’examen clinique qui le détermine. Contactez le cabinet : la dentiste vous expliquera les options adaptées à votre cas.',
+          link: 'Voir les soins', href: '#services' },
+        { q: 'Peut-on restaurer une dent cassée ou remplacer une dent manquante ?',
+          a: 'Oui. Selon votre cas : obturations esthétiques ou remplacement des dents manquantes ; les options vous sont expliquées après l’examen.',
+          link: 'Voir les cas', href: '#results' },
+        { q: 'Où se trouve le cabinet et quels sont les horaires ?',
+          a: 'Rue des Émirs, 23 route de Biskra, Barika 58055 — à côté de la mosquée El Bachir El Ibrahimi. Ouvert du samedi au jeudi de 08:00 à 16:00, fermé le vendredi.',
+          link: 'Voir sur la carte', href: '#location' },
+      ],
+      ctaText: 'Une autre question ?',
+      ctaBtn: 'Écrivez-nous sur WhatsApp',
+    },
+    location: {
+      eyebrow: 'Accès',
+      title: ['Venez nous voir à Barika'],
+      sub: 'Appelez-nous au 0659 27 68 67 ; pour toute question, écrivez-nous sur WhatsApp. Ouvrez le cabinet dans Google Maps pour obtenir l’itinéraire.',
+      phoneLabel: 'Téléphone & WhatsApp',
+      call: 'Appeler', whatsapp: 'WhatsApp',
+      callAria: 'Appeler le {s}', waAria: 'Écrire au {s} sur WhatsApp',
+      bookingLabel: 'Comment fixer votre rendez-vous',
+      booking: 'Appelez-nous : nous vous proposerons le premier créneau disponible et vous le confirmerons. Pour toute question, écrivez-nous sur WhatsApp. Merci d’arriver quelques minutes avant l’heure prévue.',
+      addressLabel: 'Adresse',
+      address: 'Rue des Émirs, 23 route de Biskra, Barika 58055 — à côté de la mosquée El Bachir El Ibrahimi',
+      hoursLabel: 'Horaires',
+      hoursNote: 'Du samedi au jeudi, fermé le vendredi — appelez pour confirmer votre rendez-vous.',
+      book: 'Contact WhatsApp',
+      btn: 'Ouvrir dans Google Maps',
+      directions: 'Itinéraire',
+      openNow: 'Ouvert', closedNow: 'Fermé',
+      closed: 'Fermé', today: 'Aujourd’hui',
+      days: ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'],
+      h24: true,
+      hintWheel: 'Utilisez + / − ou Ctrl + molette pour zoomer',
+      hintTouch: 'Touchez la carte pour la déplacer, ou zoomez à deux doigts',
+      hintActive: 'Carte active — touchez en dehors pour reprendre le défilement',
+      copy: 'Copier l’adresse',
+      copied: 'Copié',
+      copyFail: 'Copie impossible',
+      mapTitle: 'Carte du cabinet New Smile à Barika',
+      recenter: 'Revenir au cabinet',
+      popupTitle: 'Dental clinic New Smile . Dr. Nouis Souhila',
+      popup: 'Dr Nouis Souhila — Rue des Émirs, 23 route de Biskra, Barika',
+      fallback: 'Rue des Émirs, 23 route de Biskra, Barika — si la carte ne s’affiche pas, utilisez « Ouvrir dans Google Maps ».',
+    },
+    footer: {
+      eyebrow: 'Commencez maintenant',
+      cta: ['Votre sourire,', 'notre priorité'],
+      btn: 'Contact WhatsApp',
+      blurb: 'Cabinet dentaire New Smile, sous la direction du Dr Nouis Souhila — soins complets : traitement, prévention et esthétique.',
+      address: 'Rue des Émirs, 23 route de Biskra, Barika 58055 — à côté de la mosquée El Bachir El Ibrahimi',
+      servicesTitle: 'Soins',
+      services: ['Orthodontie', 'Blanchiment', 'Obturations', 'Détartrage enfants & adultes'],
+      clinicTitle: 'Le cabinet',
+      clinic: ['La dentiste', 'Cas avant / après', 'Questions fréquentes', 'Accès'],
+      hoursTitle: 'Horaires',
+      hours: ['Du samedi au jeudi', '08:00 – 16:00', 'Vendredi : fermé'],
+      copyright: '© 2026 New Smile — Dr Nouis Souhila, chirurgie dentaire, Barika. Tous droits réservés.',
+      social: ['Facebook', 'Instagram', 'TikTok'],
+      socialLabel: 'Réseaux sociaux',
+    },
+    menu: {
+      label: 'Menu',
+      links: ['La dentiste', 'Soins', 'Cas', 'Questions', 'Accès'],
+      book: 'Contact WhatsApp',
+    },
+  },
+};
+
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, p) => a + (b - a) * p;
+const html = document.documentElement;
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const EASE = { expo: 'cubic-bezier(.16,1,.3,1)', quart: 'cubic-bezier(.25,1,.5,1)', ioCubic: 'cubic-bezier(.65,0,.35,1)' };
+let LANG = window.__LANG === 'fr' ? 'fr' : 'ar';
+const t = (path) => {
+  const v = path.split('.').reduce((o, k) => (o == null ? o : o[k]), I18N[LANG]);
+  return v == null ? '' : v;
+};
+const isRTL = () => html.dir === 'rtl';
+const pad2 = (n) => String(n).padStart(2, '0');
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+/* ---------- adaptive rem (scale up above 1920) ---------- */
+const FONT_BASE = 16, BASE_W = 1920, COEF = 0.6666;
+function fitRem() {
+  const reduction = ((BASE_W - innerWidth) / BASE_W) * 100 * COEF;
+  const size = FONT_BASE - (FONT_BASE * reduction) / 100;
+  if (size > FONT_BASE) html.style.fontSize = size + 'px';
+  else html.style.removeProperty('font-size');
+}
+fitRem();
+addEventListener('resize', fitRem);
+
+/* ---------- WhatsApp links ---------- */
+/* Every WhatsApp link → CLINIC.whatsapp (inquiries): https://wa.me/213563267059?text=سلام عليكم لدي استفسار */
+function waHref() {
+  const w = CLINIC.whatsapp;
+  return `https://wa.me/${w.number}?text=${encodeURIComponent(w.text)}`;
+}
+/* guarantee every WhatsApp link opens in a new tab safely */
+const waSafe = (el) => { el.target = '_blank'; el.rel = 'noopener noreferrer'; };
+
+/* ---------- Spring (react-spring tension/friction model, 1ms sub-steps) ---------- */
+const active = new Set();
+class Spring {
+  constructor(from, cfg, apply) {
+    this.cur = { ...from }; this.tgt = { ...from }; this.vel = {};
+    for (const k in from) this.vel[k] = 0;
+    this.cfg = cfg; this.apply = apply; this.timer = 0; this.onRest = null;
+    apply(this.cur);
+  }
+  to(target, o = {}) {
+    clearTimeout(this.timer);
+    const go = () => {
+      if (o.config) this.cfg = o.config;
+      for (const k in target) {
+        if (!(k in this.cur)) { this.cur[k] = target[k]; this.vel[k] = 0; }
+        this.tgt[k] = target[k];
+      }
+      this.onRest = o.onRest || null;
+      if (RM) { const cb = this.onRest; this.onRest = null; this.set(this.tgt); cb && cb(); return; }
+      active.add(this);
+    };
+    if (o.delay > 0 && !RM) this.timer = setTimeout(go, o.delay); else go();
+    return this;
+  }
+  set(vals) {
+    clearTimeout(this.timer);
+    for (const k in vals) { this.cur[k] = vals[k]; this.tgt[k] = vals[k]; this.vel[k] = 0; }
+    active.delete(this); this.apply(this.cur);
+    return this;
+  }
+  step(dt) {
+    const { tension, friction } = this.cfg;
+    const n = Math.max(1, Math.round(dt));
+    let moving = false;
+    for (const k in this.tgt) {
+      let x = this.cur[k], v = this.vel[k] || 0;
+      const to = this.tgt[k];
+      if (x === to && v === 0) continue;
+      const prec = k === 'opacity' || k === 'scale' ? 5e-4 : 1e-2;
+      for (let i = 0; i < n; i++) { v += -tension * 1e-6 * (x - to) - friction * 1e-3 * v; x += v; }
+      if (Math.abs(x - to) < prec && Math.abs(v) < prec / 10) { x = to; v = 0; } else moving = true;
+      this.cur[k] = x; this.vel[k] = v;
+    }
+    this.apply(this.cur);
+    if (!moving) { active.delete(this); const cb = this.onRest; this.onRest = null; cb && cb(); }
+  }
+}
+/* transform/opacity applier. mirror=true flips x in RTL */
+const tf = (el, mirror = false) => (v) => {
+  if (v.opacity !== undefined) el.style.opacity = clamp(v.opacity, 0, 1);
+  const x = (v.x || 0) * (mirror && isRTL() ? -1 : 1);
+  el.style.transform = `translate3d(${x}px,${v.y || 0}px,0)` +
+    (v.scale !== undefined ? ` scale(${v.scale})` : '') +
+    (v.rotate ? ` rotate(${v.rotate}deg)` : '');
+};
+
+/* ---------- Scroll-progress parallax ---------- */
+const parallax = [];
+const addParallax = (section, fn) => parallax.push({ section, fn });
+function updateParallax() {
+  const vh = innerHeight;
+  for (const p of parallax) {
+    const r = p.section.getBoundingClientRect();
+    if (r.bottom < -200 || r.top > vh + 200) continue;
+    p.fn(clamp((vh - r.top) / (vh + r.height), 0, 1));
+  }
+}
+
+/* ---------- Lenis + rAF loop ---------- */
+let lenis = null;
+let lockCount = 0;
+import('lenis')
+  .then((m) => {
+    const Lenis = m.default || m.Lenis;
+    lenis = new Lenis({ smoothWheel: true });
+    if (lockCount > 0) lenis.stop();
+  })
+  .catch((e) => console.warn('Lenis unavailable — native scrolling', e));
+
+let last = performance.now();
+function raf(time) {
+  const dt = clamp(time - last, 0, 64); last = time;
+  if (lenis) lenis.raf(time);
+  for (const s of active) s.step(dt);
+  updateParallax();
+  requestAnimationFrame(raf);
+}
+requestAnimationFrame(raf);
+
+function lockScroll() {
+  if (lockCount++ === 0) {
+    lenis && lenis.stop();
+    html.style.position = 'relative'; html.style.overflow = 'hidden'; html.style.height = '100%';
+  }
+}
+function unlockScroll() {
+  if (lockCount > 0 && --lockCount === 0) {
+    lenis && lenis.start();
+    ['position', 'overflow', 'height'].forEach((p) => html.style.removeProperty(p));
+  }
+}
+function scrollToTarget(target) {
+  if (lenis) lenis.scrollTo(target, { duration: 1.4 });
+  else if (target === 0) window.scrollTo({ top: 0, behavior: 'smooth' });
+  else target.scrollIntoView({ behavior: 'smooth' });
+}
+
+/* ---------- In-view (once) ---------- */
+const ioMap = new Map();
+const io = new IntersectionObserver((entries) => {
+  for (const e of entries) {
+    if (!e.isIntersecting) continue;
+    const fns = ioMap.get(e.target); ioMap.delete(e.target); io.unobserve(e.target);
+    fns && fns.forEach((f) => f());
+  }
+}, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
+function onView(el, fn) {
+  if (!ioMap.has(el)) { ioMap.set(el, []); io.observe(el); }
+  ioMap.get(el).push(fn);
+}
+
+/* ---------- Loader gate ---------- */
+let ready = false;
+const readyQ = [];
+const whenReady = (fn) => (ready ? fn() : readyQ.push(fn));
+
+/* ---------- Text reveal ("TextEngine" / "StackedLines") ---------- */
+const reveals = new Map();
+class Reveal {
+  constructor(el, o) {
+    this.el = el; this.mode = o.mode || 'words'; this.stagger = o.stagger || 0; this.delay = o.delay || 0;
+    this.duration = o.duration || 950; this.ease = o.ease || EASE.expo; this.played = false;
+    reveals.set(el, this);
+  }
+  setText(text) {
+    const el = this.el;
+    el.classList.add('no-trans'); el.classList.remove('is-in');
+    el.textContent = '';
+    const parts = this.mode === 'lines' ? [].concat(text) : String(text).split(/\s+/).filter(Boolean);
+    parts.forEach((p, i) => {
+      const inner = document.createElement('span');
+      inner.className = this.mode === 'fade' ? 'sp-fade' : 'sp-in';
+      inner.textContent = p;
+      const d = this.delay + i * this.stagger;
+      inner.style.transition = `transform ${this.duration}ms ${this.ease} ${d}ms, opacity ${this.duration}ms ${this.ease} ${d}ms`;
+      if (this.mode === 'fade') el.appendChild(inner);
+      else {
+        const clip = document.createElement('span');
+        clip.className = this.mode === 'lines' ? 'sp-line' : 'sp-clip';
+        clip.appendChild(inner); el.appendChild(clip);
+      }
+      if (this.mode !== 'lines' && i < parts.length - 1) el.appendChild(document.createTextNode(' '));
+    });
+    void el.offsetWidth;
+    el.classList.remove('no-trans');
+    if (this.played) requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('is-in')));
+  }
+  play() {
+    this.played = true;
+    requestAnimationFrame(() => this.el.classList.add('is-in'));
+  }
+}
+
+/* ---------- Hover spring (disabled ≤768px & touch) ---------- */
+function hoverSpring(trigger, from, to, cfg, apply) {
+  const sp = new Spring(from, cfg, apply);
+  const on = (e) => { if ((e && e.pointerType === 'touch') || innerWidth <= 768) return; sp.to(to); };
+  const off = () => sp.to(from);
+  trigger.addEventListener('pointerenter', on);
+  trigger.addEventListener('pointerleave', off);
+  trigger.addEventListener('focusin', () => { if (trigger.matches(':focus-visible, :focus-within')) on(); });
+  trigger.addEventListener('focusout', off);
+  return sp;
+}
+
+/* ---------- Carousel dots ---------- */
+function renderDots(el, n, activeIdx, onPick, labelKey) {
+  if (el.children.length !== n) {
+    el.innerHTML = '';
+    for (let i = 0; i < n; i++) {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'dot'; b.innerHTML = '<i></i>';
+      b.addEventListener('click', () => onPick(i));
+      el.appendChild(b);
+    }
+  }
+  [...el.children].forEach((b, i) => {
+    b.setAttribute('aria-label', `${t(labelKey)} ${i + 1}`);
+    if (i === activeIdx) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+  });
+}
+
+/* =====================================================================
+   RENDER REPEATED CONTENT
+   ===================================================================== */
+const langHooks = [];
+
+function renderStatic() {
+  /* about: highlight points */
+  $('#abPoints').innerHTML = I18N.ar.about.points.map((_, i) => `
+    <li data-iv="y:18" data-iv-delay="${i * 70}" data-iv-cfg="200,26"><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="about.points.${i}"></span></li>`).join('');
+
+  /* services */
+  $('#svcGrid').innerHTML = MEDIA.services.map((s, i) => `
+    <li data-iv="y:26" data-iv-delay="${i * 90}" data-iv-cfg="190,26">
+      <a class="svc-card" href="${waHref()}" data-wa="service:${i}" target="_blank" rel="noopener noreferrer">
+        <div class="svc-media">
+          <img src="${SRC(s.id, 720, 450)}"${s.pos ? ` style="object-position:${s.pos}"` : ''} alt="" loading="lazy" decoding="async" data-i18n-attr="alt:services.items.${i}.alt" />
+          <span class="svc-icon" aria-hidden="true"><svg><use href="#i-${s.icon}"/></svg></span>
+          <span class="svc-num" dir="ltr">${pad2(i + 1)}</span>
+        </div>
+        <div class="svc-body">
+          <h3 data-i18n="services.items.${i}.title"></h3>
+          <p data-i18n="services.items.${i}.desc"></p>
+          <div class="svc-foot">
+            <span class="svc-cta"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="services.book"></span></span>
+            <span class="arrow-circle" aria-hidden="true"><span class="ac-in"><svg class="dir-flip"><use href="#i-arrow"/></svg></span></span>
+          </div>
+        </div>
+      </a>
+    </li>`).join('');
+
+  /* before / after comparison sliders */
+  $('#baGrid').innerHTML = MEDIA.cases.map((c, i) => `
+    <article class="ba-card">
+      <div class="ba-frame" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" data-case="${i}">
+        <img class="ba-after" src="${SRC(c.after)}" alt="" loading="lazy" decoding="async" draggable="false" />
+        <img class="ba-before" src="${SRC(c.before)}" alt="" loading="lazy" decoding="async" draggable="false" />
+        <span class="ba-label ba-label--before" data-i18n="results.before"></span>
+        <span class="ba-label ba-label--after" data-i18n="results.after"></span>
+        <span class="ba-line" aria-hidden="true"></span>
+        <span class="ba-handle" aria-hidden="true"><svg><use href="#i-drag"/></svg></span>
+      </div>
+      <div class="ba-meta">
+        <div><h3 data-i18n="results.cases.${i}.title"></h3><p data-i18n="results.cases.${i}.meta"></p></div>
+        <span class="ba-hint"><svg aria-hidden="true"><use href="#i-drag"/></svg><span data-i18n="results.howTitle"></span></span>
+      </div>
+    </article>`).join('');
+
+  /* FAQ accordion */
+  $('#faqList').innerHTML = I18N.ar.faq.items.map((it, i) => {
+    const link = it.href === 'wa'
+      ? `<a class="faq-link" data-wa="" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="faq.items.${i}.link"></span></a>`
+      : it.href
+        ? `<a class="faq-link" href="${it.href}"><svg aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="faq.items.${i}.link"></span></a>`
+        : '';
+    return `
+    <div class="faq-item${i === 0 ? ' is-open' : ''}" data-iv="y:20" data-iv-delay="${i * 70}" data-iv-cfg="200,26">
+      <h3>
+        <button class="faq-q" type="button" id="faq-q${i}" aria-expanded="${i === 0}" aria-controls="faq-a${i}">
+          <span data-i18n="faq.items.${i}.q"></span><i class="faq-ico" aria-hidden="true"></i>
+        </button>
+      </h3>
+      <div class="faq-a" id="faq-a${i}" role="region" aria-labelledby="faq-q${i}"${i === 0 ? '' : ' inert'}>
+        <div class="faq-a-in"><div><p data-i18n="faq.items.${i}.a"></p>${link}</div></div>
+      </div>
+    </div>`;
+  }).join('');
+
+  /* booking: phone number(s) with call, then the WhatsApp number (inquiries) */
+  $('#locPhones').innerHTML = CLINIC.phones.map((p, i) => `
+    <div class="loc-phone">
+      <a class="loc-link" href="tel:${p.tel}" dir="ltr">${esc(p.display)}</a>
+      <span class="loc-phone-act">
+        <a class="loc-mini" href="tel:${p.tel}" data-aria="location.callAria" data-num="${esc(p.display)}"><svg aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="location.call"></span></a>
+        ${p.wa ? `<a class="loc-mini loc-mini--wa" data-wa="" data-wa-num="${i}" data-aria="location.waAria" data-num="${esc(p.display)}" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="location.whatsapp"></span></a>` : ''}
+      </span>
+    </div>`).join('') + `
+    <div class="loc-phone">
+      <bdi class="loc-link" dir="ltr">${esc(CLINIC.whatsapp.display)}</bdi>
+      <span class="loc-phone-act">
+        <a class="loc-mini loc-mini--wa" data-wa="" data-aria="location.waAria" data-num="${esc(CLINIC.whatsapp.display)}" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="location.whatsapp"></span></a>
+      </span>
+    </div>`;
+
+  /* footer lists */
+  const svcAnchors = ['#services', '#services', '#services', '#services'];
+  $('#fServices').innerHTML = svcAnchors.map((h, i) => `<li><a href="${h}" data-i18n="footer.services.${i}"></a></li>`).join('');
+  const clinicAnchors = ['#about', '#results', '#faq', '#location'];
+  $('#fClinic').innerHTML = clinicAnchors.map((h, i) => `<li><a href="${h}" data-i18n="footer.clinic.${i}"></a></li>`).join('');
+  $('#fHours').innerHTML = I18N.ar.footer.hours.map((_, i) => `<li data-i18n="footer.hours.${i}"></li>`).join('');
+  $('#fAddr').insertAdjacentHTML('afterbegin', CLINIC.phones.map((p) => `<a href="tel:${p.tel}" dir="ltr">${esc(p.display)}</a>`).join(''));
+
+  /* location: Google Maps + directions links (the map itself is built in initLocation) */
+  $('#locMapsBtn').href = CLINIC.maps.link;
+  const fb = String(CLINIC.facebook || '').trim();
+  if (/^https:\/\/(www\.|m\.|web\.)?facebook\.com\//i.test(fb)) { $('#abFb').href = fb; $('#abFb').hidden = false; }
+  $('#locMapCard').href = CLINIC.maps.link;
+  $('#locDirBtn').href = CLINIC.maps.directions;
+  const social = CLINIC.social.map((s) => `<li><a href="${esc(s.href)}" target="_blank" rel="noopener noreferrer" data-i18n="footer.social.${s.key}"></a></li>`).join('');
+  $('#fSocial').innerHTML = social;
+  $('#menuSocial').innerHTML = social;
+
+  /* menu links */
+  const menuAnchors = ['#about', '#services', '#results', '#faq', '#location'];
+  $('#menuNav').innerHTML = menuAnchors.map((h, i) => `<a class="menu-link" href="${h}" data-i18n="menu.links.${i}"></a>`).join('');
+}
+
+/* =====================================================================
+   LANGUAGE
+   ===================================================================== */
+function applyLang(lang) {
+  LANG = lang;
+  html.lang = lang; html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.title = t('meta.title');
+  const md = $('meta[name="description"]'); if (md) md.setAttribute('content', t('meta.description'));
+  $$('[data-i18n]').forEach((el) => {
+    const v = t(el.dataset.i18n);
+    const r = reveals.get(el);
+    if (r) r.setText(v); else el.textContent = Array.isArray(v) ? v.join(' ') : v;
+  });
+  $$('[data-i18n-attr]').forEach((el) => {
+    el.dataset.i18nAttr.split(';').forEach((pair) => {
+      const [a, k] = pair.split(':');
+      if (a && k) el.setAttribute(a.trim(), t(k.trim()));
+    });
+  });
+  $$('[data-wa]').forEach((el) => { el.href = waHref(); waSafe(el); });
+  $$('[data-aria]').forEach((el) => el.setAttribute('aria-label', t(el.dataset.aria).replace('{s}', el.dataset.num || '')));
+  langHooks.forEach((fn) => fn());
+  try { localStorage.setItem('newsmile-lang', lang); } catch (e) {}
+}
+function switchLang() {
+  const next = LANG === 'ar' ? 'fr' : 'ar';
+  if (RM) { applyLang(next); return; }
+  document.body.classList.add('lang-swap');
+  setTimeout(() => {
+    applyLang(next);
+    requestAnimationFrame(() => document.body.classList.remove('lang-swap'));
+  }, 200);
+}
+
+/* =====================================================================
+   COMPONENTS
+   ===================================================================== */
+function initSplits() {
+  $$('[data-split]').forEach((el) => {
+    const d = el.dataset;
+    const r = new Reveal(el, {
+      mode: d.split,
+      stagger: d.stagger != null ? +d.stagger : d.split === 'lines' ? 120 : 0,
+      delay: +(d.delay || 0),
+      duration: +(d.duration || 950),
+      ease: EASE[d.ease || 'expo'],
+    });
+    if (d.trigger === 'ready') whenReady(() => r.play());
+    else if (d.trigger !== 'manual') onView(el, () => r.play());
+  });
+}
+
+function parseIv(s) {
+  const o = {};
+  String(s || '').split(',').forEach((p) => { const [k, v] = p.split(':'); if (k && v != null) o[k.trim()] = parseFloat(v); });
+  return o;
+}
+function initInview() {
+  $$('[data-iv]').forEach((el) => {
+    if (el._iv) return;
+    const from = { opacity: 0, ...parseIv(el.dataset.iv) };
+    const to = {};
+    for (const k in from) to[k] = k === 'opacity' || k === 'scale' ? 1 : 0;
+    const [tension, friction] = (el.dataset.ivCfg || '170,26').split(',').map(Number);
+    const sp = new Spring(from, { tension, friction }, tf(el));
+    el._iv = sp;
+    const play = () => sp.to(to, { delay: +(el.dataset.ivDelay || 0) });
+    if ('ivGate' in el.dataset) whenReady(play); else onView(el, play);
+  });
+}
+
+function initHovers() {
+  /* pill arrows nudge */
+  $$('.pill').forEach((p) => {
+    const a = p.querySelector('.pill-arrow');
+    if (a) hoverSpring(p, { x: 0 }, { x: 5 }, { tension: 320, friction: 20 }, tf(a, true));
+  });
+  /* carousel arrow buttons scale */
+  $$('.arrow-btn').forEach((b) => {
+    const a = b.querySelector('.ab-in');
+    hoverSpring(b, { scale: 1 }, { scale: 1.15 }, { tension: 320, friction: 18 }, tf(a));
+  });
+  /* close (X) rotates */
+  $$('.close-btn').forEach((b) => {
+    const x = b.querySelector('.x-rot');
+    hoverSpring(b, { rotate: 0 }, { rotate: 90 }, { tension: 300, friction: 18 }, tf(x));
+  });
+  /* service cards: arrow nudges + image zoom */
+  $$('.svc-card').forEach((c) => {
+    const ac = c.querySelector('.ac-in');
+    hoverSpring(c, { x: 0, opacity: 0.55 }, { x: 8, opacity: 1 }, { tension: 300, friction: 20 }, tf(ac, true));
+    const img = c.querySelector('.svc-media img');
+    hoverSpring(c, { scale: 1 }, { scale: 1.05 }, { tension: 300, friction: 22 }, tf(img));
+  });
+  /* testimonial lift */
+  $$('.t-card').forEach((card) => hoverSpring(card, { y: 0 }, { y: -8 }, { tension: 300, friction: 22 }, tf(card)));
+}
+
+/* ---------- Hero title: 12.5vw, shrunk only if the phrase would overflow ---------- */
+function fitHeroTitle() {
+  const h = $('#hero-title');
+  h.style.fontSize = '';
+  const avail = h.clientWidth, need = h.scrollWidth;
+  if (need > avail + 1) {
+    const fs = parseFloat(getComputedStyle(h).fontSize);
+    h.style.fontSize = ((fs * avail / need) * 0.985 / innerWidth) * 100 + 'vw';
+  }
+}
+
+/* ---------- Retry an image once on a dropped connection ---------- */
+/* ---------- Missing local photo → remove its frame (case card, hero tile, avatar, service image) ---------- */
+function hideMissing(img) {
+  img.classList.add('is-missing');
+  const box = img.closest('.ba-card, .hero-tile, .ab-cover, .svc-media, .hero-bg');
+  if (box) box.classList.add('is-missing');
+}
+document.addEventListener('error', (e) => {
+  const img = e.target;
+  if (img instanceof HTMLImageElement && !img.src.startsWith('https://')) { hideMissing(img); return; }
+  if (!(img instanceof HTMLImageElement) || img.dataset.retried || !img.src.startsWith('https://')) return;
+  img.dataset.retried = '1';
+  setTimeout(() => { img.src = img.src + (img.src.includes('?') ? '&' : '?') + 'retry=1'; }, 700);
+}, true);
+
+/* ---------- Hero parallax ---------- */
+function initHeroParallax() {
+  const sec = $('.hero'), plate = $('#heroPlate');
+  addParallax(sec, (p) => { plate.style.transform = `translate3d(0,${(12 * p).toFixed(3)}%,0)`; });
+}
+
+/* ---------- Hero treatment-highlight slider (auto) ---------- */
+function initCollection() {
+  const stage = $('#csStage'), dots = $('#csDots');
+  const n = MEDIA.slides.length;
+  let idx = 0, cur = null, timer = 0;
+  const CFG = { tension: 210, friction: 24 };
+  const fill = (card, i) => {
+    const s = t(`hero.slides.${i}`);
+    card.innerHTML = `
+      <img src="${SRC(MEDIA.slides[i].src)}"${MEDIA.slides[i].pos ? ` style="object-position:${MEDIA.slides[i].pos}"` : ''} alt="${esc(s.alt)}" decoding="async" />
+      <div>
+        <p class="cs-brand">${esc(s.brand)}</p>
+        <p class="cs-title">${esc(s.title)}</p>
+        <a class="cs-cta" href="${MEDIA.slides[i].href}">${esc(s.cta)} <span aria-hidden="true">${isRTL() ? '←' : '→'}</span></a>
+      </div>`;
+  };
+  const show = (i, animate) => {
+    const old = cur;
+    cur = document.createElement('div');
+    cur.className = 'cs-card glass';
+    fill(cur, i);
+    stage.appendChild(cur);
+    if (animate && old) {
+      new Spring({ opacity: 0, y: 16, scale: 0.96 }, CFG, tf(cur)).to({ opacity: 1, y: 0, scale: 1 });
+      old.style.pointerEvents = 'none'; old.setAttribute('aria-hidden', 'true');
+      new Spring({ opacity: 1, y: 0, scale: 1 }, CFG, tf(old)).to({ opacity: 0, y: 16, scale: 0.96 }, { onRest: () => old.remove() });
+    } else if (old) old.remove();
+    idx = i;
+    renderDots(dots, n, idx, go, 'hero.slideGoto');
+  };
+  const restart = () => {
+    clearInterval(timer);
+    timer = setInterval(() => { if (!document.hidden) show((idx + 1) % n, true); }, 3800);
+  };
+  function go(i) { if (i !== idx) show(i, true); if (ready) restart(); }
+  show(0, false);
+  whenReady(() => setTimeout(restart, 650));
+  langHooks.push(() => { fill(cur, idx); renderDots(dots, n, idx, go, 'hero.slideGoto'); });
+}
+
+/* ---------- Lightbox (case gallery + X-rays) ---------- */
+const LB_SETS = {
+  wisdom: () => MEDIA.wisdom.map((w, i) => ({ src: w.src, title: t(`surgery.slides.${i}.cap`), meta: t(w.after ? 'surgery.after' : 'surgery.before') })),
+};
+/* ---------- Patient reviews strip (endless horizontal marquee of review cards) ---------- */
+function initReviews() {
+  const track = $('#rvsTrack');
+  if (!track) return;
+  const list = MEDIA.reviews.filter((r) => r && r.text);
+  if (!list.length) { $('#reviews')?.remove(); return; }
+  const card = (i, dup) => `<article class="rvs-card" dir="rtl" data-rv="${i}"${dup ? ' aria-hidden="true"' : ''}>
+      <span class="rvs-top">
+        <span class="rvs-av"><img alt="" decoding="async" draggable="false" /></span>
+        <span class="rvs-who"><strong><bdi class="rvs-name"></bdi></strong><span class="rvs-src"><svg aria-hidden="true"><use href="#i-facebook"/></svg><span class="rvs-src-t"></span></span></span>
+        <svg class="rvs-fb" aria-hidden="true"><use href="#i-facebook"/></svg>
+      </span>
+      <span class="rvs-text"></span>
+    </article>`;
+  /* each half of the loop repeats the list until it is wider than any screen (~12 cards);
+     the second half is an exact copy (hidden from screen readers), so the loop is seamless. */
+  const reps = Math.max(1, Math.ceil(12 / list.length));
+  track.innerHTML = Array.from({ length: reps * 2 }, (_, c) => list.map((r, i) => card(MEDIA.reviews.indexOf(r), c > 0)).join('')).join('');
+  $$('.rvs-card', track).forEach((b) => {
+    const r = MEDIA.reviews[+b.dataset.rv];
+    b.querySelector('.rvs-name').textContent = r.name;
+    b.querySelector('.rvs-text').textContent = r.text;
+    const img = b.querySelector('.rvs-av img'), av = b.querySelector('.rvs-av');
+    /* a missing avatar shows the first letter of the name instead */
+    img.addEventListener('error', () => { av.textContent = [...r.name.trim()][0] || '•'; av.classList.add('is-initial'); }, { once: true });
+    img.src = r.avatar || '';
+  });
+  const sync = () => {
+    $$('.rvs-src-t', track).forEach((el) => { el.textContent = t('reviews.source'); });
+  };
+  track.style.setProperty('--rvs-dur', list.length * reps * 7 + 's');
+  sync();
+  langHooks.push(sync);
+}
+
+function initLightbox() {
+  const lb = $('#lb'), fig = $('#lbFig'), img = $('#lbImg'), title = $('#lbTitle'), meta = $('#lbMeta'), count = $('#lbCount');
+  const prev = $('#lbPrev'), next = $('#lbNext'), closeBtn = $('#lbClose');
+  let set = 'wisdom', idx = 0, opener = null, open = false, hideTimer = 0;
+  const items = () => LB_SETS[set]();
+  const render = () => {
+    const list = items(), it = list[idx];
+    img.src = it.src; img.alt = it.title;
+    title.textContent = it.title; meta.textContent = it.meta;
+    count.textContent = t('results.counter').replace('{i}', idx + 1).replace('{n}', list.length);
+    prev.hidden = next.hidden = list.length < 2;
+  };
+  const show = (s, i, from) => {
+    clearTimeout(hideTimer);
+    set = s; idx = i; opener = from; render();
+    lb.hidden = false; open = true; lockScroll();
+    requestAnimationFrame(() => lb.classList.add('is-open'));
+    closeBtn.focus({ preventScroll: true });
+  };
+  const hide = () => {
+    if (!open) return;
+    open = false; lb.classList.remove('is-open'); unlockScroll();
+    hideTimer = setTimeout(() => { lb.hidden = true; }, RM ? 0 : 300);
+    if (opener) opener.focus({ preventScroll: true });
+  };
+  const step = (d) => { const n = items().length; idx = (idx + d + n) % n; render(); };
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-lb]');
+    if (!b) return;
+    const [s, i] = b.dataset.lb.split(':');
+    show(s, +i, b);
+  });
+  $$('[data-lb-close]', lb).forEach((el) => el.addEventListener('click', hide));
+  prev.addEventListener('click', () => step(-1));
+  next.addEventListener('click', () => step(1));
+  lb.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { e.preventDefault(); hide(); return; }
+    /* arrows follow reading direction */
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      e.preventDefault();
+      step((e.key === 'ArrowRight') !== isRTL() ? 1 : -1);
+      return;
+    }
+    if (e.key === 'Tab') { /* keep focus inside the dialog */
+      const f = [closeBtn, prev, next].filter((b) => !b.hidden);
+      const i = f.indexOf(document.activeElement);
+      e.preventDefault();
+      f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+    }
+  });
+  /* swipe on touch screens */
+  let sx = null;
+  fig.addEventListener('pointerdown', (e) => { sx = e.clientX; });
+  fig.addEventListener('pointerup', (e) => {
+    if (sx == null) return;
+    const dx = e.clientX - sx; sx = null;
+    if (Math.abs(dx) > 50 && items().length > 1) step((dx < 0) !== isRTL() ? 1 : -1);
+  });
+  /* accessible names for the gallery buttons */
+  const label = () => {
+    $$('[data-lb^="wisdom:"]').forEach((b) => {
+      const i = +b.dataset.lb.split(':')[1];
+      b.setAttribute('aria-label', t('surgery.zoom').replace('{s}', t(`surgery.slides.${i}.cap`)));
+    });
+    if (open) render();
+  };
+  label();
+  langHooks.push(label);
+}
+
+/* ---------- Before / After comparison sliders ---------- */
+function initBeforeAfter() {
+  $$('.ba-frame').forEach((frame, i) => {
+    const before = frame.querySelector('.ba-before');
+    const after = frame.querySelector('.ba-after');
+    const line = frame.querySelector('.ba-line');
+    const handle = frame.querySelector('.ba-handle');
+    const lblB = frame.querySelector('.ba-label--before');
+    const lblA = frame.querySelector('.ba-label--after');
+    /* p = % of the frame showing BEFORE, measured from the reading-start edge */
+    const render = (v) => {
+      const p = clamp(v.p, 0, 100);
+      const rtl = isRTL();
+      const left = rtl ? 100 - p : p; // physical x of the divider
+      before.style.clipPath = rtl ? `inset(0 0 0 ${100 - p}%)` : `inset(0 ${100 - p}% 0 0)`;
+      line.style.left = left + '%';
+      handle.style.left = left + '%';
+      lblB.style.opacity = clamp(p / 20, 0, 1);
+      lblA.style.opacity = clamp((100 - p) / 20, 0, 1);
+      frame.setAttribute('aria-valuenow', Math.round(p));
+      frame.setAttribute('aria-valuetext', `${Math.round(p)}%`);
+    };
+    const sp = new Spring({ p: 50 }, { tension: 260, friction: 30 }, render);
+    const FOLLOW = { tension: 900, friction: 60 };
+    let dragging = false, hintTimers = [];
+    const cancelHint = () => { hintTimers.forEach(clearTimeout); hintTimers = []; };
+    const pFromEvent = (e) => {
+      const r = frame.getBoundingClientRect();
+      const x = ((e.clientX - r.left) / r.width) * 100;
+      return clamp(isRTL() ? 100 - x : x, 0, 100);
+    };
+    frame.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0) return;
+      dragging = true; cancelHint();
+      try { frame.setPointerCapture(e.pointerId); } catch (err) {}
+      frame.classList.add('is-drag');
+      sp.to({ p: pFromEvent(e) }, { config: FOLLOW });
+    });
+    frame.addEventListener('pointermove', (e) => { if (dragging) sp.to({ p: pFromEvent(e) }, { config: FOLLOW }); });
+    const end = () => { dragging = false; frame.classList.remove('is-drag'); };
+    frame.addEventListener('pointerup', end);
+    frame.addEventListener('pointercancel', end);
+    frame.addEventListener('lostpointercapture', end);
+    frame.addEventListener('keydown', (e) => {
+      const rtl = isRTL();
+      let target = sp.tgt.p;
+      if (e.key === 'ArrowLeft') target += rtl ? 5 : -5;
+      else if (e.key === 'ArrowRight') target += rtl ? -5 : 5;
+      else if (e.key === 'Home') target = 0;
+      else if (e.key === 'End') target = 100;
+      else return;
+      e.preventDefault(); cancelHint();
+      sp.to({ p: clamp(target, 0, 100) }, { config: { tension: 300, friction: 30 } });
+    });
+    /* gentle "drag me" hint when first seen */
+    onView(frame, () => {
+      if (RM) return;
+      const HINT = { tension: 120, friction: 16 };
+      const base = 450 + i * 160;
+      hintTimers.push(setTimeout(() => sp.to({ p: 32 }, { config: HINT }), base));
+      hintTimers.push(setTimeout(() => sp.to({ p: 66 }, { config: HINT }), base + 750));
+      hintTimers.push(setTimeout(() => sp.to({ p: 50 }, { config: HINT }), base + 1500));
+    });
+    const label = () => {
+      const name = t(`results.cases.${i}.title`);
+      frame.setAttribute('aria-label', t('results.sliderLabel').replace('{s}', name));
+      before.alt = t('results.beforeAlt').replace('{s}', name);
+      after.alt = t('results.afterAlt').replace('{s}', name);
+      render(sp.cur);
+    };
+    label();
+    langHooks.push(label);
+  });
+}
+
+/* ---------- Wisdom-tooth slider (scroll-snap track; native swipe on touch, mouse drag on desktop) ---------- */
+function initWisdom() {
+  const track = $('#sgTrack'), dots = $('#sgDots'), prev = $('#sgPrev'), next = $('#sgNext');
+  const slides = $$('.sg-slide', track), n = slides.length;
+  let idx = 0;
+  const offset = (c) => {
+    const tr = track.getBoundingClientRect(), r = c.getBoundingClientRect();
+    return isRTL() ? tr.right - r.right : r.left - tr.left;
+  };
+  const update = () => {
+    let best = 0, bestD = Infinity;
+    slides.forEach((c, i) => { const dd = Math.abs(offset(c)); if (dd < bestD) { bestD = dd; best = i; } });
+    idx = best;
+    prev.disabled = idx === 0; next.disabled = idx === n - 1;
+    renderDots(dots, n, idx, go, 'surgery.goto');
+  };
+  function go(i) {
+    const j = clamp(i, 0, n - 1);
+    track.scrollBy({ left: (isRTL() ? -1 : 1) * offset(slides[j]), behavior: RM ? 'auto' : 'smooth' });
+  }
+  prev.addEventListener('click', () => go(idx - 1));
+  next.addEventListener('click', () => go(idx + 1));
+  track.addEventListener('keydown', (e) => {
+    const fwd = isRTL() ? 'ArrowLeft' : 'ArrowRight', back = isRTL() ? 'ArrowRight' : 'ArrowLeft';
+    const map = { [fwd]: idx + 1, [back]: idx - 1, Home: 0, End: n - 1 };
+    if (e.key in map) { e.preventDefault(); go(map[e.key]); }
+  });
+  /* mouse drag; a real drag never opens the zoom */
+  let drag = null;
+  track.addEventListener('pointerdown', (e) => {
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    drag = { x: e.clientX, left: track.scrollLeft, moved: false, id: e.pointerId, start: idx };
+  });
+  track.addEventListener('pointermove', (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const dx = e.clientX - drag.x;
+    if (!drag.moved && Math.abs(dx) < 6) return;
+    if (!drag.moved) { drag.moved = true; track.classList.add('is-dragging'); track.setPointerCapture(drag.id); }
+    track.scrollLeft = drag.left - dx;
+  });
+  const endDrag = (e) => {
+    if (!drag || (e && e.pointerId !== drag.id)) return;
+    const { moved, x, start } = drag;
+    drag = null;
+    if (!moved) return;
+    track.classList.remove('is-dragging');
+    const swallow = (ev) => { ev.preventDefault(); ev.stopPropagation(); };
+    track.addEventListener('click', swallow, { capture: true, once: true });
+    setTimeout(() => track.removeEventListener('click', swallow, { capture: true }), 60);
+    const dx = e.clientX - x, dir = (isRTL() ? 1 : -1) * Math.sign(dx);
+    update();
+    go(Math.abs(dx) > 40 && idx === start ? idx + dir : idx);
+  };
+  track.addEventListener('pointerup', endDrag);
+  track.addEventListener('pointercancel', endDrag);
+  let raf = 0;
+  track.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(update); }, { passive: true });
+  addEventListener('resize', update);
+  update();
+  langHooks.push(() => { track.scrollLeft = 0; update(); });
+}
+
+/* ---------- Video testimonial (custom controls; the frame crops the Instagram bars) ---------- */
+function initVideo() {
+  const wrap = $('#vdPlayer');
+  if (!wrap) return;
+  const v = $('#vdVideo'), big = $('#vdPlay'), tog = $('#vdToggle'), mute = $('#vdMute'), bar = $('#vdProgress'), time = $('#vdTime');
+  const fmt = (s) => (Number.isFinite(s) ? `${Math.floor(s / 60)}:${pad2(Math.floor(s % 60))}` : '0:00');
+  const sync = () => {
+    const playing = !v.paused && !v.ended;
+    wrap.classList.toggle('is-playing', playing);
+    if (playing) wrap.classList.add('is-started');
+    tog.setAttribute('aria-label', t(playing ? 'testimonials.pause' : 'testimonials.play'));
+    tog.querySelector('use').setAttribute('href', playing ? '#i-pause' : '#i-play');
+    mute.setAttribute('aria-label', t(v.muted ? 'testimonials.unmute' : 'testimonials.mute'));
+    mute.querySelector('use').setAttribute('href', v.muted ? '#i-muted' : '#i-volume');
+  };
+  /* attach the video file only on the first play request (keeps the initial page load light) */
+  const ensureSrc = () => {
+    if (!v.dataset.src) return;
+    const src = document.createElement('source');
+    src.src = v.dataset.src; src.type = 'video/mp4';
+    src.addEventListener('error', () => $('#video')?.remove());
+    v.removeAttribute('data-src');
+    v.preload = 'auto';
+    v.appendChild(src);
+    v.load();
+  };
+  const toggle = () => {
+    if (v.paused || v.ended) { ensureSrc(); const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+    else v.pause();
+  };
+  big.addEventListener('click', toggle);
+  tog.addEventListener('click', toggle);
+  v.addEventListener('click', toggle);
+  mute.addEventListener('click', () => { v.muted = !v.muted; sync(); });
+  ['play', 'pause', 'ended', 'volumechange'].forEach((ev) => v.addEventListener(ev, sync));
+  const progress = () => {
+    const d = v.duration || 0, pct = d ? (v.currentTime / d) * 100 : 0;
+    bar.value = Math.round(pct * 10);
+    bar.style.setProperty('--v', pct + '%');
+    if (d) time.textContent = `${fmt(v.currentTime)} / ${fmt(d)}`;
+  };
+  v.addEventListener('timeupdate', progress);
+  v.addEventListener('loadedmetadata', progress);
+  bar.addEventListener('input', () => { ensureSrc(); if (v.duration) v.currentTime = (bar.value / 1000) * v.duration; progress(); });
+  /* pause automatically when the player scrolls out of view */
+  new IntersectionObserver(([e]) => { if (!e.isIntersecting && !v.paused) v.pause(); }, { threshold: 0.1 }).observe(wrap);
+  sync();
+  langHooks.push(sync);
+}
+
+/* ---------- Fullscreen menu ---------- */
+let menuOpen = false;
+let closeMenu = () => {};
+function initMenu() {
+  const menu = $('#menu'), bd = $('#menuBd'), panel = $('#menuPanel'), burger = $('#burger'), closeBtn = $('#menuClose');
+  const links = $$('.menu-link', menu);
+  const bdS = new Spring({ opacity: 0 }, { tension: 260, friction: 30 }, (v) => { bd.style.opacity = v.opacity; });
+  const panelS = new Spring({ opacity: 0, y: -24 }, { tension: 220, friction: 28 }, tf(panel));
+  const linkS = links.map((l) => new Spring({ opacity: 0, y: 28 }, { tension: 200, friction: 26 }, tf(l)));
+  const open = () => {
+    if (menuOpen) return;
+    menuOpen = true;
+    menu.classList.remove('is-closing'); menu.classList.add('is-open');
+    menu.inert = false; menu.setAttribute('aria-hidden', 'false');
+    burger.setAttribute('aria-expanded', 'true');
+    lockScroll();
+    bdS.to({ opacity: 1 });
+    panelS.to({ opacity: 1, y: 0 });
+    linkS.forEach((s, i) => { s.set({ opacity: 0, y: 28 }); s.to({ opacity: 1, y: 0 }, { delay: 120 + i * 70 }); });
+    setTimeout(() => closeBtn.focus({ preventScroll: true }), 60);
+  };
+  closeMenu = (restoreFocus = true) => {
+    if (!menuOpen) return;
+    menuOpen = false;
+    menu.classList.remove('is-open'); menu.classList.add('is-closing');
+    menu.inert = true; menu.setAttribute('aria-hidden', 'true');
+    burger.setAttribute('aria-expanded', 'false');
+    unlockScroll();
+    bdS.to({ opacity: 0 });
+    linkS.forEach((s) => s.to({ opacity: 0, y: 28 }));
+    panelS.to({ opacity: 0, y: -24 }, { onRest: () => { if (!menuOpen) menu.classList.remove('is-closing'); } });
+    if (restoreFocus) burger.focus({ preventScroll: true });
+  };
+  burger.addEventListener('click', open);
+  closeBtn.addEventListener('click', () => closeMenu());
+  bd.addEventListener('click', () => closeMenu());
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && menuOpen) closeMenu(); });
+}
+
+/* ---------- In-page anchors (smooth via Lenis) ---------- */
+function initAnchors() {
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    const id = a.getAttribute('href');
+    e.preventDefault();
+    if (id === '#') return;
+    const target = id === '#top' ? 0 : $(id);
+    if (target == null) return;
+    if (menuOpen) closeMenu(false);
+    scrollToTarget(target);
+  });
+}
+
+/* ---------- FAQ accordion (one open at a time) ---------- */
+function initFaq() {
+  const items = $$('.faq-item');
+  const set = (item, open) => {
+    item.classList.toggle('is-open', open);
+    item.querySelector('.faq-q').setAttribute('aria-expanded', String(open));
+    item.querySelector('.faq-a').inert = !open;
+  };
+  items.forEach((item) => {
+    item.querySelector('.faq-q').addEventListener('click', () => {
+      const open = !item.classList.contains('is-open');
+      items.forEach((o) => { if (o !== item) set(o, false); });
+      set(item, open);
+    });
+  });
+}
+
+/* ---------- Location: copy address, opening hours, Leaflet map ---------- */
+function initLocation() {
+  /* copy address with short "copied" feedback */
+  const copyBtn = $('#locCopy'), copyLbl = copyBtn.querySelector('span'), status = $('#locCopyStatus');
+  let copyTimer = 0;
+  const copyText = async (text) => {
+    try { await navigator.clipboard.writeText(text); return true; } catch (e) {}
+    try { /* fallback for http / older browsers */
+      const ta = Object.assign(document.createElement('textarea'), { value: text });
+      ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
+      document.body.appendChild(ta); ta.select();
+      const ok = document.execCommand('copy'); ta.remove(); return ok;
+    } catch (e) { return false; }
+  };
+  copyBtn.addEventListener('click', async () => {
+    const ok = await copyText(t('location.address'));
+    const msg = t(ok ? 'location.copied' : 'location.copyFail');
+    copyLbl.textContent = msg; status.textContent = msg;
+    copyBtn.classList.toggle('is-done', ok);
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => {
+      copyLbl.textContent = t('location.copy'); status.textContent = ''; copyBtn.classList.remove('is-done');
+    }, 2000);
+  });
+
+  /* opening hours: weekly list (Saturday first) + live "open now" badge, computed in the clinic's time zone */
+  const H = CLINIC.hours, daysEl = $('#locDays'), openEl = $('#locOpen');
+  const toMin = (s) => { const [h, m] = s.split(':').map(Number); return h * 60 + m; };
+  const fmtTime = (s) => {
+    const [h, m] = s.split(':').map(Number);
+    if (t('location.h24')) return `${pad2(h)}:${pad2(m)}`;
+    return `${pad2(((h + 11) % 12) + 1)}:${pad2(m)} ${t(h < 12 ? 'location.am' : 'location.pm')}`;
+  };
+  const clinicNow = () => {
+    try {
+      const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: H.tz, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+        .formatToParts(new Date()).map((x) => [x.type, x.value]));
+      return { day: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), min: (+p.hour % 24) * 60 + +p.minute };
+    } catch (e) { const d = new Date(); return { day: d.getDay(), min: d.getHours() * 60 + d.getMinutes() }; }
+  };
+  const renderHours = () => {
+    if (!H) { daysEl.hidden = true; return; }
+    const now = clinicNow();
+    const isOpen = H.days.includes(now.day) && now.min >= toMin(H.open) && now.min < toMin(H.close);
+    openEl.hidden = false;
+    openEl.textContent = t(isOpen ? 'location.openNow' : 'location.closedNow');
+    openEl.classList.toggle('is-open', isOpen);
+    daysEl.innerHTML = [6, 0, 1, 2, 3, 4, 5].map((d) => {
+      const on = H.days.includes(d), today = d === now.day;
+      return `<li class="${today ? 'is-today' : ''}${on ? '' : ' is-off'}"${today ? ' aria-current="date"' : ''}>
+        <span>${esc(t('location.days')[d])}${today ? ` <small>${esc(t('location.today'))}</small>` : ''}</span>
+        <span dir="${isRTL() ? 'rtl' : 'ltr'}">${on ? `${fmtTime(H.open)} – ${fmtTime(H.close)}` : esc(t('location.closed'))}</span>
+      </li>`;
+    }).join('');
+  };
+  renderHours();
+  setInterval(() => { if (!document.hidden) renderHours(); }, 60000);
+
+  /* interactive map — built when the section nears the viewport */
+  const el = $('#locMap'), hint = $('#locHint'), mapCard = el.closest('.loc-map');
+  const { lat, lng, zoom } = CLINIC.maps;
+  /* touch-first devices: one finger always scrolls the page; tap the map to enable panning */
+  const COARSE = matchMedia('(hover: none) and (pointer: coarse)').matches;
+  let recenterBtn = null;
+  let map = null, marker = null, active = false, hintTimer = 0, hintKey = '';
+  const showHint = (key, ms = 1800) => {
+    hintKey = key; hint.textContent = t(`location.${key}`); hint.classList.add('is-on');
+    clearTimeout(hintTimer);
+    if (ms) hintTimer = setTimeout(() => { hint.classList.remove('is-on'); hintKey = ''; }, ms);
+  };
+  const setActive = (on) => {
+    if (!map || active === on) return;
+    active = on;
+    on ? map.dragging.enable() : map.dragging.disable(); /* Leaflet switches touch-action: none ↔ pan-x pan-y */
+    mapCard.classList.toggle('is-active', on);
+    if (on) showHint('hintActive', 0); else hint.classList.remove('is-on');
+  };
+  const popupHtml = () => `<div class="loc-pop" dir="${isRTL() ? 'rtl' : 'ltr'}"><strong>${esc(t('location.popupTitle'))}</strong>${esc(t('location.popup'))}</div>`;
+  const build = () => {
+    if (map) return;
+    if (!window.L) {
+      el.innerHTML = `<div class="loc-map-fallback"><p>${esc(t('location.fallback'))}</p></div>`;
+      return;
+    }
+    map = L.map(el, {
+      center: [lat, lng], zoom, minZoom: 3, maxZoom: 19,
+      /* scroll-safe: the wheel never zooms by itself, and on touch screens one finger never pans until the map is tapped */
+      scrollWheelZoom: false, dragging: !COARSE, touchZoom: true, doubleClickZoom: true, boxZoom: false, keyboard: true,
+      /* zoomSnap 1: always rest on whole zoom levels so tiles render 1:1 (fractional zoom scales tiles and blurs labels) */
+      zoomControl: false, attributionControl: true, zoomSnap: 1, zoomDelta: 1,
+    });
+    L.control.zoom({ position: 'topright', zoomInTitle: '+', zoomOutTitle: '−' }).addTo(map);
+    const Recenter = L.Control.extend({
+      options: { position: 'topright' },
+      onAdd() {
+        const box = L.DomUtil.create('div', 'leaflet-bar');
+        recenterBtn = L.DomUtil.create('button', 'loc-recenter', box);
+        recenterBtn.type = 'button';
+        recenterBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.5"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>';
+        recenterBtn.title = t('location.recenter');
+        recenterBtn.setAttribute('aria-label', t('location.recenter'));
+        L.DomEvent.disableClickPropagation(box);
+        L.DomEvent.on(recenterBtn, 'click', () => map.setView([lat, lng], zoom));
+        return box;
+      },
+    });
+    new Recenter().addTo(map);
+
+    /* desktop: plain wheel scrolls the page (hint shown); Ctrl/⌘ + wheel or trackpad pinch zooms the map */
+    let wheelLock = 0;
+    el.addEventListener('wheel', (e) => {
+      if (!(e.ctrlKey || e.metaKey)) { if (hintKey !== 'hintActive') showHint('hintWheel'); return; }
+      e.preventDefault(); e.stopPropagation();
+      const now = performance.now();
+      if (now - wheelLock < 220) return;
+      wheelLock = now;
+      map.setZoomAround(map.mouseEventToContainerPoint(e), map.getZoom() + (e.deltaY < 0 ? 1 : -1));
+    }, { passive: false });
+
+    if (COARSE) {
+      /* one-finger touch: let the page scroll and show how to interact; two fingers: Leaflet pinch-zoom */
+      el.addEventListener('touchstart', (e) => { if (!active && e.touches.length === 1) showHint('hintTouch', 2200); }, { passive: true });
+      map.on('click', () => setActive(true));
+      document.addEventListener('pointerdown', (e) => { if (active && !mapCard.contains(e.target)) setActive(false); }, true);
+      new IntersectionObserver(([e]) => { if (!e.isIntersecting) setActive(false); }).observe(el);
+    }
+    /* OpenStreetMap standard tiles (no API key), unfiltered for crisp, high-contrast streets & landmarks.
+       (CARTO Positron/Voyager now return "API KEY REQUIRED" watermarked tiles without a key.) */
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
+    }).addTo(map);
+    map.attributionControl.setPrefix(false);
+    const icon = L.divIcon({
+      className: 'loc-pin', iconSize: [40, 52], iconAnchor: [20, 50], popupAnchor: [0, -46],
+      html: '<svg viewBox="0 0 40 52" aria-hidden="true"><path d="M20 51s17-15.6 17-30.5C37 10.3 29.4 2.5 20 2.5S3 10.3 3 20.5C3 35.4 20 51 20 51z" fill="#0f7a99" stroke="#fff" stroke-width="2.5"/><circle cx="20" cy="20" r="7" fill="#fff"/></svg>',
+    });
+    marker = L.marker([lat, lng], { icon, keyboard: true, title: t('location.popupTitle') }).addTo(map)
+      .bindPopup(popupHtml(), { autoPan: false, closeButton: true, maxWidth: 220 });
+  };
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { io.disconnect(); build(); } }, { rootMargin: '400px 0px' });
+    io.observe(el);
+  } else build();
+  langHooks.push(() => {
+    copyLbl.textContent = t('location.copy');
+    renderHours();
+    if (recenterBtn) { recenterBtn.title = t('location.recenter'); recenterBtn.setAttribute('aria-label', t('location.recenter')); }
+    if (hintKey) hint.textContent = t(`location.${hintKey}`);
+    if (marker) { marker.setPopupContent(popupHtml()); marker.options.title = t('location.popupTitle'); }
+  });
+}
+
+/* ---------- Floating WhatsApp ---------- */
+function initWaFloat() {
+  const el = $('#waFloat');
+  const sp = new Spring({ opacity: 0, y: 20, scale: 0.6 }, { tension: 220, friction: 18 }, tf(el));
+  whenReady(() => sp.to({ opacity: 1, y: 0, scale: 1 }, { delay: 900 }));
+}
+
+/* ---------- Loader ---------- */
+function initLoader() {
+  const loader = $('#loader'), mark = $('#loaderMark');
+  const MIN_VISIBLE_MS = RM ? 200 : 1400, MAX_VISIBLE_MS = 2600, EXIT_MS = RM ? 0 : 850;
+  window.scrollTo(0, 0);
+  lockScroll();
+  new Spring({ opacity: 0, y: 16 }, { tension: 200, friction: 22 }, tf(mark)).to({ opacity: 1, y: 0 });
+  requestAnimationFrame(() => requestAnimationFrame(() => loader.classList.add('is-filling')));
+  let started = false;
+  const finish = () => {
+    ready = true;
+    readyQ.splice(0).forEach((f) => f());
+    unlockScroll();
+    loader.classList.add('is-exit');
+    setTimeout(() => loader.remove(), EXIT_MS);
+  };
+  const startCountdown = () => { if (started) return; started = true; setTimeout(finish, MIN_VISIBLE_MS); };
+  if (document.readyState === 'complete') startCountdown();
+  else addEventListener('load', startCountdown, { once: true });
+  setTimeout(startCountdown, MAX_VISIBLE_MS);
+}
+
+/* =====================================================================
+   BOOT
+   ===================================================================== */
+renderStatic();
+initSplits();
+applyLang(LANG);
+initInview();
+initLightbox();
+initBeforeAfter();
+initVideo();
+initReviews();
+initFaq();
+initLocation();
+initHeroParallax();
+initHovers();
+initMenu();
+initAnchors();
+initWaFloat();
+$$('[data-lang-toggle]').forEach((b) => b.addEventListener('click', switchLang));
+fitHeroTitle();
+langHooks.push(fitHeroTitle);
+addEventListener('resize', fitHeroTitle);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHeroTitle);
+$$('img').forEach((img) => { if (img.complete && !img.naturalWidth && img.getAttribute('src') && !img.src.startsWith('https://')) hideMissing(img); });
+initLoader();
+</script>
+</body>
+</html>
