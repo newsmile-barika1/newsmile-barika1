@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-K11LsS76CkOktCKopY2dt89cvHnxo1SDyNIJ5oYpuyY=' 'sha256-LWX7vgDi66tYdQYdMYKhTcEsbZbviDx3pQkpehyeBCg=' 'sha256-drigijk0x+1Q0d/reHgTWvC9mR6W0bmWgdxD8K/2e5k=' 'sha256-hU3UeFlrxj6mDJtMlRT3MoXBsB5IhNWG3upLilwsoJ8=' https://unpkg.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com https://tile.openstreetmap.org https://unpkg.com; media-src 'self'; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-K11LsS76CkOktCKopY2dt89cvHnxo1SDyNIJ5oYpuyY=' 'sha256-LWX7vgDi66tYdQYdMYKhTcEsbZbviDx3pQkpehyeBCg=' 'sha256-drigijk0x+1Q0d/reHgTWvC9mR6W0bmWgdxD8K/2e5k=' 'sha256-EqRmJa9fmFyC6x+FoPysSXT+cqr4hQn1xMKiW3ysWSQ=' https://unpkg.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com https://tile.openstreetmap.org https://unpkg.com; media-src 'self'; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>New Smile — Dr. Nouis Souhila | عيادة طب وجراحة الأسنان في بريكة</title>
 <meta name="description" content="عيادة نيو سمايل لطب وجراحة الأسنان تحت إشراف الدكتورة نويس سهيلة في بريكة (طريق بسكرة): رعاية شاملة، تقويم وتبييض الأسنان، حشوات، تجميل، وتنظيف وعناية للأطفال والبالغين. احجز بالهاتف: 0659 27 68 67 — ولأي استفسار راسلنا عبر واتساب: 0563 26 70 59." />
@@ -993,6 +993,36 @@ html[dir="ltr"] .hero-overlay { background:
 .rvs-text { font-size:.95rem; line-height:1.75; color:#2b3340; display:-webkit-box; -webkit-line-clamp:4; line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
 @media (max-width:639px) { .rvs-card { width:16rem; height:12rem; margin-right:1rem; padding:1rem 1.1rem; } .rvs-text { font-size:.9rem; } }
 @media (prefers-reduced-motion:reduce) { .rvs-track { animation:none; } .rvs-viewport { overflow-x:auto; } }
+/* ---------- Clinic photo gallery «صور العيادة» (assets/images/gallery/clinic-gallery-1…7.jpg) ---------- */
+.cg { margin-top:.75rem; padding-top:4.5rem; padding-bottom:5rem; }
+@media (min-width:640px) { .cg { padding-top:5rem; padding-bottom:6rem; } }
+.cg-head { text-align:center; display:flex; flex-direction:column; align-items:center; }
+.cg-title { margin-top:.85rem; font-size:2.4rem; line-height:1.2; font-weight:500; letter-spacing:-.02em; }
+@media (min-width:640px) { .cg-title { font-size:3rem; } }
+.cg-sub { max-width:36rem; margin-top:1rem; font-size:.95rem; line-height:1.7; color:var(--ink-soft); }
+.cg-stage { position:relative; max-width:60rem; margin:2.75rem auto 0; aspect-ratio:3 / 2; border-radius:var(--radius-card-lg); overflow:hidden; background:#0c1424; box-shadow:0 30px 60px -36px rgba(19,41,75,.55); isolation:isolate; touch-action:pan-y; }
+@media (max-width:639px) { .cg-stage { aspect-ratio:4 / 3; margin-top:2rem; border-radius:var(--radius-card); } }
+.cg-slide { position:absolute; inset:0; margin:0; opacity:0; transition:opacity .9s var(--ease-expo); }
+.cg-slide.is-active { opacity:1; z-index:1; }
+.cg-slide img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.cg-img { transform:scale(1.04); transition:transform 6s linear; }
+.cg-slide.is-active .cg-img { transform:scale(1); }
+.cg-blur { display:none; filter:blur(26px) brightness(.8); transform:scale(1.15); }
+.cg-slide.is-tall .cg-blur { display:block; }
+.cg-slide.is-tall .cg-img { object-fit:contain; transform:none; }
+.cg-nav { position:absolute; top:50%; z-index:2; width:3rem; height:3rem; margin-top:-1.5rem; display:grid; place-items:center; border-radius:50%; background:rgba(255,255,255,.92); color:var(--ink); box-shadow:0 10px 24px -12px rgba(0,0,0,.45); transition:background-color .25s, transform .35s var(--ease-expo); }
+.cg-nav:hover { background:#fff; transform:scale(1.06); }
+.cg-nav:focus-visible { outline:2px solid var(--brand-light); outline-offset:3px; }
+.cg-nav svg { width:1.15rem; height:1.15rem; }
+.cg-prev { inset-inline-start:1rem; }
+.cg-next { inset-inline-end:1rem; }
+.cg-prev svg, html[dir="rtl"] .cg-next svg { transform:scaleX(-1); }
+html[dir="rtl"] .cg-prev svg { transform:none; }
+@media (max-width:639px) { .cg-nav { width:2.5rem; height:2.5rem; margin-top:-1.25rem; } .cg-prev { inset-inline-start:.6rem; } .cg-next { inset-inline-end:.6rem; } }
+.cg-foot { max-width:60rem; margin:1.1rem auto 0; display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+.cg-cap { font-size:.95rem; font-weight:500; color:var(--ink); white-space:nowrap; }
+.cg-count { margin-inline-start:.6rem; font-size:.85rem; font-weight:400; color:var(--ink-soft); }
+@media (prefers-reduced-motion:reduce) { .cg-slide, .cg-img { transition:none; } }
 </style>
 <noscript><style>.loader{display:none}</style></noscript>
 <!-- Leaflet (interactive OpenStreetMap map in the location section) -->
@@ -1221,6 +1251,25 @@ html[dir="ltr"] .hero-overlay { background:
     </div>
     <div class="rvs-viewport">
       <div class="rvs-track" id="rvsTrack" dir="ltr"></div>
+    </div>
+  </section>
+
+  <!-- ================= CLINIC PHOTO GALLERY «صور العيادة» =================
+       FILES: assets/images/gallery/clinic-gallery-1.jpg … clinic-gallery-7.jpg (listed in MEDIA.gallery) -->
+  <section class="cg px" id="gallery" aria-labelledby="gallery-title" aria-roledescription="carousel">
+    <div class="cg-head">
+      <span class="eyebrow" data-i18n="gallery.eyebrow"></span>
+      <h2 class="cg-title" id="gallery-title" data-i18n="gallery.title"></h2>
+      <p class="cg-sub" data-i18n="gallery.sub"></p>
+    </div>
+    <div class="cg-stage" id="cgStage">
+      <div class="cg-slides" id="cgSlides"></div>
+      <button class="cg-nav cg-prev" id="cgPrev" type="button" data-i18n-attr="aria-label:gallery.prev"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button class="cg-nav cg-next" id="cgNext" type="button" data-i18n-attr="aria-label:gallery.next"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+    <div class="cg-foot">
+      <p class="cg-cap" id="cgCap" aria-live="polite"></p>
+      <div class="dots" id="cgDots"></div>
     </div>
   </section>
 
@@ -1486,6 +1535,16 @@ const MEDIA = {
        avatar : assets/images/reviews/avatars/<name>.jpg (square; a missing file shows the first letter)
        text   : the comment, copied as written
        shot   : the original screenshot in assets/images/reviews/ (opens when the card is clicked) */
+  /* ▶ CLINIC GALLERY «صور العيادة» — interior photos shown one at a time (captions: I18N gallery.caps) */
+  gallery: [
+    'assets/images/gallery/clinic-gallery-1.jpg',
+    'assets/images/gallery/clinic-gallery-2.jpg',
+    'assets/images/gallery/clinic-gallery-3.jpg',
+    'assets/images/gallery/clinic-gallery-4.jpg',
+    'assets/images/gallery/clinic-gallery-5.jpg',
+    'assets/images/gallery/clinic-gallery-6.jpg',
+    'assets/images/gallery/clinic-gallery-7.jpg',
+  ],
   reviews: [
     { name: 'Lùx Xà', avatar: 'assets/images/reviews/avatars/lux-xa.jpg', shot: 'assets/images/reviews/review-1.jpg',
       text: 'ماشاء الله دكتورة نويس سهيلة في بريكة، خدمت عندها التقويم، خدمة نظيفة و متقونة و سومة مساعدة، و معاملتها تهبل، ننصح بيها أي وحدة حابة تدير تقويم 🦷❤️' },
@@ -1603,6 +1662,14 @@ const I18N = {
       desc: 'حالة حقيقية من عيادة New Smile كما نُشرت على صفحتنا — رعاية دقيقة من الفحص الأول إلى ابتسامة جديدة، بإشراف الدكتورة نويس سهيلة.',
       cta: 'تواصل لأي استفسار',
       play: 'تشغيل الفيديو', pause: 'إيقاف مؤقت', mute: 'كتم الصوت', unmute: 'تشغيل الصوت', seek: 'التقدّم في الفيديو',
+    },
+    gallery: {
+      eyebrow: 'من داخل العيادة',
+      title: 'صور العيادة',
+      sub: 'جولة مصوّرة داخل عيادة New Smile في بريكة: الاستقبال، قاعة الانتظار وغرف العلاج.',
+      prev: 'الصورة السابقة', next: 'الصورة التالية', goto: 'عرض الصورة',
+      alt: 'من داخل عيادة New Smile: {s}',
+      caps: ['غرفة العلاج', 'الاستقبال', 'مكتب العيادة', 'قاعة الانتظار', 'الاستقبال', 'غرفة العلاج', 'غرفة العلاج'],
     },
     reviews: {
       eyebrow: 'آراء المرضى',
@@ -1783,6 +1850,14 @@ const I18N = {
       desc: 'Un cas réel du cabinet New Smile, tel que publié sur notre page — des soins attentifs, du premier examen au nouveau sourire, sous la direction du Dr Nouis Souhila.',
       cta: 'Nous contacter',
       play: 'Lire la vidéo', pause: 'Pause', mute: 'Couper le son', unmute: 'Activer le son', seek: 'Progression de la vidéo',
+    },
+    gallery: {
+      eyebrow: 'Au cœur du cabinet',
+      title: 'Photos du cabinet',
+      sub: 'Visite en images du cabinet New Smile à Barika : accueil, salle d’attente et salles de soins.',
+      prev: 'Photo précédente', next: 'Photo suivante', goto: 'Afficher la photo',
+      alt: 'À l’intérieur du cabinet New Smile : {s}',
+      caps: ['Salle de soins', 'Accueil', 'Bureau du cabinet', 'Salle d’attente', 'Accueil', 'Salle de soins', 'Salle de soins'],
     },
     reviews: {
       eyebrow: 'Avis des patients',
@@ -2412,6 +2487,67 @@ function initReviews() {
   langHooks.push(sync);
 }
 
+/* ---------- Clinic photo gallery «صور العيادة»: one photo at a time, endless autoplay loop ---------- */
+function initGallery() {
+  const sec = $('#gallery'), box = $('#cgSlides');
+  if (!sec || !box) return;
+  const list = (MEDIA.gallery || []).filter(Boolean);
+  if (!list.length) { sec.remove(); return; }
+  const stage = $('#cgStage'), dots = $('#cgDots'), cap = $('#cgCap');
+  const n = list.length, DELAY = 5000;
+  box.innerHTML = list.map((src, i) => `
+      <figure class="cg-slide${i === 0 ? ' is-active' : ''}" aria-hidden="${i !== 0}">
+        <img class="cg-blur" src="${esc(src)}" alt="" decoding="async"${i ? ' loading="lazy"' : ''} />
+        <img class="cg-img" src="${esc(src)}" alt="" decoding="async"${i ? ' loading="lazy"' : ''} />
+      </figure>`).join('');
+  const slides = $$('.cg-slide', box);
+  /* portrait photos are shown whole (contain) over a blurred copy of themselves */
+  slides.forEach((sl) => {
+    const img = sl.querySelector('.cg-img');
+    const mark = () => sl.classList.toggle('is-tall', img.naturalHeight > img.naturalWidth);
+    if (img.complete && img.naturalWidth) mark(); else img.addEventListener('load', mark, { once: true });
+  });
+  let idx = 0, timer = 0, hover = false, touching = false, resumeT = 0, visible = false;
+  const text = () => {
+    slides.forEach((sl, i) => { sl.querySelector('.cg-img').alt = t('gallery.alt').replace('{s}', t(`gallery.caps.${i}`)); });
+    cap.innerHTML = `${esc(t(`gallery.caps.${idx}`))}<span class="cg-count"><bdi dir="ltr">${idx + 1} / ${n}</bdi></span>`;
+    renderDots(dots, n, idx, go, 'gallery.goto');
+  };
+  const running = () => !RM && visible && !hover && !touching && !document.hidden;
+  function schedule() { clearTimeout(timer); if (running()) timer = setTimeout(() => go(idx + 1), DELAY); }
+  function go(i) {
+    const j = ((i % n) + n) % n; /* 7 → 1 and 1 → 7: endless loop */
+    if (j !== idx) {
+      slides[idx].classList.remove('is-active'); slides[idx].setAttribute('aria-hidden', 'true');
+      idx = j;
+      slides[idx].classList.add('is-active'); slides[idx].setAttribute('aria-hidden', 'false');
+    }
+    text(); schedule();
+  }
+  $('#cgPrev').addEventListener('click', () => go(idx - 1));
+  $('#cgNext').addEventListener('click', () => go(idx + 1));
+  /* pause while a mouse is over the photo; on touch, pause while touching and resume 4 s later */
+  stage.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { hover = true; schedule(); } });
+  stage.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') { hover = false; schedule(); } });
+  let sx = null, sy = 0;
+  const release = () => { sx = null; clearTimeout(resumeT); resumeT = setTimeout(() => { touching = false; schedule(); }, 4000); };
+  stage.addEventListener('touchstart', (e) => { touching = true; clearTimeout(resumeT); schedule(); sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+  stage.addEventListener('touchend', (e) => {
+    const pt = e.changedTouches[0];
+    if (sx !== null) {
+      const dx = pt.clientX - sx, dy = pt.clientY - sy;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) go(idx + ((isRTL() ? dx > 0 : dx < 0) ? 1 : -1));
+    }
+    release();
+  }, { passive: true });
+  stage.addEventListener('touchcancel', release, { passive: true });
+  /* autoplay only while the gallery is on screen and the tab is visible */
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; schedule(); }, { threshold: 0.35 }).observe(stage);
+  document.addEventListener('visibilitychange', schedule);
+  text();
+  langHooks.push(text);
+}
+
 function initLightbox() {
   const lb = $('#lb'), fig = $('#lbFig'), img = $('#lbImg'), title = $('#lbTitle'), meta = $('#lbMeta'), count = $('#lbCount');
   const prev = $('#lbPrev'), next = $('#lbNext'), closeBtn = $('#lbClose');
@@ -2933,6 +3069,7 @@ initLightbox();
 initBeforeAfter();
 initVideo();
 initReviews();
+initGallery();
 initFaq();
 initLocation();
 initHeroParallax();
